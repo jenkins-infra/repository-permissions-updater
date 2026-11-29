@@ -7,8 +7,6 @@ paths:
   - "org/jenkins-ci/plugins/role-strategy"
   - "org/jvnet/hudson/plugins/role-strategy"
 developers:
-  - ldap: "oleg_nenashev"
-    github: "oleg-nenashev"
   - ldap: "mawinter69"
     github: "mawinter69"
   - ldap: "timja"
