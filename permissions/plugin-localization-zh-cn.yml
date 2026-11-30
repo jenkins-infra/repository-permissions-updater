@@ -7,7 +7,10 @@ issues:
 paths:
   - "org/jenkins-ci/plugins/localization-zh-cn"
 developers:
-  - "surenpi"
-  - "xianpeng"
+  - ldap: "surenpi"
+    github: "LinuxSuRen"
+  - ldap: "xianpeng"
+    github: "shenxianpeng"
+manageGitHubPermissions: true
 cd:
   enabled: true
