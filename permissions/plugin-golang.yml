@@ -5,6 +5,8 @@ issues:
   - jira: '18768'  # golang-plugin
 paths:
   - "org/jenkins-ci/plugins/golang"
+cd:
+  enabled: true
 developers:
   - ldap: "orrc"
     github: "orrc"
