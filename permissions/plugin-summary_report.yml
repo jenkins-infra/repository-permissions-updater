@@ -13,4 +13,6 @@ developers:
     github: "mPokornyETM"
   - ldap: "vidhumahajan"
     github: "vidhumahajan"
+  - ldap: "ambarox"
+    github: "ambarox"
 manageGitHubPermissions: true
