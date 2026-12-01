@@ -9,6 +9,9 @@ issues:
 paths:
   - "org/jenkins-ci/plugins/summary_report"
 developers:
-  - "deruyter"
-  - "mPokornyETM"
-  - "vidhumahajan"
+  - ldap: "deruyter"
+  - ldap: "mPokornyETM"
+    github: "mPokornyETM"
+  - ldap: "vidhumahajan"
+    github: "vidhumahajan"
+manageGitHubPermissions: true
