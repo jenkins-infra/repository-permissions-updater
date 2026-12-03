@@ -5,5 +5,11 @@ issues:
   - jira: '18768'  # golang-plugin
 paths:
   - "org/jenkins-ci/plugins/golang"
+cd:
+  enabled: true
 developers:
-  - "orrc"
+  - ldap: "orrc"
+    github: "orrc"
+  - ldap: "redersoft"
+    github: "reder9"
+manageGitHubPermissions: true

@@ -6,4 +6,10 @@ issues:
 paths:
   - "org/jenkins-ci/plugins/adaptive-disconnector"
 developers:
-  - "olivergondza"
+  - ldap: "olivergondza"
+    github: "olivergondza"
+  - ldap: "ayyYoSam"
+    github: "ayyYoSam"
+manageGitHubPermissions: true
+cd:
+  enabled: true

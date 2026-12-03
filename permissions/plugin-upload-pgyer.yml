@@ -5,6 +5,9 @@ issues:
   - github: *GH
 paths:
   - "ren/helloworld/upload-pgyer"
+cd:
+  enabled: true
 developers:
-  - "myroid"
-  - "Caoxy"
+  - ldap: "rexshi"
+    github: "shishirui"
+manageGitHubPermissions: true

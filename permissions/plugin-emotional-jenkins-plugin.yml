@@ -1,9 +1,20 @@
 ---
 name: "emotional-jenkins-plugin"
-github: "jenkinsci/emotional-jenkins-plugin"
+github: &gh "jenkinsci/emotional-jenkins-plugin"
 issues:
-  - jira: '16052'  # emotional-jenkins-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/emotional-jenkins-plugin"
 developers:
-  - "kiy0taka"
+  - ldap: "kiy0taka"
+    github: "kiy0taka"  
+  - ldap: "ayyYoSam"
+    github: "ayyYoSam"
+  - ldap: "mPokornyETM"
+    github: "mPokornyETM"
+  - ldap: "ambarox"
+    github: "ambarox"
+manageGitHubPermissions: true
+cd:
+  enabled: true
+
