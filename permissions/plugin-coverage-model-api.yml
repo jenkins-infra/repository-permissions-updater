@@ -1,0 +1,14 @@
+---
+name: "coverage-model-api"
+github: &gh "jenkinsci/coverage-model-api-plugin"
+issues:
+  - github: *gh
+paths:
+  - "io/jenkins/plugins/coverage-model-api"
+developers:
+  - "drulli"
+security:
+  contacts:
+    jira: "cloudbees_security_members"
+cd:
+  enabled: true
