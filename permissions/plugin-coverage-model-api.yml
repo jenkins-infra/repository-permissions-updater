@@ -1,0 +1,13 @@
+---
+name: "coverage-model-api"
+github: &GH "jenkinsci/coverage-model-api-plugin"
+paths:
+- "io/jenkins/plugins/coverage-model-api"
+developers:
+  - ldap: "drulli"
+    github: "uhafner"
+manageGitHubPermissions: true
+issues:
+  - github: *GH
+cd:
+  enabled: true
