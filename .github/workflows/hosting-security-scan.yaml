@@ -74,7 +74,7 @@ jobs:
           cache: maven
 
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@v4.39.1
+        uses: github/codeql-action/init@v4.39.5
         with:
           languages: java
           config: |
@@ -85,11 +85,11 @@ jobs:
             - codeql/java-queries:AlertSuppressionAnnotations.ql
 
       - name: Autobuild
-        uses: github/codeql-action/autobuild@v4.39.1
+        uses: github/codeql-action/autobuild@v4.39.5
 
       - name: Run CodeQL
         id: generate-sarif
-        uses: github/codeql-action/analyze@v4.39.1
+        uses: github/codeql-action/analyze@v4.39.5
         with:
           category: Jenkins Security Scan
           upload: never
