@@ -6,6 +6,10 @@ issues:
 paths:
   - "com/blackducksoftware/integration/blackduck-detect"
 developers:
-  - "dmamidibd"
-  - "devmehtabd"
-  - "bdsoss"
+  - ldap: "dmamidibd"
+    github: "dmamidibd"
+  - ldap: "fzhengbd"
+    github: "fzhengbd"
+  - ldap: "dterrybd"
+    github: "dterrybd"
+manageGitHubPermissions: true
