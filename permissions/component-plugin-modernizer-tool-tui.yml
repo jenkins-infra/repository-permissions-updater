@@ -1,0 +1,13 @@
+---
+name: "plugin-modernizer-tui"
+github: &GH "jenkins-infra/plugin-modernizer-tool"
+issues:
+  - github: *GH
+paths:
+  - "io/jenkins/plugin-modernizer/plugin-modernizer-tui"
+developers:
+  - ldap: "jonesbusy"
+    github: "jonesbusy"
+manageGitHubPermissions: false
+cd:
+  enabled: true

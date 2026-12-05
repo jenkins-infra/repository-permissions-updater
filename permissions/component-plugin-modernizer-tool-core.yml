@@ -6,7 +6,8 @@ issues:
 paths:
   - "io/jenkins/plugin-modernizer/plugin-modernizer-core"
 developers:
-  - "poddingue"
-  - "jonesbusy"
+  - ldap: "jonesbusy"
+    github: "jonesbusy"
+manageGitHubPermissions: false
 cd:
   enabled: true
