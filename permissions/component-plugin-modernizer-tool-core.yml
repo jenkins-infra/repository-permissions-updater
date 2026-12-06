@@ -8,6 +8,8 @@ paths:
 developers:
   - ldap: "jonesbusy"
     github: "jonesbusy"
+  - ldap: "krisstern"
+    github: "krisstern"
 manageGitHubPermissions: false
 cd:
   enabled: true
