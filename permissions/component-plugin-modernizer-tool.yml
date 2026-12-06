@@ -11,5 +11,7 @@ paths:
 developers:
   - ldap: "jonesbusy"
     github: "jonesbusy"
+  - ldap: "krisstern"
+    github: "krisstern"
 cd:
   enabled: true
