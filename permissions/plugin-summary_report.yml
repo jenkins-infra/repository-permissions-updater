@@ -4,7 +4,6 @@ github:  &gh "jenkinsci/summary_report-plugin"
 cd:
   enabled: true
 issues:
-  - jira: '17534'  # summary_report-plugin
   - github: *gh
 paths:
   - "org/jenkins-ci/plugins/summary_report"
