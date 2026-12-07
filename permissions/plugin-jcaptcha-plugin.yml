@@ -5,9 +5,7 @@ issues:
   - github: *GH
 paths:
   - "org/jenkins-ci/plugins/jcaptcha-plugin"
-developers:
-  - ldap: "jonesbusy"
-    github: "jonesbusy"
+developers: []
 manageGitHubPermissions: true
 cd:
   enabled: true
