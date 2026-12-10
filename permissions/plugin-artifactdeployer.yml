@@ -6,7 +6,18 @@ issues:
 paths:
   - "org/jenkins-ci/plugins/artifactdeployer"
 developers:
-  - "alecharp"
-  - "gbois"
-  - "seanturner83"
-  - "mPokornyETM"
+  - ldap: "alecharp"
+    github: "alecharp"
+  - ldap: "gbois"
+    github: "gbois"
+  - ldap: "seanturner83"
+    github: "seanturner83"
+  - ldap: "mPokornyETM"
+    github: "mPokornyETM"
+  - ldap: "vidhumahajan"
+    github: "vidhumahajan"
+  - ldap: "ambarox"
+    github: "ambarox"
+  - ldap: "ayyYoSam"
+    github: "ayyYoSam"
+manageGitHubPermissions: true
