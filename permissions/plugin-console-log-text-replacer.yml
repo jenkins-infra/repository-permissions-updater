@@ -1,0 +1,9 @@
+---
+name: "console-log-text-replacer"
+github: "jenkinsci/console-log-text-replacer-plugin"
+paths:
+  - "com/tzachsolomon/jenkins/plugins/console-log-text-replacer"
+developers:
+  - ldap: "tzach_solomon"
+    github: "tzachs"
+manageGitHubPermissions: true
