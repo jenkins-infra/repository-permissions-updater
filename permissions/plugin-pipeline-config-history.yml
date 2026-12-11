@@ -15,3 +15,6 @@ developers:
   - ldap: "tzach_solomon"
     github: "tzachs"
 manageGitHubPermissions: true
+cd:
+  enabled: true
+  exclusive: false
