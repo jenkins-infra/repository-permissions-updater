@@ -6,6 +6,12 @@ issues:
 paths:
   - "org/jenkins-ci/plugins/pipeline-config-history"
 developers:
-  - "jochenafuerbacher"
-  - "robinschulz"
-  - "stefanbrausch"
+  - ldap: "jochenafuerbacher"
+    github: "Jochen-A-Fuerbacher"
+  - ldap: "robinschulz"
+    github: "RobinRSchulz"
+  - ldap: "stefanbrausch"
+    github: "stefanbrausch"
+  - ldap: "tzach_solomon"
+    github: "tzachs"
+manageGitHubPermissions: true
