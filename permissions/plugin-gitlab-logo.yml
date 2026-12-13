@@ -1,8 +1,8 @@
 ---
 name: "gitlab-logo"
-github: "jenkinsci/gitlab-logo-plugin"
+github: &gh "jenkinsci/gitlab-logo-plugin"
 issues:
-  - jira: '20320'  # gitlab-logo-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/gitlab-logo"
 developers:

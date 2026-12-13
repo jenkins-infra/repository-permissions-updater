@@ -1,8 +1,8 @@
 ---
 name: themis
-github: "jenkinsci/themis-plugin"
+github: &gh "jenkinsci/themis-plugin"
 issues:
-  - jira: '23181'  # themis-plugin
+  - github: *gh
 paths:
   - org/jenkins-ci/plugins/themis
 developers:

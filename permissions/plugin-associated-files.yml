@@ -1,8 +1,8 @@
 ---
 name: "associated-files"
-github: "jenkinsci/associated-files-plugin"
+github: &gh "jenkinsci/associated-files-plugin"
 issues:
-  - jira: '17473'  # associated-files-plugin
+  - github: *gh
 paths:
   - "org/jenkinsci/plugins/associated-files"
 developers: []

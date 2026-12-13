@@ -1,8 +1,8 @@
 ---
 name: "rb"
-github: "jenkinsci/rb-plugin"
+github: &gh "jenkinsci/rb-plugin"
 issues:
-  - jira: '24655'  # rb-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/rb"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "simple-pull-request-job"
-github: "jenkinsci/simple-pull-request-job-plugin"
+github: &gh "jenkinsci/simple-pull-request-job-plugin"
 issues:
-  - jira: '23623'  # simple-pull-request-job-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/simple-pull-request-job"
 developers:

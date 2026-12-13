@@ -1,8 +1,8 @@
 ---
 name: "zos-connector"
-github: "jenkinsci/zos-connector-plugin"
+github: &gh "jenkinsci/zos-connector-plugin"
 issues:
-  - jira: '20638'  # zos-connector-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/zos-connector"
 developers:

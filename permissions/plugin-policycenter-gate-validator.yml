@@ -1,8 +1,8 @@
 ---
 name: "policycenter-gate-validator"
-github: "jenkinsci/policycenter-gate-validator-plugin"
+github: &gh "jenkinsci/policycenter-gate-validator-plugin"
 issues:
-  - jira: '21688'  # policycenter-gate-validator-plugin
+  - github: *gh
 paths:
   - "com/parasoft/policycenter-gate-validator"
 developers:

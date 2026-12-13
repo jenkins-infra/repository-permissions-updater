@@ -1,8 +1,8 @@
 ---
 name: "pretest-commit"
-github: "jenkinsci/pretested-integration-plugin"
+github: &gh "jenkinsci/pretested-integration-plugin"
 issues:
-  - jira: '17627'
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/pretest-commit"
 developers:

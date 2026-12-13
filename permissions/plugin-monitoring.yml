@@ -1,8 +1,8 @@
 ---
 name: "monitoring"
-github: "jenkinsci/monitoring-plugin"
+github: &gh "jenkinsci/monitoring-plugin"
 issues:
-  - jira: '15958'  # monitoring-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/monitoring"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "vagrant"
-github: "jenkinsci/vagrant-plugin"
+github: &gh "jenkinsci/vagrant-plugin"
 issues:
-  - jira: '17601'  # vagrant-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/vagrant"
   - "org/jenkins-ci/ruby-plugins/vagrant"

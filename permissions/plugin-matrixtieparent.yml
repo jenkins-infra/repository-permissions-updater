@@ -1,8 +1,8 @@
 ---
 name: "matrixtieparent"
-github: "jenkinsci/matrixtieparent-plugin"
+github: &gh "jenkinsci/matrixtieparent-plugin"
 issues:
-  - jira: '15800'  # matrixtieparent-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/matrixtieparent"
 developers: []

@@ -1,8 +1,8 @@
 ---
 name: "polarion"
-github: "jenkinsci/polarion-plugin"
+github: &gh "jenkinsci/polarion-plugin"
 issues:
-  - jira: '15565'  # polarion-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/polarion"
 developers: []

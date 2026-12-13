@@ -1,8 +1,8 @@
 ---
 name: "mdt-deployment"
-github: "jenkinsci/mdt-deployment-plugin"
+github: &gh "jenkinsci/mdt-deployment-plugin"
 issues:
-  - jira: '21478'  # mdt-deployment-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/mdt-deployment"
 developers:

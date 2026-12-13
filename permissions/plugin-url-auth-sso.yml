@@ -1,8 +1,8 @@
 ---
 name: "url-auth-sso"
-github: "jenkinsci/url-auth-sso-plugin"
+github: &gh "jenkinsci/url-auth-sso-plugin"
 issues:
-  - jira: '21476'  # url-auth-sso-plugin
+  - github: *gh
 paths:
   - "cf/pgmann/plugins/url-auth-sso"
 developers:

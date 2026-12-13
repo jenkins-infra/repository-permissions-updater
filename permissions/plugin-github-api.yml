@@ -1,10 +1,10 @@
 ---
 name: "github-api"
-github: "jenkinsci/github-api-plugin"
+github: &gh "jenkinsci/github-api-plugin"
 cd:
   enabled: true
 issues:
-  - jira: '17496'  # github-api-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/github-api"
 developers:

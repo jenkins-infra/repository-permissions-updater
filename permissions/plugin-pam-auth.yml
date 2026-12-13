@@ -1,8 +1,8 @@
 ---
 name: "pam-auth"
-github: "jenkinsci/pam-auth-plugin"
+github: &gh "jenkinsci/pam-auth-plugin"
 issues:
-  - jira: '17502'  # pam-auth-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/pam-auth"
 developers:

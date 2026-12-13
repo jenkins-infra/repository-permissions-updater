@@ -1,8 +1,8 @@
 ---
 name: "testInProgress"
-github: "jenkinsci/testInProgress-plugin"
+github: &gh "jenkinsci/testInProgress-plugin"
 issues:
-  - jira: '17325'  # testInProgress-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/testInProgress"
 developers:

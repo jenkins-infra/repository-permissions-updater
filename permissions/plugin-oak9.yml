@@ -10,7 +10,7 @@ developers:
   - "rpateloak9"
   - "awright_oak9"
 issues:
-  - jira: 28631
+  - github: *GH
 cd:
   enabled: true
   exclusive: false

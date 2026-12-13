@@ -1,8 +1,8 @@
 ---
 name: "veracode-scanner"
-github: "jenkinsci/veracode-scanner-plugin"
+github: &gh "jenkinsci/veracode-scanner-plugin"
 issues:
-  - jira: '17621'  # veracode-scanner-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/veracode-scanner"
 developers:

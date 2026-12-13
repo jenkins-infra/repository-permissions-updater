@@ -1,8 +1,8 @@
 ---
 name: "heavy-job"
-github: "jenkinsci/heavy-job-plugin"
+github: &gh "jenkinsci/heavy-job-plugin"
 issues:
-  - jira: '16006'  # heavy-job-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/heavy-job"
 developers: []

@@ -1,8 +1,8 @@
 ---
 name: "scoverage"
-github: "jenkinsci/scoverage-plugin"
+github: &gh "jenkinsci/scoverage-plugin"
 issues:
-  - jira: '18731'  # scoverage-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/scoverage"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "libvirt-slave"
-github: "jenkinsci/libvirt-agent-plugin"
+github: &gh "jenkinsci/libvirt-agent-plugin"
 issues:
-  - jira: '15985'  # libvirt-slave-plugin
+  - github: *gh
 paths:
   - "hudson/plugins/libvirt/libvirt-slave"
   - "org/jenkins-ci/plugins/libvirt-slave"

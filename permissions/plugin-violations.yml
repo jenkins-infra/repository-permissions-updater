@@ -2,7 +2,6 @@
 name: "violations"
 github: &gh "jenkinsci/violations-plugin"
 issues:
-  - jira: '15497'  # violations-plugin
   - github: *gh
 # Block creation of new releases. If you want to release the plugin, contact the Jenkins security team about SECURITY-2913.
 releaseBlocked: true

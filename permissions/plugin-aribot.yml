@@ -6,6 +6,6 @@ paths:
 developers:
 - "tejs"
 issues:
-  - jira: 29129
+  - github: *GH
 cd:
   enabled: true

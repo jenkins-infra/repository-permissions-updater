@@ -1,10 +1,10 @@
 ---
 name: "okhttp-api"
-github: "jenkinsci/okhttp-api-plugin"
+github: &gh "jenkinsci/okhttp-api-plugin"
 cd:
   enabled: true
 issues:
-  - jira: '27251'  # okhttp-api-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/okhttp-api"
 developers:

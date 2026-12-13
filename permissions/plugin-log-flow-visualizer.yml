@@ -7,4 +7,4 @@ developers:
 - "thavlice"
 - "judovana"
 issues:
-  - jira: 29522
+  - github: *GH

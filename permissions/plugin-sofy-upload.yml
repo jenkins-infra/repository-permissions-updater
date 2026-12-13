@@ -6,4 +6,4 @@ paths:
 developers:
   - "sofy_official"
 issues:
-  - jira: 28632
+  - github: *GH

@@ -1,8 +1,8 @@
 ---
 name: "crowd"
-github: "jenkinsci/crowd-plugin"
+github: &gh "jenkinsci/crowd-plugin"
 issues:
-  - jira: '15601'  # crowd-plugin
+  - github: *gh
 paths:
   - "com/ds/tools/hudson/crowd"
 developers: []

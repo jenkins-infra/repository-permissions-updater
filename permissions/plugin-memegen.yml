@@ -1,8 +1,8 @@
 ---
 name: "memegen"
-github: "jenkinsci/memegen-plugin"
+github: &gh "jenkinsci/memegen-plugin"
 issues:
-  - jira: '16526'
+  - github: *gh
 paths:
   - "hudson/plugins/memegen/memegen"
 developers:

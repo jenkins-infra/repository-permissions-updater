@@ -1,8 +1,8 @@
 ---
 name: "continuum"
-github: "jenkinsci/continuum-plugin"
+github: &gh "jenkinsci/continuum-plugin"
 issues:
-  - jira: '23180'  # continuum-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/continuum"
 developers:

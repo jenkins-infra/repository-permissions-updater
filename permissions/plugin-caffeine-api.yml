@@ -11,7 +11,7 @@ developers:
   - "alecharp"
   - "bitwiseman"
 issues:
-  - jira: 28622
+  - github: *GH
 cd:
   enabled: true
 security:

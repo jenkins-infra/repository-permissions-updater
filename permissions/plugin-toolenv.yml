@@ -1,8 +1,8 @@
 ---
 name: "toolenv"
-github: "jenkinsci/toolenv-plugin"
+github: &gh "jenkinsci/toolenv-plugin"
 issues:
-  - jira: '16058'  # toolenv-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/toolenv"
 developers:

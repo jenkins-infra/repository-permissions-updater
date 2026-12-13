@@ -1,8 +1,8 @@
 ---
 name: "icedq"
-github: "jenkinsci/icedq-plugin"
+github: &gh "jenkinsci/icedq-plugin"
 issues:
-  - jira: '23620'  # icedq-plugin
+  - github: *gh
 paths:
   - "com/icedq/ci/plugin/icedq"
 developers:

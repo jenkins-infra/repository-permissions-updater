@@ -1,8 +1,8 @@
 ---
 name: "itest"
-github: "jenkinsci/itest-plugin"
+github: &gh "jenkinsci/itest-plugin"
 issues:
-  - jira: '23444'  # itest-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/itest"
 developers:

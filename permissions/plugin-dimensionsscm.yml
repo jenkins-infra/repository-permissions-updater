@@ -1,8 +1,8 @@
 ---
 name: "dimensionsscm"
-github: "jenkinsci/dimensionsscm-plugin"
+github: &gh "jenkinsci/dimensionsscm-plugin"
 issues:
-  - jira: '15971'  # dimensionsscm-plugin
+  - github: *gh
 paths:
   - "hudson/plugins/dimensionsscm"
   - "org/jenkins-ci/plugins/dimensionsscm"

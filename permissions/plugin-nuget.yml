@@ -1,8 +1,8 @@
 ---
 name: "nuget"
-github: "jenkinsci/nuget-plugin"
+github: &gh "jenkinsci/nuget-plugin"
 issues:
-  - jira: '17651'  # nuget-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/nuget"
 developers:

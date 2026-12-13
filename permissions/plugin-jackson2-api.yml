@@ -1,10 +1,10 @@
 ---
 name: "jackson2-api"
-github: "jenkinsci/jackson2-api-plugin"
+github: &gh "jenkinsci/jackson2-api-plugin"
 cd:
   enabled: true
 issues:
-  - jira: '23528'  # jackson2-api-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/jackson2-api"
 developers:

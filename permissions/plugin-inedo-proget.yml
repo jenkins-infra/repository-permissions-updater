@@ -1,8 +1,8 @@
 ---
 name: "inedo-proget"
-github: "jenkinsci/inedo-proget-plugin"
+github: &gh "jenkinsci/inedo-proget-plugin"
 issues:
-  - jira: '21464'  # inedo-proget-plugin
+  - github: *gh
 paths:
   - "com/inedo/proget/inedo-proget"
 developers:

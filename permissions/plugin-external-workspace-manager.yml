@@ -1,8 +1,8 @@
 ---
 name: "external-workspace-manager"
-github: "jenkinsci/external-workspace-manager-plugin"
+github: &gh "jenkinsci/external-workspace-manager-plugin"
 issues:
-  - jira: '21473'  # external-workspace-manager-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/external-workspace-manager"
 developers:

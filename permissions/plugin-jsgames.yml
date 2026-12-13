@@ -1,8 +1,8 @@
 ---
 name: "jsgames"
-github: "jenkinsci/jsgames-plugin"
+github: &gh "jenkinsci/jsgames-plugin"
 issues:
-  - jira: '16110'  # jsgames-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/jsgames"
 developers: []

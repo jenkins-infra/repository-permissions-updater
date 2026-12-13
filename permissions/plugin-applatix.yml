@@ -1,8 +1,8 @@
 ---
 name: "applatix"
-github: "jenkinsci/applatix-plugin"
+github: &gh "jenkinsci/applatix-plugin"
 issues:
-  - jira: '22722'  # applatix-plugin
+  - github: *gh
 paths:
   - "com/applatix/jenkins/applatix"
 developers:

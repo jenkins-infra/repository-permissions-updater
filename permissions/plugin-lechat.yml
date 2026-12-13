@@ -1,8 +1,8 @@
 ---
 name: "lechat"
-github: "jenkinsci/lechat-plugin"
+github: &gh "jenkinsci/lechat-plugin"
 issues:
-  - jira: '17420'  # lechat-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/lechat"
 developers: []

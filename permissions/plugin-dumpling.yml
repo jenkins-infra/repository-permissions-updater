@@ -1,8 +1,8 @@
 ---
 name: "dumpling"
-github: "jenkinsci/dumpling-plugin"
+github: &gh "jenkinsci/dumpling-plugin"
 issues:
-  - jira: '21705'  # dumpling-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/dumpling"
 developers:

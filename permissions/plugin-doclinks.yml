@@ -2,7 +2,6 @@
 name: "doclinks"
 github: &gh "jenkinsci/doclinks-plugin"
 issues:
-  - jira: '15740'  # doclinks-plugin
   - github: *gh
 paths:
   - "org/jenkinsci/plugins/doclinks"

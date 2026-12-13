@@ -1,8 +1,8 @@
 ---
 name: "pitmutation"
-github: "jenkinsci/pitmutation-plugin"
+github: &gh "jenkinsci/pitmutation-plugin"
 issues:
-  - jira: '18121'  # pitmutation-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/pitmutation"
 developers:

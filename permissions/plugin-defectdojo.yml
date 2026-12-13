@@ -6,6 +6,6 @@ paths:
 developers:
 - "eu_david"
 issues:
-  - jira: 29421
+  - github: *GH
 cd:
   enabled: true

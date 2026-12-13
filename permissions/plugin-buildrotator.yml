@@ -1,8 +1,8 @@
 ---
 name: "buildrotator"
-github: "jenkinsci/buildrotator-plugin"
+github: &gh "jenkinsci/buildrotator-plugin"
 issues:
-  - jira: '21931'  # buildrotator-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/buildrotator"
 developers:

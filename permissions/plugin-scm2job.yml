@@ -1,8 +1,8 @@
 ---
 name: "scm2job"
-github: "jenkinsci/scm2job-plugin"
+github: &gh "jenkinsci/scm2job-plugin"
 issues:
-  - jira: '16923'  # scm2job-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/scm2job"
 developers:

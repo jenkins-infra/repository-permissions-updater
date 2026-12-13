@@ -1,8 +1,8 @@
 ---
 name: "copado"
-github: "jenkinsci/copado-plugin"
+github: &gh "jenkinsci/copado-plugin"
 issues:
-  - jira: '21033'  # copado-plugin
+  - github: *gh
 paths:
   - "com/copado/jenkins/copado"
 developers:

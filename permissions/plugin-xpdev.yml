@@ -1,8 +1,8 @@
 ---
 name: "xpdev"
-github: "jenkinsci/xpdev-plugin"
+github: &gh "jenkinsci/xpdev-plugin"
 issues:
-  - jira: '17492'  # xpdev-plugin
+  - github: *gh
 paths:
   - "com/cloudbees/jenkins/plugins/xpdev"
 developers: []

@@ -6,6 +6,6 @@ paths:
 developers:
 - "vmummadi"
 issues:
-  - jira: 29130
+  - github: *GH
 cd:
   enabled: true

@@ -1,8 +1,8 @@
 ---
 name: "ssh-steps"
-github: "jenkinsci/ssh-steps-plugin"
+github: &gh "jenkinsci/ssh-steps-plugin"
 issues:
-  - jira: '23921'  # ssh-steps-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/ssh-steps"
 developers:

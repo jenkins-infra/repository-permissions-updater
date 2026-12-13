@@ -1,8 +1,8 @@
 ---
 name: "rundeck"
-github: "jenkinsci/rundeck-plugin"
+github: &gh "jenkinsci/rundeck-plugin"
 issues:
-  - jira: '15941'  # rundeck-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/rundeck"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "azure-vmss"
-github: "jenkinsci/azure-vmss-plugin"
+github: &gh "jenkinsci/azure-vmss-plugin"
 issues:
-  - jira: '23173'  # azure-vmss-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/azure-vmss"
 developers:

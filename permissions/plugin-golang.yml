@@ -1,8 +1,8 @@
 ---
 name: "golang"
-github: "jenkinsci/golang-plugin"
+github: &gh "jenkinsci/golang-plugin"
 issues:
-  - jira: '18768'  # golang-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/golang"
 cd:

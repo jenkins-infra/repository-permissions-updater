@@ -1,8 +1,8 @@
 ---
 name: "gem-publisher"
-github: "jenkinsci/gem-publisher-plugin"
+github: &gh "jenkinsci/gem-publisher-plugin"
 issues:
-  - jira: '18020'  # gem-publisher-plugin
+  - github: *gh
 paths:
   - "net/arangamani/jenkins/gem-publisher"
 developers: []

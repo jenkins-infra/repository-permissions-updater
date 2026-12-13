@@ -1,8 +1,8 @@
 ---
 name: "essentials"
-github: "jenkinsci/evergreen-plugin"
+github: &gh "jenkinsci/evergreen-plugin"
 issues:
-  - jira: '23546'  # evergreen-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/essentials"
 developers:

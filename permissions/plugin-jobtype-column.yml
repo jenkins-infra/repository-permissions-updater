@@ -1,8 +1,8 @@
 ---
 name: "jobtype-column"
-github: "jenkinsci/jobtype-column-plugin"
+github: &gh "jenkinsci/jobtype-column-plugin"
 issues:
-  - jira: '15703'  # jobtype-column-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/jobtype-column"
   - "org/jvnet/hudson/plugins/jobtype-column"

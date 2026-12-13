@@ -1,8 +1,8 @@
 ---
 name: "powershell"
-github: "jenkinsci/powershell-plugin"
+github: &gh "jenkinsci/powershell-plugin"
 issues:
-  - jira: '16044'  # powershell-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/powershell"
 developers:

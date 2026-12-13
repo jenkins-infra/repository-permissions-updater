@@ -1,8 +1,8 @@
 ---
 name: "codescanner"
-github: "jenkinsci/codescanner-plugin"
+github: &gh "jenkinsci/codescanner-plugin"
 issues:
-  - jira: '16053'  # codescanner-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/codescanner"
 developers: []

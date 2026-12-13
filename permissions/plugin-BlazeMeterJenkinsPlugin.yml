@@ -1,8 +1,8 @@
 ---
 name: "BlazeMeterJenkinsPlugin"
-github: "jenkinsci/blazemeter-plugin"
+github: &gh "jenkinsci/blazemeter-plugin"
 issues:
-  - jira: '17508'  # blazemeterjenkinsplugin-plugin
+  - github: *gh
 paths:
   - "com/blazemeter/plugins/BlazeMeterJenkinsPlugin"
 developers:

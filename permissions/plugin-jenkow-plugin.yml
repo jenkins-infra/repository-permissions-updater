@@ -1,8 +1,8 @@
 ---
 name: "jenkow-plugin"
-github: "jenkinsci/jenkow-plugin"
+github: &gh "jenkinsci/jenkow-plugin"
 issues:
-  - jira: '16925'  # jenkow-plugin
+  - github: *gh
 paths:
   - "com/cisco/step/jenkins/plugins/jenkow-plugin"
 developers: []

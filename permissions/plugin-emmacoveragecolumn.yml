@@ -1,8 +1,8 @@
 ---
 name: "emmacoveragecolumn"
-github: "jenkinsci/emmacoveragecolumn-plugin"
+github: &gh "jenkinsci/emmacoveragecolumn-plugin"
 issues:
-  - jira: '16014'  # emmacoveragecolumn-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/emmacoveragecolumn"
 developers: []

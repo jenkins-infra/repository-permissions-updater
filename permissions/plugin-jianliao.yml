@@ -1,8 +1,8 @@
 ---
 name: "jianliao"
-github: "jenkinsci/jianliao-plugin"
+github: &gh "jenkinsci/jianliao-plugin"
 issues:
-  - jira: '20633'  # jianliao-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/jianliao"
 developers:

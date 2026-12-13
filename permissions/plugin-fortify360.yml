@@ -1,8 +1,8 @@
 ---
 name: "fortify360"
-github: "jenkinsci/fortify360-plugin"
+github: &gh "jenkinsci/fortify360-plugin"
 issues:
-  - jira: '15742'  # fortify360-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/fortify360/fortify360"
 developers: []

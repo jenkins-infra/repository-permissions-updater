@@ -1,8 +1,8 @@
 ---
 name: "urbancode-velocity"
-github: "jenkinsci/urbancode-velocity-plugin"
+github: &gh "jenkinsci/urbancode-velocity-plugin"
 issues:
-  - jira: '23936'  # urbancode-velocity-plugin
+  - github: *gh
 paths:
   - "com/ibm/devops/urbancode-velocity"
 developers:

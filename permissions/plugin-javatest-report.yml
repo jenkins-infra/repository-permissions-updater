@@ -1,8 +1,8 @@
 ---
 name: "javatest-report"
-github: "jenkinsci/javatest-report-plugin"
+github: &gh "jenkinsci/javatest-report-plugin"
 issues:
-  - jira: '15555'  # javatest-report-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/javatest-report"
   - "org/jvnet/hudson/plugins/javatest-report"

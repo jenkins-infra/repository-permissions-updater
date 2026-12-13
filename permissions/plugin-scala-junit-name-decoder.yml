@@ -1,8 +1,8 @@
 ---
 name: "scala-junit-name-decoder"
-github: "jenkinsci/scala-junit-name-decoder-plugin"
+github: &gh "jenkinsci/scala-junit-name-decoder-plugin"
 issues:
-  - jira: '17637'  # scala-junit-name-decoder-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/scala-junit-name-decoder"
 developers: []

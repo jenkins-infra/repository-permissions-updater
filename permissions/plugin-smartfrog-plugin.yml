@@ -1,8 +1,8 @@
 ---
 name: "smartfrog-plugin"
-github: "jenkinsci/smartfrog-plugin"
+github: &gh "jenkinsci/smartfrog-plugin"
 issues:
-  - jira: '18055'  # smartfrog-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/smartfrog-plugin"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "screenrecorder"
-github: "jenkinsci/screenrecorder-plugin"
+github: &gh "jenkinsci/screenrecorder-plugin"
 issues:
-  - jira: '27228'  # screenrecorder-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/screenrecorder"
 developers:

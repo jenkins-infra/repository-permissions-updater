@@ -1,8 +1,8 @@
 ---
 name: "scripted-cloud-plugin"
-github: "jenkinsci/scripted-cloud-plugin"
+github: &gh "jenkinsci/scripted-cloud-plugin"
 issues:
-  - jira: '17453'  # scripted-cloud-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/scripted-cloud-plugin"
 developers: []

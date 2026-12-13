@@ -1,8 +1,8 @@
 ---
 name: "partyparrotstatus"
-github: "jenkinsci/partyparrotstatus-plugin"
+github: &gh "jenkinsci/partyparrotstatus-plugin"
 issues:
-  - jira: '23456'  # partyparrotstatus-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/partyparrotstatus"
 developers:

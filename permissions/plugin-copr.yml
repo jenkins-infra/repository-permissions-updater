@@ -1,8 +1,8 @@
 ---
 name: "copr"
-github: "jenkinsci/copr-plugin"
+github: &gh "jenkinsci/copr-plugin"
 issues:
-  - jira: '18759'  # copr-plugin
+  - github: *gh
 paths:
   - "org/fedoraproject/jenkins/plugins/copr"
 developers:

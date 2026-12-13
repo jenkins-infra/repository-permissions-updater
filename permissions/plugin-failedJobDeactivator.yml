@@ -1,8 +1,8 @@
 ---
 name: "failedJobDeactivator"
-github: "jenkinsci/failedjobdeactivator-plugin"
+github: &gh "jenkinsci/failedjobdeactivator-plugin"
 issues:
-  - jira: '18136'
+  - github: *gh
 paths:
   - "de/einsundeins/jenkins/plugins/failedjobdeactivator/failedJobDeactivator"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "mansion-cloud"
-github: "jenkinsci/mansion-cloud-plugin"
+github: &gh "jenkinsci/mansion-cloud-plugin"
 issues:
-  - jira: '18748'  # mansion-cloud-plugin
+  - github: *gh
 paths:
   - "com/cloudbees/jenkins/plugins/mansion-cloud"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "mantis"
-github: "jenkinsci/mantis-plugin"
+github: &gh "jenkinsci/mantis-plugin"
 issues:
-  - jira: '15517'  # mantis-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/mantis"
 developers:

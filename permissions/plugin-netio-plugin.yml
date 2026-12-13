@@ -1,8 +1,8 @@
 ---
 name: "netio-plugin"
-github: "jenkinsci/netio-plugin"
+github: &gh "jenkinsci/netio-plugin"
 issues:
-  - jira: '17642'  # netio-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/netio-plugin"
 developers: []

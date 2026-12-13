@@ -1,8 +1,8 @@
 ---
 name: "jenkins-tag-cloud-plugin"
-github: "jenkinsci/tag-cloud-plugin"
+github: &gh "jenkinsci/tag-cloud-plugin"
 issues:
-  - jira: '17484'  # jenkins-tag-cloud-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/jenkins-tag-cloud-plugin"
 developers: []

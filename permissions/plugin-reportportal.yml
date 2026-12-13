@@ -1,8 +1,8 @@
 ---
 name: "reportportal"
-github: "jenkinsci/reportportal-plugin"
+github: &gh "jenkinsci/reportportal-plugin"
 issues:
-  - jira: '23047'  # reportportal-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/reportportal"
 developers:

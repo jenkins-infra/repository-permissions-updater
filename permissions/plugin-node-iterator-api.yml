@@ -1,8 +1,8 @@
 ---
 name: "node-iterator-api"
-github: "jenkinsci/node-iterator-api-plugin"
+github: &gh "jenkinsci/node-iterator-api-plugin"
 issues:
-  - jira: '18151'  # node-iterator-api-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/node-iterator-api"
 developers:

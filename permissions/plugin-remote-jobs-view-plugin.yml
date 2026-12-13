@@ -1,8 +1,8 @@
 ---
 name: "remote-jobs-view-plugin"
-github: "jenkinsci/remote-jobs-view-plugin"
+github: &gh "jenkinsci/remote-jobs-view-plugin"
 issues:
-  - jira: '20846'  # remote-jobs-view-plugin
+  - github: *gh
 paths:
   - "com/sap/jenkinsci/remote-jobs-view-plugin"
 developers:

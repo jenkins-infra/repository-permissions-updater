@@ -1,8 +1,8 @@
 ---
 name: "neoload-jenkins-plugin"
-github: "jenkinsci/neoload-plugin"
+github: &gh "jenkinsci/neoload-plugin"
 issues:
-  - jira: '18149'  # neoload-jenkins-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/neoload-jenkins-plugin"
 developers:

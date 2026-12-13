@@ -1,8 +1,8 @@
 ---
 name: "logstash"
-github: "jenkinsci/logstash-plugin"
+github: &gh "jenkinsci/logstash-plugin"
 issues:
-  - jira: '17517'  # logstash-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/logstash"
 developers:

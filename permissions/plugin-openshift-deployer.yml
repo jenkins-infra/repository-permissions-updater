@@ -1,8 +1,8 @@
 ---
 name: "openshift-deployer"
-github: "jenkinsci/openshift-deployer-plugin"
+github: &gh "jenkinsci/openshift-deployer-plugin"
 issues:
-  - jira: '19921'  # openshift-deployer-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/openshift-deployer"
 developers:

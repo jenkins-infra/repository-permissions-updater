@@ -1,8 +1,8 @@
 ---
 name: "sensedia-api-platform"
-github: "jenkinsci/sensedia-api-platform-plugin"
+github: &gh "jenkinsci/sensedia-api-platform-plugin"
 issues:
-  - jira: '23544'  # sensedia-api-platform-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/sensedia-api-platform"
 developers:

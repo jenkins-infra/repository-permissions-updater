@@ -1,8 +1,8 @@
 ---
 name: "sse-gateway"
-github: "jenkinsci/sse-gateway-plugin"
+github: &gh "jenkinsci/sse-gateway-plugin"
 issues:
-  - jira: '21477'  # sse-gateway-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/sse-gateway"
 developers:

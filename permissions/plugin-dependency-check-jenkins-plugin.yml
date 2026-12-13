@@ -1,8 +1,8 @@
 ---
 name: "dependency-check-jenkins-plugin"
-github: "jenkinsci/dependency-check-plugin"
+github: &gh "jenkinsci/dependency-check-plugin"
 issues:
-  - jira: '18029'  # dependency-check-jenkins-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/dependency-check-jenkins-plugin"
 developers:

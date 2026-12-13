@@ -1,8 +1,8 @@
 ---
 name: "thucydides"
-github: "jenkinsci/thucydides-plugin"
+github: &gh "jenkinsci/thucydides-plugin"
 issues:
-  - jira: '17607'  # thucydides-plugin
+  - github: *gh
 paths:
   - "net/thucydides/jenkins/thucydides"
 developers: []

@@ -1,8 +1,8 @@
 ---
 name: "bearychat"
-github: "jenkinsci/bearychat-plugin"
+github: &gh "jenkinsci/bearychat-plugin"
 issues:
-  - jira: '20643'  # bearychat-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/bearychat"
 developers:

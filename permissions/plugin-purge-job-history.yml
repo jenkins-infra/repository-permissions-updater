@@ -1,8 +1,8 @@
 ---
 name: "purge-job-history"
-github: "jenkinsci/purge-job-history-plugin"
+github: &gh "jenkinsci/purge-job-history-plugin"
 issues:
-  - jira: '20820'  # purge-job-history-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/purge-job-history"
 cd:

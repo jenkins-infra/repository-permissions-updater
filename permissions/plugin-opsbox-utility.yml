@@ -6,6 +6,6 @@ paths:
 developers:
 - "seanly"
 issues:
-  - jira: 29728
+  - github: *GH
 cd:
   enabled: true

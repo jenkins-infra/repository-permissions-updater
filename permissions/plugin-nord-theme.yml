@@ -6,4 +6,4 @@ paths:
 developers:
 - "basil"
 issues:
-  - jira: 29730
+  - github: *GH

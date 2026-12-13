@@ -6,6 +6,6 @@ paths:
 developers:
 - "akalinux"
 issues:
-  - jira: 29731
+  - github: *GH
 cd:
   enabled: true

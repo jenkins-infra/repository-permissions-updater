@@ -1,8 +1,8 @@
 ---
 name: "whitesource"
-github: "jenkinsci/whitesource-plugin"
+github: &gh "jenkinsci/whitesource-plugin"
 issues:
-  - jira: '17558'  # whitesource-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/whitesource"
 developers:

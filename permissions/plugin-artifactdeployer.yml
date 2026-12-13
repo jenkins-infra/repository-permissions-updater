@@ -1,8 +1,8 @@
 ---
 name: "artifactdeployer"
-github: "jenkinsci/artifactdeployer-plugin"
+github: &gh "jenkinsci/artifactdeployer-plugin"
 issues:
-  - jira: '15870'  # artifactdeployer-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/artifactdeployer"
 developers:

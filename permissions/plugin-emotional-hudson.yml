@@ -1,8 +1,8 @@
 ---
 name: "emotional-hudson"
-github: "jenkinsci/emotional-hudson-plugin"
+github: &gh "jenkinsci/emotional-hudson-plugin"
 issues:
-  - jira: '15540'  # emotional-hudson-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/emotional-hudson"
 developers: []

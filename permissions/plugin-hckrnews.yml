@@ -1,8 +1,8 @@
 ---
 name: "hckrnews"
-github: "jenkinsci/hckrnews-plugin"
+github: &gh "jenkinsci/hckrnews-plugin"
 issues:
-  - jira: '18158'  # hckrnews-plugin
+  - github: *gh
 paths:
   - "com/lewuathe/plugins/hckrnews"
 developers: []

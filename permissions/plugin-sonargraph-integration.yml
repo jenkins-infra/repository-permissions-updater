@@ -1,8 +1,8 @@
 ---
 name: "sonargraph-integration"
-github: "jenkinsci/sonargraph-integration-plugin"
+github: &gh "jenkinsci/sonargraph-integration-plugin"
 issues:
-  - jira: '21430'  # sonargraph-integration-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/sonargraph-integration"
 cd:

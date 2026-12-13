@@ -1,8 +1,8 @@
 ---
 name: "build-node-column"
-github: "jenkinsci/build-node-column-plugin"
+github: &gh "jenkinsci/build-node-column-plugin"
 issues:
-  - jira: '17592'  # build-node-column-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/build-node-column"
 developers: []

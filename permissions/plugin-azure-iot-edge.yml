@@ -1,8 +1,8 @@
 ---
 name: "azure-iot-edge"
-github: "jenkinsci/azure-iot-edge-plugin"
+github: &gh "jenkinsci/azure-iot-edge-plugin"
 issues:
-  - jira: '24425'  # azure-iot-edge-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/azure-iot-edge"
 developers:

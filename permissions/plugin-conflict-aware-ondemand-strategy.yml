@@ -6,6 +6,6 @@ paths:
 developers:
   - "jimklimov"
 issues:
-  - jira: 28838
+  - github: *GH
 cd:
   enabled: true

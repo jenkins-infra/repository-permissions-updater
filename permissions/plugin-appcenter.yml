@@ -1,8 +1,8 @@
 ---
 name: "appcenter"
-github: "jenkinsci/appcenter-plugin"
+github: &gh "jenkinsci/appcenter-plugin"
 issues:
-  - jira: '25430'  # appcenter-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/appcenter"
 developers:

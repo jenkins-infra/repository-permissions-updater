@@ -1,8 +1,8 @@
 ---
 name: "capitomcat"
-github: "jenkinsci/capitomcat-plugin"
+github: &gh "jenkinsci/capitomcat-plugin"
 issues:
-  - jira: '18741'  # capitomcat-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/ruby-plugins/capitomcat"
 developers:

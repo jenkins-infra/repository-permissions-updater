@@ -1,8 +1,8 @@
 ---
 name: "bugzilla"
-github: "jenkinsci/bugzilla-plugin"
+github: &gh "jenkinsci/bugzilla-plugin"
 issues:
-  - jira: '15528'  # bugzilla-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/bugzilla"
 developers: []

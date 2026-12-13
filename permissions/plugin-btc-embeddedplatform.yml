@@ -1,8 +1,8 @@
 ---
 name: "btc-embeddedplatform"
-github: "jenkinsci/btc-embeddedplatform-plugin"
+github: &gh "jenkinsci/btc-embeddedplatform-plugin"
 issues:
-  - jira: '24430'  # btc-embeddedplatform-plugin
+  - github: *gh
 paths:
   - "com/btc/ep/btc-embeddedplatform"
 developers:

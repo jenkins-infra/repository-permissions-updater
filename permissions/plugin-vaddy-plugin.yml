@@ -1,8 +1,8 @@
 ---
 name: "vaddy-plugin"
-github: "jenkinsci/vaddy-plugin"
+github: &gh "jenkinsci/vaddy-plugin"
 issues:
-  - jira: '19720'  # vaddy-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/vaddy-plugin"
 developers:

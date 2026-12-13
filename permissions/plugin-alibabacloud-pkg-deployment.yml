@@ -9,4 +9,4 @@ developers:
 - "xiaoxiaoerke"
 - "jenkinstest_yu"
 issues:
-  - jira: 29128
+  - github: *GH

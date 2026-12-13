@@ -1,8 +1,8 @@
 ---
 name: "release-helper"
-github: "jenkinsci/release-helper-plugin"
+github: &gh "jenkinsci/release-helper-plugin"
 issues:
-  - jira: '21691'  # release-helper-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/release-helper"
 developers:

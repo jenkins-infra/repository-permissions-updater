@@ -1,8 +1,8 @@
 ---
 name: "async-http-client"
-github: "jenkinsci/async-http-client-plugin"
+github: &gh "jenkinsci/async-http-client-plugin"
 issues:
-  - jira: '16535'  # async-http-client-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/async-http-client"
   - "org/jenkinsci/plugins/async-http-client"

@@ -1,8 +1,8 @@
 ---
 name: "cluster-stats"
-github: "jenkinsci/cluster-stats-plugin"
+github: &gh "jenkinsci/cluster-stats-plugin"
 issues:
-  - jira: '17540'
+  - github: *gh
 paths:
   - "org/zeroturnaround/cluster-stats"
 developers:

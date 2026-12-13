@@ -1,8 +1,8 @@
 ---
 name: "headspin"
-github: "jenkinsci/headspin-plugin"
+github: &gh "jenkinsci/headspin-plugin"
 issues:
-  - jira: '25821'  # headspin-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/headspin"
 developers:

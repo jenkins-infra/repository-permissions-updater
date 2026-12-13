@@ -1,8 +1,8 @@
 ---
 name: "excludeMatrixParent"
-github: "jenkinsci/exclude-matrix-parent-plugin"
+github: &gh "jenkinsci/exclude-matrix-parent-plugin"
 issues:
-  - jira: '16057'  # excludematrixparent-plugin
+  - github: *gh
 paths:
   - "hudson/plugins/excludeMatrixParent/excludeMatrixParent"
 cd:

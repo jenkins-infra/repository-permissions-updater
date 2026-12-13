@@ -1,10 +1,10 @@
 ---
 name: "github-oauth"
-github: "jenkinsci/github-oauth-plugin"
+github: &gh "jenkinsci/github-oauth-plugin"
 cd:
   enabled: true
 issues:
-  - jira: '15900'  # github-oauth-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/github-oauth"
 developers:

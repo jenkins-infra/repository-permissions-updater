@@ -8,6 +8,6 @@ developers:
     github: "reder9"
 manageGitHubPermissions: true
 issues:
-  - jira: 28633
+  - github: *GH
 cd:
   enabled: true

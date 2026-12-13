@@ -1,8 +1,8 @@
 ---
 name: "collabnet-automic-deploy"
-github: "jenkinsci/collabnet-automic-deploy-plugin"
+github: &gh "jenkinsci/collabnet-automic-deploy-plugin"
 issues:
-  - jira: '18025'  # collabnet-automic-deploy-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/collabnet-automic-deploy"
 developers: []

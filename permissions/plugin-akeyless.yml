@@ -6,6 +6,6 @@ paths:
 developers:
 - "alikdolg"
 issues:
-  - jira: 29727
+  - github: *GH
 cd:
   enabled: true

@@ -1,8 +1,8 @@
 ---
 name: "ostorlab"
-github: "jenkinsci/ostorlab-plugin"
+github: &gh "jenkinsci/ostorlab-plugin"
 issues:
-  - jira: '28222'  # ostorlab-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/ostorlab"
 developers:

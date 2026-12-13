@@ -2,7 +2,6 @@
 name: "jobtemplates"
 github: &gh "jenkinsci/jobtemplates-plugin"
 issues:
-  - jira: '18127'  # jobtemplates-plugin
   - github: *gh
 paths:
   - "com/unitedinternet/jenkins/plugins/jobtemplates/jobtemplates"

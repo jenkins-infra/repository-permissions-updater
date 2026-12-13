@@ -1,8 +1,8 @@
 ---
 name: "chosen"
-github: "jenkinsci/chosen-plugin"
+github: &gh "jenkinsci/chosen-plugin"
 issues:
-  - jira: '17460'  # chosen-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/chosen"
 developers: []

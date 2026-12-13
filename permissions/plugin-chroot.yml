@@ -1,8 +1,8 @@
 ---
 name: "chroot"
-github: "jenkinsci/chroot-plugin"
+github: &gh "jenkinsci/chroot-plugin"
 issues:
-  - jira: '19222'  # chroot-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/chroot"
 developers:

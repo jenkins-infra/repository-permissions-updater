@@ -1,8 +1,8 @@
 ---
 name: "valgrind"
-github: "jenkinsci/valgrind-plugin"
+github: &gh "jenkinsci/valgrind-plugin"
 issues:
-  - jira: '16538'  # valgrind-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/valgrind"
   - "org/jenkinsci/plugins/valgrind/valgrind"

@@ -1,8 +1,8 @@
 ---
 name: "webload"
-github: "jenkinsci/webload-plugin"
+github: &gh "jenkinsci/webload-plugin"
 issues:
-  - jira: '18320'  # webload-plugin
+  - github: *gh
 paths:
   - "hudson/plugins/webload"
 developers:

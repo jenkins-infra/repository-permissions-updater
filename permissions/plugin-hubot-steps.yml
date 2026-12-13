@@ -1,8 +1,8 @@
 ---
 name: "hubot-steps"
-github: "jenkinsci/hubot-steps-plugin"
+github: &gh "jenkinsci/hubot-steps-plugin"
 issues:
-  - jira: '21960'  # hubot-steps-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/hubot-steps"
 developers:

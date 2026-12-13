@@ -1,8 +1,8 @@
 ---
 name: "mstest"
-github: "jenkinsci/mstest-plugin"
+github: &gh "jenkinsci/mstest-plugin"
 issues:
-  - jira: '15619'  # mstest-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/mstest"
 developers:

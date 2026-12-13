@@ -1,8 +1,8 @@
 ---
 name: "codesonar"
-github: "jenkinsci/codesonar-plugin"
+github: &gh "jenkinsci/codesonar-plugin"
 issues:
-  - jira: '20630'  # codesonar-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/codesonar"
 developers:

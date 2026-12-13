@@ -1,8 +1,8 @@
 ---
 name: "qiniu"
-github: "jenkinsci/qiniu-plugin"
+github: &gh "jenkinsci/qiniu-plugin"
 issues:
-  - jira: '26723'  # qiniu-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/qiniu"
 developers:

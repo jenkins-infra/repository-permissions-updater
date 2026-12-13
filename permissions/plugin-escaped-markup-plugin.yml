@@ -1,8 +1,8 @@
 ---
 name: "escaped-markup-plugin"
-github: "jenkinsci/escaped-markup-plugin"
+github: &gh "jenkinsci/escaped-markup-plugin"
 issues:
-  - jira: '16107'  # escaped-markup-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/escaped-markup-plugin"
 developers: []

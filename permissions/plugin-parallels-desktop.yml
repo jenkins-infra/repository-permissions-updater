@@ -1,8 +1,8 @@
 ---
 name: "parallels-desktop"
-github: "jenkinsci/parallels-desktop-plugin"
+github: &gh "jenkinsci/parallels-desktop-plugin"
 issues:
-  - jira: '20851'  # parallels-desktop-plugin
+  - github: *gh
 paths:
   - "com/parallels/parallels-desktop"
 developers:

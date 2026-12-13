@@ -8,4 +8,4 @@ cd:
 developers:
 - "reffum"
 issues:
-  - jira: 29723
+  - github: *GH

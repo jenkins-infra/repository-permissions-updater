@@ -1,8 +1,8 @@
 ---
 name: "sicci_for_xcode"
-github: "jenkinsci/sicci-for-xcode-plugin"
+github: &gh "jenkinsci/sicci-for-xcode-plugin"
 issues:
-  - jira: '16083'  # sicci_for_xcode-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/sicci_for_xcode"
 developers: []

@@ -6,4 +6,4 @@ paths:
 developers:
   - "ozhang"
 issues:
-  - jira: 29020
+  - github: *GH

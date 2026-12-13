@@ -6,6 +6,6 @@ paths:
 developers:
 - "danielhougaard"
 issues:
-  - jira: 29423
+  - github: *GH
 cd:
   enabled: true

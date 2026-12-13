@@ -1,8 +1,8 @@
 ---
 name: "sonarqube-generic-coverage"
-github: "jenkinsci/sonarqube-generic-coverage-plugin"
+github: &gh "jenkinsci/sonarqube-generic-coverage-plugin"
 issues:
-  - jira: '25626'  # sonarqube-generic-coverage-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/sonarqube-generic-coverage"
 developers:

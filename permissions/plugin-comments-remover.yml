@@ -1,8 +1,8 @@
 ---
 name: "comments-remover"
-github: "jenkinsci/comments-remover-plugin"
+github: &gh "jenkinsci/comments-remover-plugin"
 issues:
-  - jira: '23139'  # comments-remover-plugin
+  - github: *gh
 paths:
   - "com/ste/comments-remover"
 developers:

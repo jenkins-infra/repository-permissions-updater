@@ -1,8 +1,8 @@
 ---
 name: "countjobs-viewstabbar"
-github: "jenkinsci/countjobs-viewstabbar-plugin"
+github: &gh "jenkinsci/countjobs-viewstabbar-plugin"
 issues:
-  - jira: '17467'  # countjobs-viewstabbar-plugin
+  - github: *gh
 paths:
   - "ws/albors/countjobs-viewstabbar"
 developers:

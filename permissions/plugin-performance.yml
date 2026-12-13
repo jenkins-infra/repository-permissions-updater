@@ -1,10 +1,10 @@
 ---
 name: "performance"
-github: "jenkinsci/performance-plugin"
+github: &gh "jenkinsci/performance-plugin"
 cd:
   enabled: true
 issues:
-  - jira: '15803'  # performance-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/performance"
   - "org/jvnet/hudson/plugins/performance"

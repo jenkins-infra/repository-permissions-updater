@@ -1,8 +1,8 @@
 ---
 name: "gitea"
-github: "jenkinsci/gitea-plugin"
+github: &gh "jenkinsci/gitea-plugin"
 issues:
-  - jira: '23121'  # gitea-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/gitea"
 developers:

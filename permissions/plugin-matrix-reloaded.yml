@@ -1,8 +1,8 @@
 ---
 name: "matrix-reloaded"
-github: "jenkinsci/matrix-reloaded-plugin"
+github: &gh "jenkinsci/matrix-reloaded-plugin"
 issues:
-  - jira: '15953'  # matrix-reloaded-plugin
+  - github: *gh
 paths:
   - "net/praqma/matrix-reloaded"
 developers:

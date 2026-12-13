@@ -1,8 +1,8 @@
 ---
 name: "transifex"
-github: "jenkinsci/transifex-plugin"
+github: &gh "jenkinsci/transifex-plugin"
 issues:
-  - jira: '18139'  # transifex-plugin
+  - github: *gh
 paths:
   - "com/gurkensalat/jenkins-ci/plugins/transifex"
 developers: []
