@@ -28,7 +28,8 @@ public class HostingRequest {
             @NonNull List<String> jenkinsProjectUsers,
             List<Map<String, String>> githubJenkinsProjectUsers,
             boolean enableCD) {
-        this.repositoryUrl = repositoryUrl;
+        // A trailing slash would otherwise end up in the parsed repository name, and the fork lookup fails
+        this.repositoryUrl = repositoryUrl == null ? null : repositoryUrl.replaceAll("/+$", "");
         this.newRepoName = newRepoName;
         this.githubUsers = trimList(githubUsers);
         this.jenkinsProjectUsers = trimList(jenkinsProjectUsers);
