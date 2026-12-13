@@ -1,8 +1,8 @@
 ---
 name: "synopsys-coverity"
-github: "jenkinsci/synopsys-coverity-plugin"
+github: &gh "jenkinsci/synopsys-coverity-plugin"
 issues:
-  - jira: '24024'  # synopsys-coverity-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/synopsys-coverity"
 developers:

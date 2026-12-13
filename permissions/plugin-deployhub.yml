@@ -1,8 +1,8 @@
 ---
 name: "deployhub"
-github: "jenkinsci/deployhub-plugin"
+github: &gh "jenkinsci/deployhub-plugin"
 issues:
-  - jira: '23931'  # deployhub-plugin
+  - github: *gh
 paths:
   - "com/openmake/deployhub"
 developers:

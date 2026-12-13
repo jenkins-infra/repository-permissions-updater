@@ -1,8 +1,8 @@
 ---
 name: "worktile"
-github: "jenkinsci/pingcode-plugin"
+github: &gh "jenkinsci/pingcode-plugin"
 issues:
-  - jira: '27247'  # worktile-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/worktile"
 developers:

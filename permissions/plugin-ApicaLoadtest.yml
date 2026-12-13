@@ -1,8 +1,8 @@
 ---
 name: "ApicaLoadtest"
-github: "jenkinsci/apica-loadtest-plugin"
+github: &gh "jenkinsci/apica-loadtest-plugin"
 issues:
-  - jira: '20327'  # apica-loadtest-plugin
+  - github: *gh
 paths:
   - "com/apica/ApicaLoadtest"
 developers:

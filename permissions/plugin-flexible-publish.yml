@@ -1,8 +1,8 @@
 ---
 name: "flexible-publish"
-github: "jenkinsci/flexible-publish-plugin"
+github: &gh "jenkinsci/flexible-publish-plugin"
 issues:
-  - jira: '16130'  # flexible-publish-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/flexible-publish"
 developers:

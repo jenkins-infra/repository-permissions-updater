@@ -1,8 +1,8 @@
 ---
 name: "gprbuild"
-github: "jenkinsci/gprbuild-plugin"
+github: &gh "jenkinsci/gprbuild-plugin"
 issues:
-  - jira: '23522'  # gprbuild-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/gprbuild"
 developers:

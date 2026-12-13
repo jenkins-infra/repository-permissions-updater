@@ -1,8 +1,8 @@
 ---
 name: "copy-data-to-workspace-plugin"
-github: jenkinsci/copy-data-to-workspace-plugin
+github: &gh "jenkinsci/copy-data-to-workspace-plugin"
 issues:
-  - jira: '15957'  # copy-data-to-workspace-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/copy-data-to-workspace-plugin"
 cd:

@@ -1,8 +1,8 @@
 ---
 name: "config-autorefresh-plugin"
-github: "jenkinsci/config-autorefresh-plugin"
+github: &gh "jenkinsci/config-autorefresh-plugin"
 issues:
-  - jira: '15871'  # config-autorefresh-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/config-autorefresh-plugin"
 developers: []

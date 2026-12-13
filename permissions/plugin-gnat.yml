@@ -1,8 +1,8 @@
 ---
 name: "gnat"
-github: "jenkinsci/gnat-plugin"
+github: &gh "jenkinsci/gnat-plugin"
 issues:
-  - jira: '15921'  # gnat-plugin
+  - github: *gh
 paths:
   - "com/thalesgroup/jenkins-ci/plugins/gnat"
   - "org/jenkins-ci/plugins/gnat"

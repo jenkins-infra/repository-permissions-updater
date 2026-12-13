@@ -1,8 +1,8 @@
 ---
 name: "build-notifications"
-github: "jenkinsci/build-notifications-plugin"
+github: &gh "jenkinsci/build-notifications-plugin"
 issues:
-  - jira: '22524'  # build-notifications-plugin
+  - github: *gh
 # Block creation of new releases. If you want to release the plugin, contact
 # the Jenkins security team about SECURITY-2333
 releaseBlocked: true

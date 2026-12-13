@@ -1,8 +1,8 @@
 ---
 name: "ivy-report"
-github: "jenkinsci/ivy-report-plugin"
+github: &gh "jenkinsci/ivy-report-plugin"
 issues:
-  - jira: '17225'  # ivy-report-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/ivy-report"
 developers: []

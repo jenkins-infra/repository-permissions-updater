@@ -1,8 +1,8 @@
 ---
 name: "build-configurator"
-github: "jenkinsci/build-configurator-plugin"
+github: &gh "jenkinsci/build-configurator-plugin"
 issues:
-  - jira: '22131'  # build-configurator-plugin
+  - github: *gh
 paths:
   - "com/amcbridge/build-configurator"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "spoonscript"
-github: "jenkinsci/spoonscript-plugin"
+github: &gh "jenkinsci/spoonscript-plugin"
 issues:
-  - jira: '20621'
+  - github: *gh
 paths:
   - "org/jenkinsci/plugins/spoonscript/spoonscript"
 developers:

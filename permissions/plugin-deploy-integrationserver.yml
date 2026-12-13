@@ -6,4 +6,4 @@ paths:
 developers:
 - "kalpshekhar"
 issues:
-  - jira: 29123
+  - github: *GH

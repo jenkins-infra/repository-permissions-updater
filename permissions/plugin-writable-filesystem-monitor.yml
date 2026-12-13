@@ -1,8 +1,8 @@
 ---
 name: "writable-filesystem-monitor"
-github: "jenkinsci/writable-filesystem-monitor"
+github: &gh "jenkinsci/writable-filesystem-monitor"
 issues:
-  - jira: '17641'  # writable-filesystem-monitor-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/writable-filesystem-monitor"
 developers: []

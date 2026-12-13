@@ -1,8 +1,8 @@
 ---
 name: "template-project"
-github: "jenkinsci/template-project-plugin"
+github: &gh "jenkinsci/template-project-plugin"
 issues:
-  - jira: '15623'  # template-project-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/template-project"
 developers:

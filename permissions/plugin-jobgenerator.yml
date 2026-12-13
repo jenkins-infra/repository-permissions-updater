@@ -1,8 +1,8 @@
 ---
 name: "jobgenerator"
-github: "jenkinsci/jobgenerator-plugin"
+github: &gh "jenkinsci/jobgenerator-plugin"
 issues:
-  - jira: '17435'  # jobgenerator-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/jobgenerator"
 developers:

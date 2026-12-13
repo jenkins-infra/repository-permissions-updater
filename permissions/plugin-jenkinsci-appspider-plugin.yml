@@ -1,8 +1,8 @@
 ---
 name: "jenkinsci-appspider-plugin"
-github: "jenkinsci/appspider-build-scanner-plugin"
+github: &gh "jenkinsci/appspider-build-scanner-plugin"
 issues:
-  - jira: '20850'  # appspider-build-scanner-plugin
+  - github: *gh
 paths:
   - "com/rapid7/jenkinsci-appspider-plugin"
 developers:

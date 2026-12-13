@@ -2,7 +2,6 @@
 name: "klocwork"
 github: &gh "jenkinsci/klocwork-plugin"
 issues:
-  - jira: '15906'  # klocwork-plugin
   - github: *gh
 paths:
   - "com/thalesgroup/jenkins-ci/plugins/klocwork"

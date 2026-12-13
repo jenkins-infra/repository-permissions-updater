@@ -1,8 +1,8 @@
 ---
 name: "emma"
-github: "jenkinsci/emma-plugin"
+github: &gh "jenkinsci/emma-plugin"
 issues:
-  - jira: '15539'  # emma-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/emma"
   - "org/jvnet/hudson/plugins/emma"

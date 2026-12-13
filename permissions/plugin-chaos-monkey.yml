@@ -1,8 +1,8 @@
 ---
 name: "chaos-monkey"
-github: "jenkinsci/chaos-monkey-plugin"
+github: &gh "jenkinsci/chaos-monkey-plugin"
 issues:
-  - jira: '26221'  # chaos-monkey-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/chaos-monkey"
 developers:

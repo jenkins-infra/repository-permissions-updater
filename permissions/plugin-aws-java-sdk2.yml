@@ -37,7 +37,7 @@ cd:
 developers:
   - "@cloudbees-developers"
 issues:
-  - jira: 29620
+  - github: *GH
 security:
   contacts:
     jira: "cloudbees_security_members"

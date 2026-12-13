@@ -1,8 +1,8 @@
 ---
 name: "repository-connector"
-github: "jenkinsci/repository-connector-plugin"
+github: &gh "jenkinsci/repository-connector-plugin"
 issues:
-  - jira: '15955'  # repository-connector-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/repository-connector"
   - "org/jvnet/hudson/plugins/repository-connector"

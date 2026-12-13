@@ -1,8 +1,8 @@
 ---
 name: "jobrequeue"
-github: "jenkinsci/jobrequeue-plugin"
+github: &gh "jenkinsci/jobrequeue-plugin"
 issues:
-  - jira: '17542'  # jobrequeue-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/jobrequeue"
 developers:

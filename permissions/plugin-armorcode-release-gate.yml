@@ -10,4 +10,4 @@ developers:
 cd:
   enabled: true
 issues:
-  - jira: 29820
+  - github: *GH

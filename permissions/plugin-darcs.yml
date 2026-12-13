@@ -1,8 +1,8 @@
 ---
 name: "darcs"
-github: "jenkinsci/darcs-plugin"
+github: &gh "jenkinsci/darcs-plugin"
 issues:
-  - jira: '15820'  # darcs-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/darcs"
 developers: []

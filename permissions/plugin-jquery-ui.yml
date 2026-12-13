@@ -1,8 +1,8 @@
 ---
 name: "jquery-ui"
-github: "jenkinsci/jquery-ui-plugin"
+github: &gh "jenkinsci/jquery-ui-plugin"
 issues:
-  - jira: '16093'  # jquery-ui-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/jquery-ui"
 developers: []

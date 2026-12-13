@@ -1,8 +1,8 @@
 ---
 name: "vessel"
-github: "jenkinsci/vessel-plugin"
+github: &gh "jenkinsci/vessel-plugin"
 issues:
-  - jira: '18049'  # vessel-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/vessel"
 developers: []

@@ -1,8 +1,8 @@
 ---
 name: "radiatorviewplugin"
-github: "jenkinsci/radiatorview-plugin"
+github: &gh "jenkinsci/radiatorview-plugin"
 issues:
-  - jira: '15720'  # radiatorviewplugin-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/radiatorviewplugin"
 developers:

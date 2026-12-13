@@ -1,8 +1,8 @@
 ---
 name: "aqua-security-scanner"
-github: "jenkinsci/aqua-security-scanner-plugin"
+github: &gh "jenkinsci/aqua-security-scanner-plugin"
 issues:
-  - jira: '21631'  # aqua-security-scanner-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/aqua-security-scanner"
 developers:

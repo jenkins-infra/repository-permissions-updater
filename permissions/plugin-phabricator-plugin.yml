@@ -1,8 +1,8 @@
 ---
 name: "phabricator-plugin"
-github: "jenkinsci/phabricator-plugin"
+github: &gh "jenkinsci/phabricator-plugin"
 issues:
-  - jira: '20921'  # phabricator-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/phabricator-plugin"
 developers:

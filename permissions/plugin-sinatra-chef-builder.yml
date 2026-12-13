@@ -1,8 +1,8 @@
 ---
 name: "sinatra-chef-builder"
-github: "jenkinsci/sinatra-chef-builder-plugin"
+github: &gh "jenkinsci/sinatra-chef-builder-plugin"
 issues:
-  - jira: '21449'  # sinatra-chef-builder-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/sinatra-chef-builder"
 developers:

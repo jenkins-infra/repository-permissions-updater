@@ -1,8 +1,8 @@
 ---
 name: "mongodb"
-github: "jenkinsci/mongodb-plugin"
+github: &gh "jenkinsci/mongodb-plugin"
 issues:
-  - jira: '16007'  # mongodb-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/mongodb"
 developers: []

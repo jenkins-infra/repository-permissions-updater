@@ -1,8 +1,8 @@
 ---
 name: "radargun-reporting"
-github: "jenkinsci/radargun-reporting-plugin"
+github: &gh "jenkinsci/radargun-reporting-plugin"
 issues:
-  - jira: '23445'  # radargun-reporting-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/radargun-reporting"
 developers:

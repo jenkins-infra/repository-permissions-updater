@@ -1,8 +1,8 @@
 ---
 name: "cloudcoreo-deploytime"
-github: "jenkinsci/cloudcoreo-deploytime-plugin"
+github: &gh "jenkinsci/cloudcoreo-deploytime-plugin"
 issues:
-  - jira: '23176'  # cloudcoreo-deploytime-plugin
+  - github: *gh
 paths:
   - "com/cloudcoreo/plugins/cloudcoreo-deploytime"
 developers:

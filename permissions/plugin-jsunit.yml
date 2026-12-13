@@ -1,8 +1,8 @@
 ---
 name: "jsunit"
-github: "jenkinsci/jsunit-plugin"
+github: &gh "jenkinsci/jsunit-plugin"
 issues:
-  - jira: '15677'  # jsunit-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/jsunit"
 developers:

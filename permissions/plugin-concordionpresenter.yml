@@ -1,8 +1,8 @@
 ---
 name: "concordionpresenter"
-github: "jenkinsci/concordionpresenter-plugin"
+github: &gh "jenkinsci/concordionpresenter-plugin"
 issues:
-  - jira: '16094'  # concordionpresenter-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/concordionpresenter"
 developers: []

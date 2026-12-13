@@ -1,8 +1,8 @@
 ---
 name: "pagerduty"
-github: "jenkinsci/pagerduty-plugin"
+github: &gh "jenkinsci/pagerduty-plugin"
 issues:
-  - jira: '20842'  # pagerduty-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/pagerduty"
 developers:

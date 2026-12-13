@@ -1,8 +1,8 @@
 ---
 name: "adaptive-disconnector"
-github: "jenkinsci/adaptive-disconnector-plugin"
+github: &gh "jenkinsci/adaptive-disconnector-plugin"
 issues:
-  - jira: '18745'  # adaptive-disconnector-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/adaptive-disconnector"
 developers:

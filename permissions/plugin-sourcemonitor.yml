@@ -1,8 +1,8 @@
 ---
 name: "sourcemonitor"
-github: "jenkinsci/sourcemonitor-plugin"
+github: &gh "jenkinsci/sourcemonitor-plugin"
 issues:
-  - jira: '17648'  # sourcemonitor-plugin
+  - github: *gh
 paths:
   - "com/thalesgroup/hudson/plugins/sourcemonitor"
 developers: []

@@ -1,8 +1,8 @@
 ---
 name: "internetmeme"
-github: "jenkinsci/internet-meme-plugin"
+github: &gh "jenkinsci/internet-meme-plugin"
 issues:
-  - jira: '18329'  # internetmeme-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/internetmeme"
 developers:

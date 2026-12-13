@@ -1,8 +1,8 @@
 ---
 name: "clamav"
-github: "jenkinsci/clamav-plugin"
+github: &gh "jenkinsci/clamav-plugin"
 issues:
-  - jira: '15950'  # clamav-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/clamav"
 developers:

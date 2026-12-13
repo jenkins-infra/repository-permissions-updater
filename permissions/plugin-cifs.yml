@@ -1,8 +1,8 @@
 ---
 name: "cifs"
-github: "jenkinsci/cifs-plugin"
+github: &gh "jenkinsci/cifs-plugin"
 issues:
-  - jira: '15770'  # cifs-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/cifs"
   - "org/jvnet/hudson/plugins/cifs"

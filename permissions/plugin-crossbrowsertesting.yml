@@ -1,8 +1,8 @@
 ---
 name: "crossbrowsertesting"
-github: "jenkinsci/crossbrowsertesting-plugin"
+github: &gh "jenkinsci/crossbrowsertesting-plugin"
 issues:
-  - jira: '21136'  # crossbrowsertesting-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/crossbrowsertesting"
 developers:

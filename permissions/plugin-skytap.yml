@@ -1,8 +1,8 @@
 ---
 name: "skytap"
-github: "jenkinsci/skytap-cloud-plugin"
+github: &gh "jenkinsci/skytap-cloud-plugin"
 issues:
-  - jira: '18132'  # skytap-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/skytap"
 developers:

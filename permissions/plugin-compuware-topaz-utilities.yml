@@ -1,8 +1,8 @@
 ---
 name: "compuware-topaz-utilities"
-github: "jenkinsci/compuware-topaz-utilities-plugin"
+github: &gh "jenkinsci/compuware-topaz-utilities-plugin"
 issues:
-  - jira: '24220'  # compuware-topaz-utilities-plugin
+  - github: *gh
 paths:
   - "com/compuware/jenkins/compuware-topaz-utilities"
 developers:

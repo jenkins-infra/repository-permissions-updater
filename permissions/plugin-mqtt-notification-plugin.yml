@@ -1,8 +1,8 @@
 ---
 name: "mqtt-notification-plugin"
-github: "jenkinsci/mqtt-notification-plugin"
+github: &gh "jenkinsci/mqtt-notification-plugin"
 issues:
-  - jira: '18034'  # mqtt-notification-plugin
+  - github: *gh
 paths:
   - "jenkins/plugins/mqtt-notification-plugin"
 developers:

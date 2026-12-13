@@ -1,8 +1,8 @@
 ---
 name: "ftppublisher"
-github: "jenkinsci/ftppublisher-plugin"
+github: &gh "jenkinsci/ftppublisher-plugin"
 issues:
-  - jira: '15522'  # ftppublisher-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/ftppublisher"
 developers: []

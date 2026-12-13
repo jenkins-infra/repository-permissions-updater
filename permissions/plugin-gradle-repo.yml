@@ -1,8 +1,8 @@
 ---
 name: "gradle-repo"
-github: "jenkinsci/gradle-repo-plugin"
+github: &gh "jenkinsci/gradle-repo-plugin"
 issues:
-  - jira: '24431'  # gradle-repo-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/gradle-repo"
 developers:

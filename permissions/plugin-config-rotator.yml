@@ -1,8 +1,8 @@
 ---
 name: "config-rotator"
-github: "jenkinsci/config-rotator-plugin"
+github: &gh "jenkinsci/config-rotator-plugin"
 issues:
-  - jira: '16536'  # config-rotator-plugin
+  - github: *gh
 paths:
   - "net/praqma/config-rotator"
 developers:

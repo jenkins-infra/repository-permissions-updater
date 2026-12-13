@@ -9,4 +9,4 @@ developers:
 - "slide_o_mix"
 - "@core"
 issues:
-  - jira: 29621
+  - github: *GH

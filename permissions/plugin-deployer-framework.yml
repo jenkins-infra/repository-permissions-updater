@@ -1,8 +1,8 @@
 ---
 name: "deployer-framework"
-github: "jenkinsci/deployer-framework-plugin"
+github: &gh "jenkinsci/deployer-framework-plugin"
 issues:
-  - jira: '19821'  # deployer-framework-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/deployer-framework"
 developers:

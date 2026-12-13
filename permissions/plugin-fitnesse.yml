@@ -1,8 +1,8 @@
 ---
 name: "fitnesse"
-github: "jenkinsci/fitnesse-plugin"
+github: &gh "jenkinsci/fitnesse-plugin"
 issues:
-  - jira: '15734'  # fitnesse-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/fitnesse"
 developers:

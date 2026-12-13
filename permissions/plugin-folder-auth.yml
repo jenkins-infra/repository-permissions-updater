@@ -1,8 +1,8 @@
 ---
 name: "folder-auth"
-github: "jenkinsci/folder-auth-plugin"
+github: &gh "jenkinsci/folder-auth-plugin"
 issues:
-  - jira: '25627'  # folder-auth-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/folder-auth"
 cd:

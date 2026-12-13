@@ -1,8 +1,8 @@
 ---
 name: "bitbucket-approve"
-github: "jenkinsci/bitbucket-approve-plugin"
+github: &gh "jenkinsci/bitbucket-approve-plugin"
 issues:
-  - jira: '20024'  # bitbucket-approve-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/bitbucket-approve"
 developers:

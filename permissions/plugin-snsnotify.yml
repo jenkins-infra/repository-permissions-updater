@@ -1,8 +1,8 @@
 ---
 name: "snsnotify"
-github: "jenkinsci/snsnotify-plugin"
+github: &gh "jenkinsci/snsnotify-plugin"
 issues:
-  - jira: '15978'  # snsnotify-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/snsnotify"
 developers:

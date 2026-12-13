@@ -1,8 +1,8 @@
 ---
 name: "sofy-ai"
-github: "jenkinsci/sofy-ai-plugin"
+github: &gh "jenkinsci/sofy-ai-plugin"
 issues:
-  - jira: '24649'  # sofy-ai-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/sofy-ai"
 developers:

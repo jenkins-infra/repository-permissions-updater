@@ -1,8 +1,8 @@
 ---
 name: "distTest"
-github: "jenkinsci/distTest-plugin"
+github: &gh "jenkinsci/distTest-plugin"
 issues:
-  - jira: '15990'  # disttest-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/distTest"
 developers: []

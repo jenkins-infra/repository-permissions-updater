@@ -1,8 +1,8 @@
 ---
 name: "runscope"
-github: "jenkinsci/runscope-plugin"
+github: &gh "jenkinsci/runscope-plugin"
 issues:
-  - jira: '20720'  # runscope-plugin
+  - github: *gh
 paths:
   - "com/runscope/jenkins/runscope"
 developers:

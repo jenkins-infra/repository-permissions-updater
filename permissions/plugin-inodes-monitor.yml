@@ -1,8 +1,8 @@
 ---
 name: "inodes-monitor"
-github: "jenkinsci/inodes-monitor-plugin"
+github: &gh "jenkinsci/inodes-monitor-plugin"
 issues:
-  - jira: '23743'  # inodes-monitor-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/inodes-monitor"
 developers:

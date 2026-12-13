@@ -1,8 +1,8 @@
 ---
 name: "strawboss"
-github: "jenkinsci/strawboss-plugin"
+github: &gh "jenkinsci/strawboss-plugin"
 issues:
-  - jira: '17505'  # strawboss-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/strawboss"
 developers:

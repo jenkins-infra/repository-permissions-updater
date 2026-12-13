@@ -1,8 +1,8 @@
 ---
 name: "findbugs"
-github: "jenkinsci/findbugs-plugin"
+github: &gh "jenkinsci/findbugs-plugin"
 issues:
-  - jira: '15496'  # findbugs-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/findbugs"
 developers: []

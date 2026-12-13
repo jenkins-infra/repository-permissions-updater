@@ -1,8 +1,8 @@
 ---
 name: "cvs-tag"
-github: "jenkinsci/cvs-tag-plugin"
+github: &gh "jenkinsci/cvs-tag-plugin"
 issues:
-  - jira: '15534'  # cvs-tag-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/cvs-tag"
 developers: []

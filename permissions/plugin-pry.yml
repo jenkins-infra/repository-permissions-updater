@@ -1,8 +1,8 @@
 ---
 name: "pry"
-github: "jenkinsci/pry-plugin"
+github: &gh "jenkinsci/pry-plugin"
 issues:
-  - jira: '17553'
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/pry"
 developers: []

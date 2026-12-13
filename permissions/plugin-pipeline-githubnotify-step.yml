@@ -1,10 +1,10 @@
 ---
 name: "pipeline-githubnotify-step"
-github: "jenkinsci/pipeline-githubnotify-step-plugin"
+github: &gh "jenkinsci/pipeline-githubnotify-step-plugin"
 cd:
   enabled: true
 issues:
-  - jira: '21944'  # pipeline-githubnotify-step-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/pipeline-githubnotify-step"
 developers:

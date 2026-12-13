@@ -1,8 +1,8 @@
 ---
 name: "meliora-testlab"
-github: "jenkinsci/meliora-testlab-plugin"
+github: &gh "jenkinsci/meliora-testlab-plugin"
 issues:
-  - jira: '18128'  # meliora-testlab-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/meliora-testlab"
 developers:

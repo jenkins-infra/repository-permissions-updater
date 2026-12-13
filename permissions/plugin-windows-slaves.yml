@@ -1,8 +1,8 @@
 ---
 name: "windows-slaves"
-github: "jenkinsci/windows-slaves-plugin"
+github: &gh "jenkinsci/windows-slaves-plugin"
 issues:
-  - jira: '18327'  # windows-slaves-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/windows-slaves"
 developers:

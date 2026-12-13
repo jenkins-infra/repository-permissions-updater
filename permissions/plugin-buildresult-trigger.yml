@@ -1,8 +1,8 @@
 ---
 name: "buildresult-trigger"
-github: "jenkinsci/buildresult-trigger-plugin"
+github: &gh "jenkinsci/buildresult-trigger-plugin"
 issues:
-  - jira: '15969'  # buildresult-trigger-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/buildresult-trigger"
 developers:

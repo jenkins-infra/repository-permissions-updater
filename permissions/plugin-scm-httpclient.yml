@@ -1,8 +1,8 @@
 ---
 name: "scm-httpclient"
-github: "jenkinsci/scm-httpclient-plugin"
+github: &gh "jenkinsci/scm-httpclient-plugin"
 issues:
-  - jira: '24925'  # scm-httpclient-plugin
+  - github: *gh
 paths:
   - "com/meowlomo/jenkins/scm-httpclient"
 developers:

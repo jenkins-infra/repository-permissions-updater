@@ -6,4 +6,4 @@ paths:
 developers:
 - "miniorange"
 issues:
-  - jira: 29220
+  - github: *GH

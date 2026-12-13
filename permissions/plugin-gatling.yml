@@ -1,8 +1,8 @@
 ---
 name: "gatling"
-github: "jenkinsci/gatling-plugin"
+github: &gh "jenkinsci/gatling-plugin"
 issues:
-  - jira: '17479'  # gatling-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/gatling"
 developers:

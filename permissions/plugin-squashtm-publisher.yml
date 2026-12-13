@@ -1,8 +1,8 @@
 ---
 name: "squashtm-publisher"
-github: "jenkinsci/squashtm-publisher-plugin"
+github: &gh "jenkinsci/squashtm-publisher-plugin"
 issues:
-  - jira: '23059'  # squashtm-publisher-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/squashtm-publisher"
 developers:

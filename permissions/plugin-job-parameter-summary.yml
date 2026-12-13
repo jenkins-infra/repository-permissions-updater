@@ -1,8 +1,8 @@
 ---
 name: "job-parameter-summary"
-github: "jenkinsci/job-parameter-summary-plugin"
+github: &gh "jenkinsci/job-parameter-summary-plugin"
 issues:
-  - jira: '17626'  # job-parameter-summary-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/job-parameter-summary"
 developers:

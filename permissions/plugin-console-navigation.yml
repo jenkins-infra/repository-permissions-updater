@@ -1,8 +1,8 @@
 ---
 name: "console-navigation"
-github: "jenkinsci/console-navigation-plugin"
+github: &gh "jenkinsci/console-navigation-plugin"
 issues:
-  - jira: '25021'  # console-navigation-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/console-navigation"
 developers:

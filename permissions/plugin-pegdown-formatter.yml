@@ -1,8 +1,8 @@
 ---
 name: "pegdown-formatter"
-github: "jenkinsci/pegdown-formatter-plugin"
+github: &gh "jenkinsci/pegdown-formatter-plugin"
 issues:
-  - jira: '15899'  # pegdown-formatter-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/pegdown-formatter"
 developers: []

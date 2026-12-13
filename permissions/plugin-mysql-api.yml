@@ -1,8 +1,8 @@
 ---
 name: "mysql-api"
-github: "jenkinsci/mysql-api-plugin"
+github: &gh "jenkinsci/mysql-api-plugin"
 issues:
-  - jira: '25425'  # mysql-api-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/mysql-api"
 developers:

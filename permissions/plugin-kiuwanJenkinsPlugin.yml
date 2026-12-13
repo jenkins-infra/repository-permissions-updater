@@ -1,8 +1,8 @@
 ---
 name: "kiuwanJenkinsPlugin"
-github: "jenkinsci/kiuwan-plugin"
+github: &gh "jenkinsci/kiuwan-plugin"
 issues:
-  - jira: '18030'  # kiuwanjenkinsplugin-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/kiuwanJenkinsPlugin"
 developers:

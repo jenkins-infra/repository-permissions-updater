@@ -1,8 +1,8 @@
 ---
 name: "parameter-pool"
-github: "jenkinsci/parameter-pool-plugin"
+github: &gh "jenkinsci/parameter-pool-plugin"
 issues:
-  - jira: '20642'  # parameter-pool-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/parameter-pool"
 developers:

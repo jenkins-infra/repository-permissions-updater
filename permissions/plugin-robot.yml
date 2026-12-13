@@ -1,8 +1,8 @@
 ---
 name: "robot"
-github: "jenkinsci/robot-plugin"
+github: &gh "jenkinsci/robot-plugin"
 issues:
-  - jira: '15773'  # robot-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/robot"
   - "org/jvnet/hudson/plugins/robot"

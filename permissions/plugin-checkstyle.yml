@@ -1,8 +1,8 @@
 ---
 name: "checkstyle"
-github: "jenkinsci/checkstyle-plugin"
+github: &gh "jenkinsci/checkstyle-plugin"
 issues:
-  - jira: '15512'  # checkstyle-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/checkstyle"
 developers: []

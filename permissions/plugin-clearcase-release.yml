@@ -1,8 +1,8 @@
 ---
 name: "clearcase-release"
-github: "jenkinsci/clearcase-release-plugin"
+github: &gh "jenkinsci/clearcase-release-plugin"
 issues:
-  - jira: '16042'  # clearcase-release-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/clearcase-release"
 developers: []

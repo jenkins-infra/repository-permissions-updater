@@ -1,8 +1,8 @@
 ---
 name: "kpp-management-plugin"
-github: "jenkinsci/kpp-management-plugin"
+github: &gh "jenkinsci/kpp-management-plugin"
 issues:
-  - jira: '18036'  # kpp-management-plugin
+  - github: *gh
 paths:
   - "sic/software/kpp-management-plugin"
 developers: []

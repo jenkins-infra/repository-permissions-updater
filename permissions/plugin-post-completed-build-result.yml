@@ -1,8 +1,8 @@
 ---
 name: "post-completed-build-result"
-github: "jenkinsci/post-completed-build-result-plugin"
+github: &gh "jenkinsci/post-completed-build-result-plugin"
 issues:
-  - jira: '18150'  # post-completed-build-result-plugin
+  - github: *gh
 paths:
   - "org/terracotta/jenkins/plugins/post-completed-build-result"
 developers: []

@@ -1,8 +1,8 @@
 ---
 name: "extra-columns"
-github: "jenkinsci/extra-columns-plugin"
+github: &gh "jenkinsci/extra-columns-plugin"
 issues:
-  - jira: '15943'  # extra-columns-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/extra-columns"
 developers:

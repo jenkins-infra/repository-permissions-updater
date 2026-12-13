@@ -1,8 +1,8 @@
 ---
 name: "environment-variable-page-decoration"
-github: "jenkinsci/environment-variable-page-decoration-plugin"
+github: &gh "jenkinsci/environment-variable-page-decoration-plugin"
 issues:
-  - jira: '23229'  # environment-variable-page-decoration-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/environment-variable-page-decoration"
 developers:

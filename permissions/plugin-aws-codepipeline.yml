@@ -1,8 +1,8 @@
 ---
 name: "aws-codepipeline"
-github: "jenkinsci/aws-codepipeline-plugin"
+github: &gh "jenkinsci/aws-codepipeline-plugin"
 issues:
-  - jira: '21020'  # aws-codepipeline-plugin
+  - github: *gh
 paths:
   - "com/amazonaws/aws-codepipeline"
 developers:

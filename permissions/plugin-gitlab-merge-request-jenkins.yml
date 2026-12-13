@@ -1,8 +1,8 @@
 ---
 name: "gitlab-merge-request-jenkins"
-github: "jenkinsci/gitlab-merge-request-builder-plugin"
+github: &gh "jenkinsci/gitlab-merge-request-builder-plugin"
 issues:
-  - jira: '17632'  # gitlab-merge-request-jenkins-plugin
+  - github: *gh
 paths:
   - "com/switchfly/gitlab-merge-request-jenkins"
 developers:

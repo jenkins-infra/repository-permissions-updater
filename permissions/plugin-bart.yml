@@ -1,8 +1,8 @@
 ---
 name: "bart"
-github: "jenkinsci/bart-plugin"
+github: &gh "jenkinsci/bart-plugin"
 issues:
-  - jira: '24632'  # bart-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/bart"
 developers:

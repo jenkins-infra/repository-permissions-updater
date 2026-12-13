@@ -1,8 +1,8 @@
 ---
 name: "deploy"
-github: "jenkinsci/deploy-plugin"
+github: &gh "jenkinsci/deploy-plugin"
 issues:
-  - jira: '15520'  # deploy-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/deploy"
 developers:

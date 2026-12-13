@@ -1,8 +1,8 @@
 ---
 name: "CustomHistory"
-github: "jenkinsci/custom-history-plugin"
+github: &gh "jenkinsci/custom-history-plugin"
 issues:
-  - jira: '17664'  # customhistory-plugin
+  - github: *gh
 paths:
   - "CustomHistory/CustomHistory"
   - "org/jenkins-ci/plugins/CustomHistory"

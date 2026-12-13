@@ -1,8 +1,8 @@
 ---
 name: "reviewboard"
-github: "jenkinsci/reviewboard-plugin"
+github: &gh "jenkinsci/reviewboard-plugin"
 issues:
-  - jira: '15722'
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/reviewboard"
 developers: []

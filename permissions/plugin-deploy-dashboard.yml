@@ -1,8 +1,8 @@
 ---
 name: "deploy-dashboard"
-github: "jenkinsci/deploy-dashboard-plugin"
+github: &gh "jenkinsci/deploy-dashboard-plugin"
 issues:
-  - jira: '27224'  # deploy-dashboard-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/deploy-dashboard"
 developers:

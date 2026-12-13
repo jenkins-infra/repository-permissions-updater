@@ -1,8 +1,8 @@
 ---
 name: "ironmq-notifier"
-github: "jenkinsci/ironmq-notifier-plugin"
+github: &gh "jenkinsci/ironmq-notifier-plugin"
 issues:
-  - jira: '18130'  # ironmq-notifier-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/ironmq-notifier"
 developers:

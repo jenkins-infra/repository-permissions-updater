@@ -8,6 +8,6 @@ developers:
 - "vbelouso"
 - "zgrinber"
 issues:
-  - jira: 29221
+  - github: *GH
 cd:
   enabled: true

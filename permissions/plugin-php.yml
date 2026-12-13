@@ -1,8 +1,8 @@
 ---
 name: "php"
-github: "jenkinsci/php-plugin"
+github: &gh "jenkinsci/php-plugin"
 issues:
-  - jira: '17480'  # php-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/php"
 developers: []

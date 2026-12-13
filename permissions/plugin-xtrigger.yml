@@ -1,8 +1,8 @@
 ---
 name: "xtrigger"
-github: "jenkinsci/xtrigger-plugin"
+github: &gh "jenkinsci/xtrigger-plugin"
 issues:
-  - jira: '15907'  # xtrigger-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/xtrigger"
 developers:

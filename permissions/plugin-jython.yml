@@ -1,8 +1,8 @@
 ---
 name: "jython"
-github: "jenkinsci/jython-plugin"
+github: &gh "jenkinsci/jython-plugin"
 issues:
-  - jira: '16012'  # jython-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/jython"
 developers: []

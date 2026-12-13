@@ -1,8 +1,8 @@
 ---
 name: "mac"
-github: "jenkinsci/mac-plugin"
+github: &gh "jenkinsci/mac-plugin"
 issues:
-  - jira: '26226'  # mac-plugin
+  - github: *gh
 paths:
   - "fr/edf/jenkins/plugins/mac"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "gitblit"
-github: "jenkinsci/gitblit-plugin"
+github: &gh "jenkinsci/gitblit-plugin"
 issues:
-  - jira: '23948'  # gitblit-plugin
+  - github: *gh
 paths:
   - "com/tsystems/sbs/gitblit"
 developers:

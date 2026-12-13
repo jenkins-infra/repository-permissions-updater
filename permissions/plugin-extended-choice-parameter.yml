@@ -5,8 +5,6 @@ cd:
   enabled: true
 issues:
   - github: *GH # The preferred issue tracker
-  - jira: '16004'  # extended-choice-parameter-plugin
-    report: false
 paths:
   - "org/jenkins-ci/plugins/extended-choice-parameter"
 developers:

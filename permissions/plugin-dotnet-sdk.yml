@@ -1,8 +1,8 @@
 ---
 name: "dotnet-sdk"
-github: "jenkinsci/dotnet-sdk-plugin"
+github: &gh "jenkinsci/dotnet-sdk-plugin"
 issues:
-  - jira: '27245'  # dotnet-sdk-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/dotnet-sdk"
 developers:

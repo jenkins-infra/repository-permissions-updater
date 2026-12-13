@@ -1,8 +1,8 @@
 ---
 name: "loadfocus-jmeter-load-testing-integration"
-github: "jenkinsci/loadfocus-jmeter-load-testing-integration-plugin"
+github: &gh "jenkinsci/loadfocus-jmeter-load-testing-integration-plugin"
 issues:
-  - jira: '28522'  # loadfocus-jmeter-load-testing-integration-plugin
+  - github: *gh
 paths:
   - "com/loadfocus/loadfocus-jmeter-load-testing-integration"
 developers:

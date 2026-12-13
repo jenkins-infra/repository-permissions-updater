@@ -1,8 +1,8 @@
 ---
 name: "spotinst"
-github: "jenkinsci/spotinst-plugin"
+github: &gh "jenkinsci/spotinst-plugin"
 issues:
-  - jira: '21520'  # spotinst-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/spotinst"
 developers:

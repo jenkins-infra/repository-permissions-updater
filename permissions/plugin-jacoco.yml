@@ -1,8 +1,8 @@
 ---
 name: "jacoco"
-github: "jenkinsci/jacoco-plugin"
+github: &gh "jenkinsci/jacoco-plugin"
 issues:
-  - jira: '16541'  # jacoco-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/jacoco"
 developers:

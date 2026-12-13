@@ -1,8 +1,8 @@
 ---
 name: "datetime-constraint"
-github: "jenkinsci/datetime-constraint-plugin"
+github: &gh "jenkinsci/datetime-constraint-plugin"
 issues:
-  - jira: '26227'  # datetime-constraint-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/datetime-constraint"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "japex"
-github: "jenkinsci/japex-plugin"
+github: &gh "jenkinsci/japex-plugin"
 issues:
-  - jira: '15551'  # japex-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/japex"
 developers: []

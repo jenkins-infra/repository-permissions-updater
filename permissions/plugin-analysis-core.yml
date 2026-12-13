@@ -1,8 +1,8 @@
 ---
 name: "analysis-core"
-github: "jenkinsci/analysis-core-plugin"
+github: &gh "jenkinsci/analysis-core-plugin"
 issues:
-  - jira: '15709'  # analysis-core-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/analysis-core"
 developers: []

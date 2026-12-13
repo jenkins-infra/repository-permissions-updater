@@ -6,4 +6,4 @@ paths:
 developers:
 - "thomson_519"
 issues:
-  - jira: 29521
+  - github: *GH

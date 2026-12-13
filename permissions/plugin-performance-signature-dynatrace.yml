@@ -1,8 +1,8 @@
 ---
 name: "performance-signature-dynatrace"
-github: "jenkinsci/performance-signature-dynatrace-plugin"
+github: &gh "jenkinsci/performance-signature-dynatrace-plugin"
 issues:
-  - jira: '21420'  # performance-signature-dynatrace-plugin
+  - github: *gh
 paths:
   - "de/tsystems/mms/apm/performance-signature-dynatrace"
 developers:

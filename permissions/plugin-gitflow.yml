@@ -1,8 +1,8 @@
 ---
 name: "gitflow"
-github: "jenkinsci/gitflow-plugin"
+github: &gh "jenkinsci/gitflow-plugin"
 issues:
-  - jira: '23131'  # gitflow-plugin
+  - github: *gh
 paths:
   - "de/silpion/jenkins/plugins/gitflow"
 developers:

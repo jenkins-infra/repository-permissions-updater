@@ -1,8 +1,8 @@
 ---
 name: "cucumber-trends-report"
-github: "jenkinsci/cucumber-trend-report-plugin"
+github: &gh "jenkinsci/cucumber-trend-report-plugin"
 issues:
-  - jira: '21675'  # cucumber-trend-report-plugin
+  - github: *gh
 paths:
   - "trends/cucumber-trends-report"
 developers:

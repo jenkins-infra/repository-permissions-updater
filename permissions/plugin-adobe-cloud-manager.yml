@@ -1,8 +1,8 @@
 ---
 name: "adobe-cloud-manager"
-github: "jenkinsci/adobe-cloud-manager-plugin"
+github: &gh "jenkinsci/adobe-cloud-manager-plugin"
 issues:
-  - jira: '27248'  # adobe-cloud-manager-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/adobe-cloud-manager"
 cd:

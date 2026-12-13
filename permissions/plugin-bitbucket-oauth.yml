@@ -1,8 +1,8 @@
 ---
 name: "bitbucket-oauth"
-github: "jenkinsci/bitbucket-oauth-plugin"
+github: &gh "jenkinsci/bitbucket-oauth-plugin"
 issues:
-  - jira: '17643'  # bitbucket-oauth-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/bitbucket-oauth"
 developers:

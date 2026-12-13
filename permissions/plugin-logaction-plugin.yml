@@ -1,8 +1,8 @@
 ---
 name: "logaction-plugin"
-github: "jenkinsci/logaction-plugin"
+github: &gh "jenkinsci/logaction-plugin"
 issues:
-  - jira: '16051'  # logaction-plugin
+  - github: *gh
 paths:
   - "de/fspengler/hudson/plugin/logaction-plugin"
 developers: []

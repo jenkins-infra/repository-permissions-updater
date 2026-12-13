@@ -1,8 +1,8 @@
 ---
 name: "text-file-operations"
-github: "jenkinsci/text-file-operations-plugin"
+github: &gh "jenkinsci/text-file-operations-plugin"
 issues:
-  - jira: '21037'  # text-file-operations-plugin
+  - github: *gh
 paths:
   - "com/etas/jenkins/plugins/text-file-operations"
 developers:

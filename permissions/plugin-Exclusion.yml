@@ -1,8 +1,8 @@
 ---
 name: "Exclusion"
-github: "jenkinsci/exclusion-plugin"
+github: &gh "jenkinsci/exclusion-plugin"
 issues:
-  - jira: '16022'  # exclusion-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/Exclusion"
 developers:

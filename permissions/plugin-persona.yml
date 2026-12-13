@@ -1,8 +1,8 @@
 ---
 name: "persona"
-github: "jenkinsci/persona-plugin"
+github: &gh "jenkinsci/persona-plugin"
 issues:
-  - jira: '15760'  # persona-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/persona"
 developers: []

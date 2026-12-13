@@ -1,8 +1,8 @@
 ---
 name: "openedge"
-github: "jenkinsci/openedge-plugin"
+github: &gh "jenkinsci/openedge-plugin"
 issues:
-  - jira: '25432'  # openedge-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/openedge"
 developers:

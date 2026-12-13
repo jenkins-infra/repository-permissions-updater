@@ -1,8 +1,8 @@
 ---
 name: "changelog-history"
-github: "jenkinsci/changelog-history-plugin"
+github: &gh "jenkinsci/changelog-history-plugin"
 issues:
-  - jira: '15600'  # changelog-history-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/changelog-history"
   - "org/jvnet/hudson/plugins/changelog-history"

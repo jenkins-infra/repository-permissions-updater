@@ -1,8 +1,8 @@
 ---
 name: "alibabacloud-edas"
-github: "jenkinsci/alibabacloud-edas-plugin"
+github: &gh "jenkinsci/alibabacloud-edas-plugin"
 issues:
-  - jira: '28425'  # alibabacloud-edas-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/alibabacloud-edas"
 developers:

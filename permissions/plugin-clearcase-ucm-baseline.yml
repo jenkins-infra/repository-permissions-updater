@@ -1,8 +1,8 @@
 ---
 name: "clearcase-ucm-baseline"
-github: "jenkinsci/clearcase-ucm-baseline-plugin"
+github: &gh "jenkinsci/clearcase-ucm-baseline-plugin"
 issues:
-  - jira: '15694'  # clearcase-ucm-baseline-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/clearcase-ucm-baseline"
 developers: []

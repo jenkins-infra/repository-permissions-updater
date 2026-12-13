@@ -9,7 +9,7 @@ developers:
 - "teilo"
 - "@cloudbees-developers"
 issues:
-  - jira: 29422
+  - github: *GH
 security:
   contacts:
     jira: "cloudbees_security_members"

@@ -1,8 +1,8 @@
 ---
 name: "selenium-builder"
-github: "jenkinsci/selenium-builder-plugin"
+github: &gh "jenkinsci/selenium-builder-plugin"
 issues:
-  - jira: '17433'  # selenium-builder-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/selenium-builder"
 developers:

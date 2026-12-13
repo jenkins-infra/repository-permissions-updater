@@ -1,8 +1,8 @@
 ---
 name: "mdtool"
-github: "jenkinsci/mdtool-plugin"
+github: &gh "jenkinsci/mdtool-plugin"
 issues:
-  - jira: '19024'  # mdtool-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/mdtool"
 developers:

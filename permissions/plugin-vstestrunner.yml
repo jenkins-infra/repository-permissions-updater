@@ -1,8 +1,8 @@
 ---
 name: "vstestrunner"
-github: "jenkinsci/vstestrunner-plugin"
+github: &gh "jenkinsci/vstestrunner-plugin"
 issues:
-  - jira: '17452'  # vstestrunner-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/vstestrunner"
 developers:

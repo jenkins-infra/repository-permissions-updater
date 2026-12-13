@@ -1,8 +1,8 @@
 ---
 name: "labmanager"
-github: "jenkinsci/labmanager-plugin"
+github: &gh "jenkinsci/labmanager-plugin"
 issues:
-  - jira: '15779'  # labmanager-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/labmanager"
   - "org/jvnet/hudson/plugins/labmanager"

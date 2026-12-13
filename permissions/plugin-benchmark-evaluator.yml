@@ -1,8 +1,8 @@
 ---
 name: "benchmark-evaluator"
-github: "jenkinsci/benchmark-evaluator-plugin"
+github: &gh "jenkinsci/benchmark-evaluator-plugin"
 issues:
-  - jira: '24727'  # benchmark-evaluator-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/benchmark-evaluator"
 cd:

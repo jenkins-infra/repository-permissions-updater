@@ -1,8 +1,8 @@
 ---
 name: "build-blocker-plugin"
-github: "jenkinsci/build-blocker-plugin"
+github: &gh "jenkinsci/build-blocker-plugin"
 issues:
-  - jira: '17470'  # build-blocker-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/build-blocker-plugin"
 developers:

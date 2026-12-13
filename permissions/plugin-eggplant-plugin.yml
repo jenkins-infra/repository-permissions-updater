@@ -1,8 +1,8 @@
 ---
 name: "eggplant-plugin"
-github: "jenkinsci/eggplant-plugin"
+github: &gh "jenkinsci/eggplant-plugin"
 issues:
-  - jira: '17566'  # eggplant-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/eggplant-plugin"
 developers:

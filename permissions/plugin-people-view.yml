@@ -6,7 +6,7 @@ paths:
 developers:
 - "danielbeck"
 issues:
-  - jira: '29420' # people-view-plugin
+  - github: *GH
 cd:
   enabled: true
 communityPluginMaintainers: false

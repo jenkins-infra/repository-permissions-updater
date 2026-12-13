@@ -1,8 +1,8 @@
 ---
 name: "assembla-merge-request-builder"
-github: "jenkinsci/assembla-merge-request-builder-plugin"
+github: &gh "jenkinsci/assembla-merge-request-builder-plugin"
 issues:
-  - jira: '21432'
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/assembla-merge-request-builder"
 developers:

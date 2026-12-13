@@ -1,8 +1,8 @@
 ---
 name: "zohosprints"
-github: "jenkinsci/zohosprints-plugin"
+github: &gh "jenkinsci/zohosprints-plugin"
 issues:
-  - jira: '26725'  # zohosprints-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/zohosprints"
 developers:

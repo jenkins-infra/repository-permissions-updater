@@ -1,8 +1,8 @@
 ---
 name: "clang-scanbuild"
-github: "jenkinsci/clang-scanbuild-plugin"
+github: &gh "jenkinsci/clang-scanbuild-plugin"
 issues:
-  - jira: '16011'
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/clang-scanbuild"
 developers:

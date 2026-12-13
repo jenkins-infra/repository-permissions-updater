@@ -1,8 +1,8 @@
 ---
 name: "git-chooser-alternative"
-github: "jenkinsci/git-chooser-alternative-plugin"
+github: &gh "jenkinsci/git-chooser-alternative-plugin"
 issues:
-  - jira: '17665'  # git-chooser-alternative-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/git-chooser-alternative"
 developers:

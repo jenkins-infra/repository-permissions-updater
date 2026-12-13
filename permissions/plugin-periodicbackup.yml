@@ -1,8 +1,8 @@
 ---
 name: "periodicbackup"
-github: "jenkinsci/periodicbackup-plugin"
+github: &gh "jenkinsci/periodicbackup-plugin"
 issues:
-  - jira: '16092'  # periodicbackup-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/periodicbackup"
 developers:

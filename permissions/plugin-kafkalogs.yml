@@ -1,8 +1,8 @@
 ---
 name: "kafkalogs"
-github: "jenkinsci/kafkalogs-plugin"
+github: &gh "jenkinsci/kafkalogs-plugin"
 issues:
-  - jira: '23432'  # kafkalogs-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/kafkalogs"
 developers:

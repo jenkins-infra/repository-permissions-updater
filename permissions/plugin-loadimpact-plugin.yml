@@ -1,8 +1,8 @@
 ---
 name: "loadimpact-plugin"
-github: "jenkinsci/loadimpact-plugin"
+github: &gh "jenkinsci/loadimpact-plugin"
 issues:
-  - jira: '19225'  # loadimpact-plugin
+  - github: *gh
 paths:
   - "com/loadimpact/loadimpact-plugin"
 developers:

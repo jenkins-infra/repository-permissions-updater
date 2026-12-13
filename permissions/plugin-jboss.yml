@@ -1,8 +1,8 @@
 ---
 name: "jboss"
-github: "jenkinsci/jboss-plugin"
+github: &gh "jenkinsci/jboss-plugin"
 issues:
-  - jira: '15686'  # jboss-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/jboss"
 developers: []

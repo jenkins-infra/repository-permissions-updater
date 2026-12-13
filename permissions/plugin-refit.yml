@@ -1,8 +1,8 @@
 ---
 name: "refit"
-github: "jenkinsci/refit-plugin"
+github: &gh "jenkinsci/refit-plugin"
 issues:
-  - jira: '15821'  # refit-plugin
+  - github: *gh
 paths:
   - "com/googlecode/refit/jenkins/refit"
 developers: []

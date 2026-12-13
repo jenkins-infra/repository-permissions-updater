@@ -1,8 +1,8 @@
 ---
 name: "sentry"
-github: "jenkinsci/sentry-plugin"
+github: &gh "jenkinsci/sentry-plugin"
 issues:
-  - jira: '23122'  # sentry-plugin
+  - github: *gh
 paths:
   - 'io/jenkins/plugins/sentry'
 developers:

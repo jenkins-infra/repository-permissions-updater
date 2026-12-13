@@ -1,8 +1,8 @@
 ---
 name: "systemloadaverage-monitor"
-github: "jenkinsci/systemloadaverage-monitor-plugin"
+github: &gh "jenkinsci/systemloadaverage-monitor-plugin"
 issues:
-  - jira: '16065'  # systemloadaverage-monitor-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/systemloadaverage-monitor"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "valid-network"
-github: "jenkinsci/valid-network-plugin"
+github: &gh "jenkinsci/valid-network-plugin"
 issues:
-  - jira: '27621'  # valid-network-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/valid-network"
 developers:

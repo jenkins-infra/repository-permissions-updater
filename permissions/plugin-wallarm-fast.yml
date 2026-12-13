@@ -1,8 +1,8 @@
 ---
 name: "wallarm-fast"
-github: "jenkinsci/wallarm-fast-plugin"
+github: &gh "jenkinsci/wallarm-fast-plugin"
 issues:
-  - jira: '26520'  # wallarm-fast-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/wallarm-fast"
 developers:

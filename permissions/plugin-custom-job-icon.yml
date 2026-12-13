@@ -1,8 +1,8 @@
 ---
 name: "custom-job-icon"
-github: "jenkinsci/custom-job-icon-plugin"
+github: &gh "jenkinsci/custom-job-icon-plugin"
 issues:
-  - jira: '17323'  # custom-job-icon-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/custom-job-icon"
 developers: []

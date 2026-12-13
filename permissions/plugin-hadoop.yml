@@ -1,8 +1,8 @@
 ---
 name: "hadoop"
-github: "jenkinsci/hadoop-plugin"
+github: &gh "jenkinsci/hadoop-plugin"
 issues:
-  - jira: '15596'  # hadoop-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/hadoop"
 developers: []

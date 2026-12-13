@@ -1,8 +1,8 @@
 ---
 name: "alauda-kubernetes-support"
-github: "jenkinsci/alauda-kubernetes-support-plugin"
+github: &gh "jenkinsci/alauda-kubernetes-support-plugin"
 issues:
-  - jira: '25521'  # alauda-kubernetes-support-plugin
+  - github: *gh
 paths:
   - "io/alauda/jenkins/plugins/alauda-kubernetes-support"
 developers:

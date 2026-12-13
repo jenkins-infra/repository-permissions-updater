@@ -1,8 +1,8 @@
 ---
 name: "dumpinfo-buildwrapper-plugin"
-github: "jenkinsci/dumpinfo-buildwrapper-plugin"
+github: &gh "jenkinsci/dumpinfo-buildwrapper-plugin"
 issues:
-  - jira: '15782'
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/dumpinfo-buildwrapper-plugin"
 developers: []

@@ -1,8 +1,8 @@
 ---
 name: "reqtify"
-github: "jenkinsci/reqtify-plugin"
+github: &gh "jenkinsci/reqtify-plugin"
 issues:
-  - jira: '25620'  # reqtify-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/reqtify"
 developers:

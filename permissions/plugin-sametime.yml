@@ -1,8 +1,8 @@
 ---
 name: "sametime"
-github: "jenkinsci/sametime-plugin"
+github: &gh "jenkinsci/sametime-plugin"
 issues:
-  - jira: '15574'  # sametime-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/sametime"
 developers: []

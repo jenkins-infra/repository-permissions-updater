@@ -1,8 +1,8 @@
 ---
 name: "analysis-collector"
-github: "jenkinsci/analysis-collector-plugin"
+github: &gh "jenkinsci/analysis-collector-plugin"
 issues:
-  - jira: '15710'  # analysis-collector-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/analysis-collector"
 developers: []

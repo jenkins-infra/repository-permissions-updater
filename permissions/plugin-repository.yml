@@ -1,8 +1,8 @@
 ---
 name: "repository"
-github: "jenkinsci/maven-repository-plugin"
+github: &gh "jenkinsci/maven-repository-plugin"
 issues:
-  - jira: '15802' # maven-repository-plugin
+  - github: *gh
 paths:
   - "jenkins/repository"
 developers:

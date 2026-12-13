@@ -1,8 +1,8 @@
 ---
 name: "codedeploy"
-github: "jenkinsci/aws-codedeploy-plugin"
+github: &gh "jenkinsci/aws-codedeploy-plugin"
 issues:
-  - jira: '20920'  # codedeploy-plugin
+  - github: *gh
 paths:
   - "com/amazonaws/codedeploy"
 developers:

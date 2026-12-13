@@ -1,8 +1,8 @@
 ---
 name: "git-tag-message"
-github: "jenkinsci/git-tag-message-plugin"
+github: &gh "jenkinsci/git-tag-message-plugin"
 issues:
-  - jira: '20027'  # git-tag-message-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/git-tag-message"
 developers:

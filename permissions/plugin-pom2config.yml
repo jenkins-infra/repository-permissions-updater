@@ -1,8 +1,8 @@
 ---
 name: "pom2config"
-github: "jenkinsci/pom2config-plugin"
+github: &gh "jenkinsci/pom2config-plugin"
 issues:
-  - jira: '18220'  # pom2config-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/pom2config"
 developers: []

@@ -1,8 +1,8 @@
 ---
 name: "scons"
-github: "jenkinsci/scons-plugin"
+github: &gh "jenkinsci/scons-plugin"
 issues:
-  - jira: '15721'  # scons-plugin
+  - github: *gh
 paths:
   - "com/thalesgroup/jenkins-ci/plugins/scons"
 developers: []

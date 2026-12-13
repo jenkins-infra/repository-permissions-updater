@@ -1,8 +1,8 @@
 ---
 name: "tanaguru"
-github: "jenkinsci/tanaguru-plugin"
+github: &gh "jenkinsci/tanaguru-plugin"
 issues:
-  - jira: '24120'  # tanaguru-plugin
+  - github: *gh
 paths:
   - "org/tanaguru/jenkins/tanaguru"
 developers:

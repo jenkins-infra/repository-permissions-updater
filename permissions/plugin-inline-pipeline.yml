@@ -2,8 +2,6 @@
 name: "inline-pipeline"
 github: &GH "jenkinsci/inline-pipeline-plugin"
 issues:
-  - jira: '24824'  # inline-pipeline-plugin
-    report: false
   - github: *GH
 paths:
   - "org/jenkins-ci/plugins/inline-pipeline"

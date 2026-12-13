@@ -1,8 +1,8 @@
 ---
 name: "googleanalytics"
-github: "jenkinsci/googleanalytics-plugin"
+github: &gh "jenkinsci/googleanalytics-plugin"
 issues:
-  - jira: '15545'  # googleanalytics-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/googleanalytics"
 developers: []

@@ -1,8 +1,8 @@
 ---
 name: "aws-device-farm"
-github: "jenkinsci/aws-device-farm-plugin"
+github: &gh "jenkinsci/aws-device-farm-plugin"
 issues:
-  - jira: '20653'  # aws-device-farm-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/aws-device-farm"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "python"
-github: jenkinsci/python-plugin
+github: &gh "jenkinsci/python-plugin"
 issues:
-  - jira: '16018'  # python-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/python"
 developers:
