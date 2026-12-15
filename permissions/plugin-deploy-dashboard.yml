@@ -9,3 +9,5 @@ developers:
   - "vetal2409"
   - "namecheap_jenkins"
   - "mykola_shestopal"
+cd:
+  enabled: true
