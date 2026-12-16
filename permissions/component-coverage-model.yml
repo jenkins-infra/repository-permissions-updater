@@ -7,3 +7,6 @@ paths:
   - "edu/hm/hafner/coverage-model"
 developers:
   - "drulli"
+security:
+  contacts:
+    jira: "cloudbees_security_members"
