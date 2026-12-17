@@ -20,4 +20,6 @@ developers:
     github: "ambarox"
   - ldap: "ayyYoSam"
     github: "ayyYoSam"
+  - ldap: "igorcardos0"
+    github: "igorcardos0"
 manageGitHubPermissions: true
