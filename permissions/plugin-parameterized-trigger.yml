@@ -13,5 +13,9 @@ developers:
   - "markewaite"
   - "poddingue"
   - "jondaley"
+  - ldap: "quotenbanane"
+    github: "quotenbanane"
+
+manageGitHubPermissions: true
 cd:
   enabled: true
