@@ -24,4 +24,6 @@ developers:
     github: "jeromepochat"
   - ldap: "cvas22"
     github: "cvas22"
+  - ldap: "ambarox"
+    github: "ambarox"
 manageGitHubPermissions: true
