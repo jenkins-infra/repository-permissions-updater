@@ -1,8 +1,8 @@
 ---
 name: "protecode-sc"
-github: "jenkinsci/protecode-sc-plugin"
+github: &gh "jenkinsci/protecode-sc-plugin"
 issues:
-  - jira: '21659'  # protecode-sc-plugin
+  - github: *gh
 paths:
   - "com/synopsys/protecode-sc"
 developers:

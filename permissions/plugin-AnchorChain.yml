@@ -1,8 +1,8 @@
 ---
 name: "AnchorChain"
-github: "jenkinsci/anchor-chain-plugin"
+github: &gh "jenkinsci/anchor-chain-plugin"
 issues:
-  - jira: '17520'  # anchorchain-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/AnchorChain"
 developers: []

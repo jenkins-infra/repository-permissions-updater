@@ -1,8 +1,8 @@
 ---
 name: "workflow-cps-global-lib-http"
-github: "jenkinsci/workflow-cps-global-lib-http-plugin"
+github: &gh "jenkinsci/workflow-cps-global-lib-http-plugin"
 issues:
-  - jira: '25520'  # workflow-cps-global-lib-http-plugin
+  - github: *gh
 paths:
   - "com/amadeus/jenkins/plugins/workflow-cps-global-lib-http"
 developers:

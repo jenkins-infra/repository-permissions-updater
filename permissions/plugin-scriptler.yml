@@ -1,8 +1,8 @@
 ---
 name: "scriptler"
-github: "jenkinsci/scriptler-plugin"
+github: &gh "jenkinsci/scriptler-plugin"
 issues:
-  - jira: '15743'  # scriptler-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/scriptler"
   - "org/jvnet/hudson/plugins/scriptler"

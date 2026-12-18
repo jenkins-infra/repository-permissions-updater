@@ -1,8 +1,8 @@
 ---
 name: "nouvola-divecloud"
-github: "jenkinsci/nouvola-divecloud-plugin"
+github: &gh "jenkinsci/nouvola-divecloud-plugin"
 issues:
-  - jira: '20825'  # nouvola-divecloud-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/nouvola-divecloud"
 developers:

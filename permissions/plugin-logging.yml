@@ -1,8 +1,8 @@
 ---
 name: "logging"
-github: "jenkinsci/logging-plugin"
+github: &gh "jenkinsci/logging-plugin"
 issues:
-  - jira: '16621'  # logging-plugin
+  - github: *gh
 paths:
   - "net/praqma/logging"
 developers:

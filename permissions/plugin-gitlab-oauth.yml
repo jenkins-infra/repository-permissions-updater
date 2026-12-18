@@ -1,8 +1,8 @@
 ---
 name: "gitlab-oauth"
-github: "jenkinsci/gitlab-oauth-plugin"
+github: &gh "jenkinsci/gitlab-oauth-plugin"
 issues:
-  - jira: '21470'  # gitlab-oauth-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/gitlab-oauth"
 developers:

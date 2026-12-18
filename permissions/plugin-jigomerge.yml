@@ -1,8 +1,8 @@
 ---
 name: "jigomerge"
-github: "jenkinsci/jigomerge-plugin"
+github: &gh "jenkinsci/jigomerge-plugin"
 issues:
-  - jira: '16081'  # jigomerge-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/jigomerge"
 developers:

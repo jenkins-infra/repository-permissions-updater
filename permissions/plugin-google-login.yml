@@ -1,8 +1,8 @@
 ---
 name: "google-login"
-github: "jenkinsci/google-login-plugin"
+github: &gh "jenkinsci/google-login-plugin"
 issues:
-  - jira: '19828'  # google-login-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/google-login"
 cd:

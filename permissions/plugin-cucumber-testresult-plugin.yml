@@ -1,8 +1,8 @@
 ---
 name: "cucumber-testresult-plugin"
-github: "jenkinsci/cucumber-testresult-plugin"
+github: &gh "jenkinsci/cucumber-testresult-plugin"
 issues:
-  - jira: '18324'  # cucumber-testresult-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/cucumber-testresult-plugin"
 developers:

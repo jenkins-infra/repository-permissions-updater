@@ -1,8 +1,8 @@
 ---
 name: "openJDK-native-plugin"
-github: "jenkinsci/openJDK-native-plugin"
+github: &gh "jenkinsci/openJDK-native-plugin"
 issues:
-  - jira: '17515'  # openjdk-native-plugin
+  - github: *gh
 paths:
   - "org/jenkinsci/plugins/openjdk_native/openJDK-native-plugin"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "cryptomove"
-github: "jenkinsci/cryptomove-plugin"
+github: &gh "jenkinsci/cryptomove-plugin"
 issues:
-  - jira: '25522'  # cryptomove-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/cryptomove"
 developers:

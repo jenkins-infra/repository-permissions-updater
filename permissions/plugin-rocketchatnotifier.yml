@@ -1,8 +1,8 @@
 ---
 name: "rocketchatnotifier"
-github: jenkinsci/rocketchatnotifier-plugin
+github: &gh "jenkinsci/rocketchatnotifier-plugin"
 issues:
-  - jira: '21737'  # rocketchatnotifier-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/rocketchatnotifier"
 developers:

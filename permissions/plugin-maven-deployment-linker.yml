@@ -1,8 +1,8 @@
 ---
 name: "maven-deployment-linker"
-github: jenkinsci/maven-deployment-linker-plugin
+github: &gh "jenkinsci/maven-deployment-linker-plugin"
 issues:
-  - jira: '15755'  # maven-deployment-linker-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/maven-deployment-linker"
 developers: []

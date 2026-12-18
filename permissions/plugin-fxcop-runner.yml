@@ -1,8 +1,8 @@
 ---
 name: "fxcop-runner"
-github: "jenkinsci/fxcop-runner-plugin"
+github: &gh "jenkinsci/fxcop-runner-plugin"
 issues:
-  - jira: '17571'  # fxcop-runner-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/fxcop-runner"
 developers: []

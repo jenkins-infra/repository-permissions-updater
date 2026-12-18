@@ -1,8 +1,8 @@
 ---
 name: "testcafe"
-github: "jenkinsci/testcafe-plugin"
+github: &gh "jenkinsci/testcafe-plugin"
 issues:
-  - jira: '27421'  # testcafe-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/testcafe"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "uptime"
-github: "jenkinsci/uptime-plugin"
+github: &gh "jenkinsci/uptime-plugin"
 issues:
-  - jira: '17554'  # uptime-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/uptime"
 developers: []

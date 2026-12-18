@@ -1,8 +1,8 @@
 ---
 name: "cygpath"
-github: "jenkinsci/cygpath-plugin"
+github: &gh "jenkinsci/cygpath-plugin"
 issues:
-  - jira: '15987'  # cygpath-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/cygpath"
 developers: []

@@ -6,6 +6,6 @@ paths:
 developers:
 - "railflow"
 issues:
-  - jira: 29524
+  - github: *GH
 cd:
   enabled: true

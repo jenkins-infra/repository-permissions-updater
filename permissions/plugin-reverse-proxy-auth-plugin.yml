@@ -1,8 +1,8 @@
 ---
 name: "reverse-proxy-auth-plugin"
-github: "jenkinsci/reverse-proxy-auth-plugin"
+github: &gh "jenkinsci/reverse-proxy-auth-plugin"
 issues:
-  - jira: '15999'  # reverse-proxy-auth-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/reverse-proxy-auth-plugin"
 cd:

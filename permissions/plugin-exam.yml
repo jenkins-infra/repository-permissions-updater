@@ -1,8 +1,8 @@
 ---
 name: "exam"
-github: "jenkinsci/exam-plugin"
+github: &gh "jenkinsci/exam-plugin"
 issues:
-  - jira: '23542'  # exam-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/exam"
 developers:

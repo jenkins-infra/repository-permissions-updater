@@ -1,8 +1,8 @@
 ---
 name: "linchpin"
-github: "jenkinsci/linchpin-plugin"
+github: &gh "jenkinsci/linchpin-plugin"
 issues:
-  - jira: '24531'  # linchpin-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/linchpin"
 developers:

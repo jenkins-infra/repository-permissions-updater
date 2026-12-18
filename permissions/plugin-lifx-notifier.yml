@@ -1,8 +1,8 @@
 ---
 name: "lifx-notifier"
-github: "jenkinsci/lifx-notifier-plugin"
+github: &gh "jenkinsci/lifx-notifier-plugin"
 issues:
-  - jira: '19231'  # lifx-notifier-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/lifx-notifier"
 developers:

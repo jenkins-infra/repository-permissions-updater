@@ -1,8 +1,8 @@
 ---
 name: "blitz_io-jenkins"
-github: "jenkinsci/blitz_io-plugin"
+github: &gh "jenkinsci/blitz_io-plugin"
 issues:
-  - jira: '17599'  # blitz_io-jenkins-plugin
+  - github: *gh
 paths:
   - "io/blitz/blitz_io-jenkins"
 developers: []

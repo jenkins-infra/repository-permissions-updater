@@ -1,8 +1,8 @@
 ---
 name: "distfork"
-github: "jenkinsci/distfork-plugin"
+github: &gh "jenkinsci/distfork-plugin"
 issues:
-  - jira: '15973'
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/distfork"
 developers:

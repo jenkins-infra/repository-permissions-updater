@@ -1,8 +1,8 @@
 ---
 name: "frugal-testing"
-github: "jenkinsci/frugal-testing-plugin"
+github: &gh "jenkinsci/frugal-testing-plugin"
 issues:
-  - jira: '25525'  # frugal-testing-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/frugal-testing"
 developers:

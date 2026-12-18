@@ -1,8 +1,8 @@
 ---
 name: "url-auth"
-github: "jenkinsci/url-auth-sso-plugin"
+github: &gh "jenkinsci/url-auth-sso-plugin"
 issues:
-  - jira: '17441'
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/url-auth"
 developers: []

@@ -1,8 +1,8 @@
 ---
 name: "buildcontext-capture"
-github: "jenkinsci/buildcontext-capture-plugin"
+github: &gh "jenkinsci/buildcontext-capture-plugin"
 issues:
-  - jira: '16534'  # buildcontext-capture-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/buildcontext-capture"
 developers: []

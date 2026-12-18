@@ -1,8 +1,8 @@
 ---
 name: "testein"
-github: "jenkinsci/testein-plugin"
+github: &gh "jenkinsci/testein-plugin"
 issues:
-  - jira: '23165'  # testein-plugin
+  - github: *gh
 paths:
   - "com/testein/testein"
 developers:

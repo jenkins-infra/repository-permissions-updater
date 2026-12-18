@@ -1,8 +1,8 @@
 ---
 name: "log-command"
-github: "jenkinsci/log-command-plugin"
+github: &gh "jenkinsci/log-command-plugin"
 issues:
-  - jira: '17548'  # log-command-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/log-command"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "gitorious"
-github: "jenkinsci/gitorious-plugin"
+github: &gh "jenkinsci/gitorious-plugin"
 issues:
-  - jira: '17440'  # gitorious-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/gitorious"
 developers: []

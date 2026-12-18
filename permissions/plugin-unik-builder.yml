@@ -1,8 +1,8 @@
 ---
 name: "unik-builder"
-github: "jenkinsci/unik-builder-plugin"
+github: &gh "jenkinsci/unik-builder-plugin"
 issues:
-  - jira: '26021'  # unik-builder-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/unik-builder"
 developers:

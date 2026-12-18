@@ -14,6 +14,6 @@ developers:
     github: "mPokornyETM"
 manageGitHubPermissions: true
 issues:
-  - jira: '29720' # pull-request-monitoring-plugin
+  - github: *GH
 cd:
   enabled: true

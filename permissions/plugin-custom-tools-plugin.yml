@@ -1,8 +1,8 @@
 ---
 name: "custom-tools-plugin"
-github: "jenkinsci/custom-tools-plugin"
+github: &gh "jenkinsci/custom-tools-plugin"
 issues:
-  - jira: '16520'  # customtools-plugin
+  - github: *gh
 paths:
   - "com/cloudbees/jenkins/plugins/custom-tools-plugin"
 developers:

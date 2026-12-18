@@ -1,8 +1,8 @@
 ---
 name: "custom-view-tabs"
-github: "jenkinsci/custom-view-tabs-plugin"
+github: &gh "jenkinsci/custom-view-tabs-plugin"
 issues:
-  - jira: '18140'  # custom-view-tabs-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/custom-view-tabs"
 developers:

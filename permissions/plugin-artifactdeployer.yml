@@ -1,12 +1,25 @@
 ---
 name: "artifactdeployer"
-github: "jenkinsci/artifactdeployer-plugin"
+github: &gh "jenkinsci/artifactdeployer-plugin"
 issues:
-  - jira: '15870'  # artifactdeployer-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/artifactdeployer"
 developers:
-  - "alecharp"
-  - "gbois"
-  - "seanturner83"
-  - "mPokornyETM"
+  - ldap: "alecharp"
+    github: "alecharp"
+  - ldap: "gbois"
+    github: "gbois"
+  - ldap: "seanturner83"
+    github: "seanturner83"
+  - ldap: "mPokornyETM"
+    github: "mPokornyETM"
+  - ldap: "vidhumahajan"
+    github: "vidhumahajan"
+  - ldap: "ambarox"
+    github: "ambarox"
+  - ldap: "ayyYoSam"
+    github: "ayyYoSam"
+  - ldap: "igorcardos0"
+    github: "igorcardos0"
+manageGitHubPermissions: true

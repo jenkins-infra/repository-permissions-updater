@@ -1,8 +1,8 @@
 ---
 name: "chef-tracking"
-github: "jenkinsci/chef-tracking-plugin"
+github: &gh "jenkinsci/chef-tracking-plugin"
 issues:
-  - jira: '18825'  # chef-tracking-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/chef-tracking"
 developers:

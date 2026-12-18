@@ -1,8 +1,8 @@
 ---
 name: "keepSlaveOffline"
-github: "jenkinsci/keep-slave-offline-plugin"
+github: &gh "jenkinsci/keep-slave-offline-plugin"
 issues:
-  - jira: '16097'
+  - github: *gh
 paths:
   - "hudson/plugins/keepSlaveOffline/keepSlaveOffline"
 developers: []

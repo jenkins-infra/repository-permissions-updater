@@ -1,8 +1,8 @@
 ---
 name: "mabl-integration"
-github: "jenkinsci/mabl-integration-plugin"
+github: &gh "jenkinsci/mabl-integration-plugin"
 issues:
-  - jira: '23548'  # mabl-integration-plugin
+  - github: *gh
 paths:
   - "com/mabl/integration/jenkins/mabl-integration"
 developers:

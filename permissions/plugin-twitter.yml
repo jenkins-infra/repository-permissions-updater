@@ -1,8 +1,8 @@
 ---
 name: "twitter"
-github: "jenkinsci/twitter-plugin"
+github: &gh "jenkinsci/twitter-plugin"
 issues:
-  - jira: '15584'  # twitter-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/twitter"
 developers: []

@@ -6,6 +6,6 @@ paths:
 developers:
   - "gabocuadros"
 issues:
-  - jira: 28921
+  - github: *GH
 cd:
   enabled: true

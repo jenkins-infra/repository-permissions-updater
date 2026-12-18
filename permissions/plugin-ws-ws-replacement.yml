@@ -1,8 +1,8 @@
 ---
 name: "ws-ws-replacement"
-github: "jenkinsci/ws-ws-replacement-plugin"
+github: &gh "jenkinsci/ws-ws-replacement-plugin"
 issues:
-  - jira: '21624'  # ws-ws-replacement-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/ws-ws-replacement"
 developers:

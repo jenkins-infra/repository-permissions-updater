@@ -1,8 +1,8 @@
 ---
 name: "42crunch-security-audit"
-github: "jenkinsci/42crunch-security-audit-plugin"
+github: &gh "jenkinsci/42crunch-security-audit-plugin"
 issues:
-  - jira: '27235'  # 42crunch-security-audit-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/42crunch-security-audit"
 developers:

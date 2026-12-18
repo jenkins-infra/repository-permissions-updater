@@ -1,8 +1,8 @@
 ---
 name: "phing"
-github: "jenkinsci/phing-plugin"
+github: &gh "jenkinsci/phing-plugin"
 issues:
-  - jira: '15563'  # phing-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/phing"
   - "org/jvnet/hudson/plugins/phing"

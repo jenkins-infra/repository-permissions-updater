@@ -1,8 +1,8 @@
 ---
 name: "ircbot"
-github: "jenkinsci/ircbot-plugin"
+github: &gh "jenkinsci/ircbot-plugin"
 issues:
-  - jira: '15550'  # ircbot-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/ircbot"
 developers:

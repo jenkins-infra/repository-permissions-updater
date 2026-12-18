@@ -1,8 +1,8 @@
 ---
 name: "doktor"
-github: "jenkinsci/doktor-plugin"
+github: &gh "jenkinsci/doktor-plugin"
 issues:
-  - jira: '23129'  # doktor-plugin
+  - github: *gh
 paths:
   - "by/dev/madhead/doktor/doktor"
 developers:

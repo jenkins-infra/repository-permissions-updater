@@ -1,8 +1,8 @@
 ---
 name: "ivytrigger"
-github: "jenkinsci/ivytrigger-plugin"
+github: &gh "jenkinsci/ivytrigger-plugin"
 issues:
-  - jira: '16025'  # ivytrigger-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/ivytrigger"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "elOyente"
-github: "jenkinsci/eloyente-plugin"
+github: &gh "jenkinsci/eloyente-plugin"
 issues:
-  - jira: '17504'  # eloyente-plugin
+  - github: *gh
 # Block creation of new releases. If you want to release the plugin, contact
 # the Jenkins security team about SECURITY-2739
 releaseBlocked: true

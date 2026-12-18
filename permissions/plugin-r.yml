@@ -1,8 +1,8 @@
 ---
 name: "r"
-github: "jenkinsci/r-plugin"
+github: &gh "jenkinsci/r-plugin"
 issues:
-  - jira: '17443'  # r-plugin
+  - github: *gh
 paths:
   - "org/biouno/r/r"
 developers:

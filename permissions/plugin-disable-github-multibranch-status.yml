@@ -1,8 +1,8 @@
 ---
 name: "disable-github-multibranch-status"
-github: "jenkinsci/disable-github-multibranch-status-plugin"
+github: &gh "jenkinsci/disable-github-multibranch-status-plugin"
 issues:
-  - jira: '23124'  # disable-github-multibranch-status-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/disable-github-multibranch-status"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "timemachine"
+github: &gh "jenkinsci/timemachine-plugin"
 issues:
-  - jira: '24533'
-github: jenkinsci/timemachine-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/timemachine"
 developers:

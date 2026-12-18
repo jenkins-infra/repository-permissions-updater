@@ -1,8 +1,8 @@
 ---
 name: "compuware-zadviser-api"
-github: "jenkinsci/compuware-zadviser-api-plugin"
+github: &gh "jenkinsci/compuware-zadviser-api-plugin"
 issues:
-  - jira: '27225'  # compuware-zadviser-api-plugin
+  - github: *gh
 paths:
   - "com/compuware/jenkins/compuware-zadviser-api"
 developers:

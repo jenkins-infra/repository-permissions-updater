@@ -1,8 +1,8 @@
 ---
 name: "app-detector"
-github: "jenkinsci/app-detector-plugin"
+github: &gh "jenkinsci/app-detector-plugin"
 issues:
-  - jira: '22025'  # app-detector-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/app-detector"
 developers:

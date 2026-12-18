@@ -1,8 +1,8 @@
 ---
 name: "tasks"
-github: "jenkinsci/tasks-plugin"
+github: &gh "jenkinsci/tasks-plugin"
 issues:
-  - jira: '15498'  # tasks-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/tasks"
 developers: []

@@ -1,8 +1,8 @@
 ---
 name: "extended-security-settings"
-github: "jenkinsci/extended-security-settings-plugin"
+github: &gh "jenkinsci/extended-security-settings-plugin"
 issues:
-  - jira: '24621'  # extended-security-settings-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/extended-security-settings"
 developers:

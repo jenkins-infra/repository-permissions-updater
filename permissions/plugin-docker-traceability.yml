@@ -1,8 +1,8 @@
 ---
 name: "docker-traceability"
-github: "jenkinsci/docker-traceability-plugin"
+github: &gh "jenkinsci/docker-traceability-plugin"
 issues:
-  - jira: '20626'  # docker-traceability-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/docker-traceability"
 developers:

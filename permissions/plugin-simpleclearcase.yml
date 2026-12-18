@@ -1,8 +1,8 @@
 ---
 name: "simpleclearcase"
-github: "jenkinsci/simpleclearcase-plugin"
+github: &gh "jenkinsci/simpleclearcase-plugin"
 issues:
-  - jira: '16047'  # simpleclearcase-plugin
+  - github: *gh
 paths:
   - "jenkins/plugins/simpleclearcase"
 developers: []

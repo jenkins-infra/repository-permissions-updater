@@ -1,8 +1,8 @@
 ---
 name: "shiningpanda"
-github: "jenkinsci/shiningpanda-plugin"
+github: &gh "jenkinsci/shiningpanda-plugin"
 issues:
-  - jira: '15961'  # shiningpanda-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/shiningpanda"
 developers:

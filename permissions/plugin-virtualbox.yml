@@ -1,8 +1,8 @@
 ---
 name: "virtualbox"
-github: "jenkinsci/virtualbox-plugin"
+github: &gh "jenkinsci/virtualbox-plugin"
 issues:
-  - jira: '15708'  # virtualbox-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/virtualbox"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "security-inspector"
-github: "jenkinsci/security-inspector-plugin"
+github: &gh "jenkinsci/security-inspector-plugin"
 issues:
-  - jira: '21938'  # security-inspector-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/security-inspector"
 developers:

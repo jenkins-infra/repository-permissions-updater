@@ -1,8 +1,8 @@
 ---
 name: "pipeline-deploymon"
-github: "jenkinsci/pipeline-deploymon-plugin"
+github: &gh "jenkinsci/pipeline-deploymon-plugin"
 issues:
-  - jira: '23420'  # pipeline-deploymon-plugin
+  - github: *gh
 paths:
   - "de/taimos/pipeline-deploymon"
 developers:

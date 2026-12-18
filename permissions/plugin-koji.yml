@@ -1,8 +1,8 @@
 ---
 name: "koji"
-github: "jenkinsci/koji-plugin"
+github: &gh "jenkinsci/koji-plugin"
 issues:
-  - jira: '18821'  # koji-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/koji"
 developers:

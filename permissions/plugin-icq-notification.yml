@@ -1,8 +1,8 @@
 ---
 name: "icq-notification"
-github: "jenkinsci/icq-notification-plugin"
+github: &gh "jenkinsci/icq-notification-plugin"
 issues:
-  - jira: '25036'  # icq-notification-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/icq-notification"
 developers:

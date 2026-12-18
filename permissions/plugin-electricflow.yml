@@ -1,8 +1,8 @@
 ---
 name: "electricflow"
-github: "jenkinsci/electricflow-plugin"
+github: &gh "jenkinsci/electricflow-plugin"
 issues:
-  - jira: '22420'  # electricflow-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/electricflow"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "slave-status"
-github: "jenkinsci/agent-status-plugin"
+github: &gh "jenkinsci/agent-status-plugin"
 issues:
-  - jira: '15981'  # slave-status-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/slave-status"
 developers: []

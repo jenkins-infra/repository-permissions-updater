@@ -1,8 +1,8 @@
 ---
 name: "audit-trail"
-github: "jenkinsci/audit-trail-plugin"
+github: &gh "jenkinsci/audit-trail-plugin"
 issues:
-  - jira: '15599'  # audit-trail-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/audit-trail"
 developers:

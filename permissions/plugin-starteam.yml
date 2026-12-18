@@ -1,8 +1,8 @@
 ---
 name: "starteam"
-github: "jenkinsci/starteam-plugin"
+github: &gh "jenkinsci/starteam-plugin"
 issues:
-  - jira: '15579'  # starteam-plugin
+  - github: *gh
 paths:
   - "hudson/plugins/starteam"
 developers:

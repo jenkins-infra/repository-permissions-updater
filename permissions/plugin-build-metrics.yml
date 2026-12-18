@@ -1,8 +1,8 @@
 ---
 name: "build-metrics"
-github: "jenkinsci/build-metrics-plugin"
+github: &gh "jenkinsci/build-metrics-plugin"
 issues:
-  - jira: '17545'  # build-metrics-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/build-metrics"
 developers:

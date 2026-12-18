@@ -1,8 +1,8 @@
 ---
 name: "autocancel"
-github: "jenkinsci/autocancel-plugin"
+github: &gh "jenkinsci/autocancel-plugin"
 issues:
-  - jira: '27520'  # autocancel-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/autocancel"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "metrics-graphite"
-github: "jenkinsci/metrics-graphite-plugin"
+github: &gh "jenkinsci/metrics-graphite-plugin"
 issues:
-  - jira: '18723'  # metrics-graphite-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/metrics-graphite"
 developers: []

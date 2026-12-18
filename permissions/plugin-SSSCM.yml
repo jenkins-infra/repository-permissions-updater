@@ -1,8 +1,8 @@
 ---
 name: "SSSCM"
-github: "jenkinsci/shell-script-scm-plugin"
+github: &gh "jenkinsci/shell-script-scm-plugin"
 issues:
-  - jira: '16063'  # ssscm-plugin
+  - github: *gh
 paths:
   - "ssscm/SSSCM"
 developers: []

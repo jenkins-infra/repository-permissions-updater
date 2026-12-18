@@ -6,4 +6,4 @@ paths:
 developers:
 - "nfalco"
 issues:
-  - jira: 29734
+  - github: *GH

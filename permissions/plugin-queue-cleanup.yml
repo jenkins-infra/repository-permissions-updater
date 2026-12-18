@@ -1,8 +1,8 @@
 ---
 name: "queue-cleanup"
-github: "jenkinsci/queue-cleanup-plugin"
+github: &gh "jenkinsci/queue-cleanup-plugin"
 issues:
-  - jira: '19323'  # queue-cleanup-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/queue-cleanup"
 developers:

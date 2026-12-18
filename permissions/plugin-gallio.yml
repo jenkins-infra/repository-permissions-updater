@@ -1,8 +1,8 @@
 ---
 name: "gallio"
-github: "jenkinsci/gallio-plugin"
+github: &gh "jenkinsci/gallio-plugin"
 issues:
-  - jira: '15640'  # gallio-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/gallio"
   - "org/jvnet/hudson/plugins/gallio"

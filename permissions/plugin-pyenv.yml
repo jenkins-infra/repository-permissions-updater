@@ -1,8 +1,8 @@
 ---
 name: "pyenv"
-github: "jenkinsci/pyenv-plugin"
+github: &gh "jenkinsci/pyenv-plugin"
 issues:
-  - jira: '17640'  # pyenv-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/ruby-plugins/pyenv"
 developers:

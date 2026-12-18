@@ -1,8 +1,8 @@
 ---
 name: "cucumber-perf"
-github: "jenkinsci/cucumber-performance-plugin"
+github: &gh "jenkinsci/cucumber-performance-plugin"
 issues:
-  - jira: '17720'  # cucumber-perf-plugin
+  - github: *gh
 paths:
   - "com/castlemon/hudson/cucumber-perf"
 developers:

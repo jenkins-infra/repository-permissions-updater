@@ -6,4 +6,4 @@ paths:
 developers:
 - "sag47"
 issues:
-  - jira: 29133
+  - github: *GH

@@ -1,8 +1,8 @@
 ---
 name: "myappci"
-github: "jenkinsci/myappci-plugin"
+github: &gh "jenkinsci/myappci-plugin"
 issues:
-  - jira: '25625'  # myappci-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/myappci"
 developers:

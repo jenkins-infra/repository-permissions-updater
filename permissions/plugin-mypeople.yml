@@ -1,8 +1,8 @@
 ---
 name: "mypeople"
-github: "jenkinsci/mypeople-plugin"
+github: &gh "jenkinsci/mypeople-plugin"
 issues:
-  - jira: '18729'  # mypeople-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/mypeople"
 developers:

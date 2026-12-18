@@ -49,6 +49,31 @@ class HostingRequestParserTest {
     }
 
     @Test
+    void repositoryUrlWithTrailingSlash() {
+        HostingRequest hostingRequest = HostingRequestParser.parse("""
+                        ### Repository URL
+
+                        https://github.com/timja/dummy-jenkins-plugin/
+
+                        ### New Repository Name
+
+                        dummy-plugin
+
+                        ### GitHub and Jenkins project users
+
+                        @timja timja
+
+                        ### Automated release via GitHub Actions (recommended)
+
+                        yes
+
+                        """, new HashSet<>());
+
+        assertNotNull(hostingRequest);
+        assertEquals("https://github.com/timja/dummy-jenkins-plugin", hostingRequest.getRepositoryUrl());
+    }
+
+    @Test
     void missingJenkinsUser() {
         HashSet<VerificationMessage> hostingIssues = new HashSet<>();
         HostingRequest hostingRequest = HostingRequestParser.parse("""

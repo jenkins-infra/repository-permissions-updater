@@ -1,10 +1,10 @@
 ---
 name: "job-restrictions"
-github: "jenkinsci/job-restrictions-plugin"
+github: &gh "jenkinsci/job-restrictions-plugin"
 cd:
   enabled: true
 issues:
-  - jira: '18044'  # job-restrictions-plugin
+  - github: *gh
 paths:
   - "com/synopsys/arc/jenkinsci/plugins/job-restrictions"
 developers:

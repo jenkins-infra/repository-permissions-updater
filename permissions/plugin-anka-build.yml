@@ -1,8 +1,8 @@
 ---
 name: "anka-build"
-github: "jenkinsci/anka-build-plugin"
+github: &gh "jenkinsci/anka-build-plugin"
 issues:
-  - jira: '23042'  # anka-build-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/anka-build"
 developers:

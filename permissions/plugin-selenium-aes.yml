@@ -1,8 +1,8 @@
 ---
 name: "selenium-aes"
-github: "jenkinsci/selenium-aes-plugin"
+github: &gh "jenkinsci/selenium-aes-plugin"
 issues:
-  - jira: '15615'  # selenium-aes-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/selenium-aes"
 developers: []

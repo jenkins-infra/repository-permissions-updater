@@ -1,8 +1,8 @@
 ---
 name: "jslint"
-github: "jenkinsci/jslint-jenkins-plugin"
+github: &gh "jenkinsci/jslint-jenkins-plugin"
 issues:
-  - jira: '17320'  # jslint-plugin
+  - github: *gh
 paths:
   - "com/boxuk/jenkins/jslint"
   - "org/jenkins-ci/plugins/jslint"

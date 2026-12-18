@@ -1,8 +1,8 @@
 ---
 name: "buildcoin-plugin"
-github: "jenkinsci/buildcoin-plugin"
+github: &gh "jenkinsci/buildcoin-plugin"
 issues:
-  - jira: '17501'  # buildcoin-plugin
+  - github: *gh
 paths:
   - "com/buildcoin/plugins/jenkins/buildcoin-plugin"
 developers: []

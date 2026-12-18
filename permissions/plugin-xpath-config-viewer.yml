@@ -1,8 +1,8 @@
 ---
 name: "xpath-config-viewer"
-github: "jenkinsci/xpath-config-viewer-plugin"
+github: &gh "jenkinsci/xpath-config-viewer-plugin"
 issues:
-  - jira: '17546'  # xpath-config-viewer-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/xpath-config-viewer"
 developers: []

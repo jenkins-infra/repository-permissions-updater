@@ -1,8 +1,8 @@
 ---
 name: "tricentis-ci"
-github: "jenkinsci/tricentis-ci-plugin"
+github: &gh "jenkinsci/tricentis-ci-plugin"
 issues:
-  - jira: '24126'  # tricentis-ci-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/tricentis-ci"
 developers:

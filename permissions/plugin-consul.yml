@@ -1,8 +1,8 @@
 ---
 name: "consul"
-github: "jenkinsci/consul-plugin"
+github: &gh "jenkinsci/consul-plugin"
 issues:
-  - jira: '22127'  # consul-plugin
+  - github: *gh
 paths:
   - "com/inneractive/jenkins/plugins/consul"
 developers:

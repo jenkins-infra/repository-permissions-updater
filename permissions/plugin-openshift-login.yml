@@ -1,8 +1,8 @@
 ---
 name: "openshift-login"
-github: "jenkinsci/openshift-login-plugin"
+github: &gh "jenkinsci/openshift-login-plugin"
 issues:
-  - jira: "21676" # openshift-login-plugin
+  - github: *gh
 paths:
   - "org/openshift/jenkins/openshift-login"
 developers:

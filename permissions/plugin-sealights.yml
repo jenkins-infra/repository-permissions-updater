@@ -1,8 +1,8 @@
 ---
 name: "sealights"
-github: "jenkinsci/sealights-plugin"
+github: &gh "jenkinsci/sealights-plugin"
 issues:
-  - jira: '22123'  # sealights-plugin
+  - github: *gh
 paths:
   - "io/sealights/plugins/sealights"
 developers:

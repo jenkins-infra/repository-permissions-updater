@@ -1,8 +1,8 @@
 ---
 name: "nodenamecolumn"
-github: "jenkinsci/nodenamecolumn-plugin"
+github: &gh "jenkinsci/nodenamecolumn-plugin"
 issues:
-  - jira: '15684'  # nodenamecolumn-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/nodenamecolumn"
 developers: []

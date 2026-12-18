@@ -1,8 +1,8 @@
 ---
 name: "jabber"
-github: "jenkinsci/jabber-plugin"
+github: &gh "jenkinsci/jabber-plugin"
 issues:
-  - jira: '15507'  # jabber-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/jabber"
 developers:

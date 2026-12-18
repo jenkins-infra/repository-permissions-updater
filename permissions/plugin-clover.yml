@@ -1,8 +1,8 @@
 ---
 name: "clover"
-github: "jenkinsci/clover-plugin"
+github: &gh "jenkinsci/clover-plugin"
 issues:
-  - jira: '15532'  # clover-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/clover"
 developers:

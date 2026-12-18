@@ -1,8 +1,8 @@
 ---
 name: "pipeline-gitstatuswrapper"
-github: "jenkinsci/pipeline-gitstatuswrapper-plugin"
+github: &gh "jenkinsci/pipeline-gitstatuswrapper-plugin"
 issues:
-  - jira: '25031'  # pipeline-gitstatuswrapper-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/pipeline-gitstatuswrapper"
 developers:

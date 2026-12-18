@@ -1,8 +1,8 @@
 ---
 name: "loadcomplete"
-github: "jenkinsci/loadcomplete-plugin"
+github: &gh "jenkinsci/loadcomplete-plugin"
 issues:
-  - jira: '24026'  # loadcomplete-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/loadcomplete"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "gcal"
-github: "jenkinsci/gcal-plugin"
+github: &gh "jenkinsci/gcal-plugin"
 issues:
-  - jira: '15542'  # gcal-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/gcal"
 developers: []

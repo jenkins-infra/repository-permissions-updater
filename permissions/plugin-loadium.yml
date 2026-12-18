@@ -1,8 +1,8 @@
 ---
 name: "loadium"
-github: "jenkinsci/loadium-plugin"
+github: &gh "jenkinsci/loadium-plugin"
 issues:
-  - jira: '23521'  # loadium-plugin
+  - github: *gh
 paths:
   - "com/loadium/jenkins/loadium"
 developers:

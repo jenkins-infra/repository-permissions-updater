@@ -8,9 +8,15 @@ paths:
 cd:
   enabled: true
 developers:
-  - "janario"
-  - "markewaite"
-  - "leduchieu_101"
-  - "oleg_nenashev"
-  - "sandi2382"
-  - "ralnoc"
+  - ldap: "janario"
+  - ldap: "markewaite"
+    github: "MarkEWaite"
+  - ldap: "leduchieu_101"
+  - ldap: "oleg_nenashev"
+    github: "oleg-nenashev"
+  - ldap: "sandi2382"
+  - ldap: "ralnoc"
+    github: "Ralnoc"
+  - ldap: "simon_kundrik"
+    github: "simonkundrik"
+manageGitHubPermissions: true

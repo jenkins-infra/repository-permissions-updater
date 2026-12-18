@@ -1,8 +1,8 @@
 ---
 name: "view26"
-github: "jenkinsci/view26-plugin"
+github: &gh "jenkinsci/view26-plugin"
 issues:
-  - jira: '22720'  # view26-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/view26"
 developers:

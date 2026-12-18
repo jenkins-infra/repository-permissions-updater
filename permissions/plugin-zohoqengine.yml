@@ -6,7 +6,7 @@ paths:
 developers:
 - "zohoqengine"
 issues:
-  - jira: 29721
+  - github: *GH
 cd:
   enabled: true
   

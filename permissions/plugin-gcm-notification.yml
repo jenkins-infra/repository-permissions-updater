@@ -1,8 +1,8 @@
 ---
 name: "gcm-notification"
-github: "jenkinsci/gcm-notification-plugin"
+github: &gh "jenkinsci/gcm-notification-plugin"
 issues:
-  - jira: '17220'  # gcm-notification-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/gcm-notification"
 developers: []

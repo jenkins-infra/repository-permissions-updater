@@ -1,8 +1,8 @@
 ---
 name: "cppcheck"
-github: "jenkinsci/cppcheck-plugin"
+github: &gh "jenkinsci/cppcheck-plugin"
 issues:
-  - jira: '15693'  # cppcheck-plugin
+  - github: *gh
 paths:
   - "com/thalesgroup/jenkins-ci/plugins/cppcheck"
   - "org/jenkins-ci/plugins/cppcheck"

@@ -1,8 +1,8 @@
 ---
 name: "dtkit-api"
-github: "jenkinsci/dtkit-plugin"
+github: &gh "jenkinsci/dtkit-plugin"
 issues:
-  - jira: '16031'  # dtkit-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/dtkit-api"
 developers:

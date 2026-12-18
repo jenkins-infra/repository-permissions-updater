@@ -6,7 +6,7 @@ paths:
 developers:
   - "afkab"
 issues:
-  - jira: 28823
+  - github: *GH
 cd:
   enabled: true
   exclusive: false

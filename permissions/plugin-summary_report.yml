@@ -4,10 +4,16 @@ github:  &gh "jenkinsci/summary_report-plugin"
 cd:
   enabled: true
 issues:
-  - jira: '17534'  # summary_report-plugin
   - github: *gh
 paths:
   - "org/jenkins-ci/plugins/summary_report"
 developers:
-  - "deruyter"
-  - "mPokornyETM"
+  - ldap: "mPokornyETM"
+    github: "mPokornyETM"
+  - ldap: "vidhumahajan"
+    github: "vidhumahajan"
+  - ldap: "ambarox"
+    github: "ambarox"
+  - ldap: "ayyYoSam"
+    github: "ayyYoSam"
+manageGitHubPermissions: true

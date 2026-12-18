@@ -1,8 +1,8 @@
 ---
 name: "display-console-output"
-github: "jenkinsci/display-console-output-plugin"
+github: &gh "jenkinsci/display-console-output-plugin"
 issues:
-  - jira: '22220'  # display-console-output-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/display-console-output"
 developers: []

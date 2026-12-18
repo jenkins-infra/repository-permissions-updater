@@ -1,8 +1,8 @@
 ---
 name: "apifortress"
-github: "jenkinsci/apifortress-plugin"
+github: &gh "jenkinsci/apifortress-plugin"
 issues:
-  - jira: '22122'  # apifortress-plugin
+  - github: *gh
 paths:
   - "com/apifortress/jenkins/apifortress"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "tuxdroid"
-github: "jenkinsci/tuxdroid-plugin"
+github: &gh "jenkinsci/tuxdroid-plugin"
 issues:
-  - jira: '16069'  # tuxdroid-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/tuxdroid"
 developers: []

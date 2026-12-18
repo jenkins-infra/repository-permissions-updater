@@ -6,6 +6,6 @@ paths:
 developers:
 - "cpottiers"
 issues:
-  - jira: 29520
+  - github: *GH
 cd:
   enabled: true

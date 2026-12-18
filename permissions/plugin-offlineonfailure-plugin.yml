@@ -1,8 +1,8 @@
 ---
 name: "offlineonfailure-plugin"
-github: "jenkinsci/offlineonfailure-plugin"
+github: &gh "jenkinsci/offlineonfailure-plugin"
 issues:
-  - jira: '16088'  # offlineonfailure-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/offlineonfailure-plugin"
 developers:

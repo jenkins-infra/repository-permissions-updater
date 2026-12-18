@@ -1,8 +1,8 @@
 ---
 name: "node-sharing-executor"
-github: jenkinsci/node-sharing-plugin
+github: &gh "jenkinsci/node-sharing-plugin"
 issues:
-  - jira: '21466'  # node-sharing-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/nodesharing/node-sharing-executor"
 developers:

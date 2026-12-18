@@ -1,8 +1,8 @@
 ---
 name: "warrior"
-github: "jenkinsci/warrior-plugin"
+github: &gh "jenkinsci/warrior-plugin"
 issues:
-  - jira: '23174'  # warrior-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/warrior"
 developers:

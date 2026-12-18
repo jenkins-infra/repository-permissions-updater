@@ -1,8 +1,8 @@
 ---
 name: "nodejs"
-github: "jenkinsci/nodejs-plugin"
+github: &gh "jenkinsci/nodejs-plugin"
 issues:
-  - jira: '15991'  # nodejs-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/nodejs"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "buildheroes"
-github: "jenkinsci/buildheroes-plugin"
+github: &gh "jenkinsci/buildheroes-plugin"
 issues:
-  - jira: '17555'  # buildheroes-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/buildheroes"
 developers: []

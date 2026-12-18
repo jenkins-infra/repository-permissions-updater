@@ -1,8 +1,8 @@
 ---
 name: "synopsys-sigma"
-github: "jenkinsci/synopsys-sigma-plugin"
+github: &gh "jenkinsci/synopsys-sigma-plugin"
 issues:
-  - jira: '28822'
+  - github: *gh
 cd:
   enabled: true
   exclusive: false

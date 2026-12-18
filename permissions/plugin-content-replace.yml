@@ -1,8 +1,8 @@
 ---
 name: "content-replace"
-github: "jenkinsci/content-replace-plugin"
+github: &gh "jenkinsci/content-replace-plugin"
 issues:
-  - jira: '24022'  # content-replace-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/content-replace"
 developers:

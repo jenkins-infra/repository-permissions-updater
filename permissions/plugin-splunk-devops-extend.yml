@@ -1,8 +1,8 @@
 ---
 name: "splunk-devops-extend"
-github: "jenkinsci/splunk-devops-plugin"
+github: &gh "jenkinsci/splunk-devops-plugin"
 issues:
-  - jira: '21829'  # splunk-devops-plugin
+  - github: *gh
 paths:
   - "com/splunk/splunkins/splunk-devops-extend"
 developers:

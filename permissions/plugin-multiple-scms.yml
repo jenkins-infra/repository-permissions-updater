@@ -1,8 +1,8 @@
 ---
 name: "multiple-scms"
-github: "jenkinsci/multiple-scms-plugin"
+github: &gh "jenkinsci/multiple-scms-plugin"
 issues:
-  - jira: '15810'  # multiple-scms-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/multiple-scms"
 developers:

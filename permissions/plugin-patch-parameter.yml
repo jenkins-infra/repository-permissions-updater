@@ -1,8 +1,8 @@
 ---
 name: "patch-parameter"
-github: "jenkinsci/patch-parameter-plugin"
+github: &gh "jenkinsci/patch-parameter-plugin"
 issues:
-  - jira: '17503'  # patch-parameter-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/patch-parameter"
 developers:

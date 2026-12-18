@@ -1,8 +1,8 @@
 ---
 name: "wattspeed"
-github: "jenkinsci/wattspeed-plugin"
+github: &gh "jenkinsci/wattspeed-plugin"
 issues:
-  - jira: '27253'  # wattspeed-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/wattspeed"
 developers:

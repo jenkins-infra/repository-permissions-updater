@@ -1,8 +1,8 @@
 ---
 name: "terminal"
-github: "jenkinsci/terminal-plugin"
+github: &gh "jenkinsci/terminal-plugin"
 issues:
-  - jira: '15972'  # terminal-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/terminal"
   - "org/jvnet/hudson/plugins/terminal"

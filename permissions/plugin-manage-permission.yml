@@ -1,10 +1,10 @@
 ---
 name: "manage-permission"
-github: "jenkinsci/manage-permission-plugin"
+github: &gh "jenkinsci/manage-permission-plugin"
 cd:
   enabled: true
 issues:
-  - jira: '27241'  # manage-permission-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/manage-permission"
 developers:

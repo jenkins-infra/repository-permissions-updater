@@ -1,8 +1,8 @@
 ---
 name: "delta-cloud"
-github: "jenkinsci/delta-cloud-plugin"
+github: &gh "jenkinsci/delta-cloud-plugin"
 issues:
-  - jira: '16002'  # delta-cloud-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/delta-cloud"
 developers: []

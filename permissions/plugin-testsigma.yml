@@ -1,8 +1,8 @@
 ---
 name: "testsigma"
-github: "jenkinsci/testsigma-plugin"
+github: &gh "jenkinsci/testsigma-plugin"
 issues:
-  - jira: '27426'  # testsigma-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/testsigma"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "wavefront"
-github: "jenkinsci/wavefront-plugin"
+github: &gh "jenkinsci/wavefront-plugin"
 issues:
-  - jira: '26623'  # wavefront-plugin
+  - github: *gh
 paths:
   - "com/vmware/devops/wavefront"
 developers:

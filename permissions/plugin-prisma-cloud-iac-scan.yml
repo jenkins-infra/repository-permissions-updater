@@ -1,8 +1,8 @@
 ---
 name: "prisma-cloud-iac-scan"
-github: "jenkinsci/prisma-cloud-iac-scan-plugin"
+github: &gh "jenkinsci/prisma-cloud-iac-scan-plugin"
 issues:
-  - jira: '28421'  # prisma-cloud-iac-scan-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/prisma-cloud-iac-scan"
 developers:

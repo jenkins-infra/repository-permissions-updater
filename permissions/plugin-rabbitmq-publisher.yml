@@ -1,8 +1,8 @@
 ---
 name: "rabbitmq-publisher"
-github: "jenkinsci/rabbitmq-publisher-plugin"
+github: &gh "jenkinsci/rabbitmq-publisher-plugin"
 issues:
-  - jira: '23541'  # rabbitmq-publisher-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/rabbitmq-publisher"
 developers:

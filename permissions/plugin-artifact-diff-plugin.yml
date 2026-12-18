@@ -1,8 +1,8 @@
 ---
 name: "artifact-diff-plugin"
-github: "jenkinsci/artifact-diff-plugin"
+github: &gh "jenkinsci/artifact-diff-plugin"
 issues:
-  - jira: '17600'  # artifact-diff-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/artifact-diff-plugin"
 developers:

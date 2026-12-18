@@ -1,8 +1,8 @@
 ---
 name: "Parameterized-Remote-Trigger"
-github: "jenkinsci/parameterized-remote-trigger-plugin"
+github: &gh "jenkinsci/parameterized-remote-trigger-plugin"
 issues:
-  - jira: '18159'  # parameterized-remote-trigger-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/Parameterized-Remote-Trigger"
 developers:

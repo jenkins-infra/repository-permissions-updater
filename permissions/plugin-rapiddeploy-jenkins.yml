@@ -1,8 +1,8 @@
 ---
 name: "rapiddeploy-jenkins"
-github: "jenkinsci/rapiddeploy-plugin"
+github: &gh "jenkinsci/rapiddeploy-plugin"
 issues:
-  - jira: '18023'  # rapiddeploy-jenkins-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/rapiddeploy-jenkins"
 developers:

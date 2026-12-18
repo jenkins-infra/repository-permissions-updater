@@ -9,4 +9,4 @@ developers:
   - "ayushk048"
   - "anandpadiya_ai"
 issues:
-  - jira: 28920
+  - github: *GH

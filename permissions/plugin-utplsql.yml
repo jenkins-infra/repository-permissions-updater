@@ -1,8 +1,8 @@
 ---
 name: "utplsql"
-github: "jenkinsci/utplsql-plugin"
+github: &gh "jenkinsci/utplsql-plugin"
 issues:
-  - jira: '15732'  # utplsql-plugin
+  - github: *gh
 paths:
   - "hudson/plugins/utplsql/utplsql"
   - "org/jenkins-ci/plugins/utplsql"

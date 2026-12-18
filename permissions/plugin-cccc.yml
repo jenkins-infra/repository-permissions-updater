@@ -1,8 +1,8 @@
 ---
 name: "cccc"
-github: "jenkinsci/cccc-plugin"
+github: &gh "jenkinsci/cccc-plugin"
 issues:
-  - jira: '15727'  # cccc-plugin
+  - github: *gh
 paths:
   - "com/thalesgroup/jenkins-ci/plugins/cccc"
 developers: []

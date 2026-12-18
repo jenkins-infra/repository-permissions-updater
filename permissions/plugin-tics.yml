@@ -1,8 +1,8 @@
 ---
 name: "tics"
-github: "jenkinsci/tics-plugin"
+github: &gh "jenkinsci/tics-plugin"
 issues:
-  - jira: '28121'  # tics-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/tics"
 developers:

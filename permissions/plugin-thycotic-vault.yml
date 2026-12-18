@@ -1,8 +1,8 @@
 ---
 name: "thycotic-vault"
-github: "jenkinsci/thycotic-vault-plugin"
+github: &gh "jenkinsci/thycotic-vault-plugin"
 issues:
-  - jira: '25723'  # thycotic-vault-plugin
+  - github: *gh
 paths:
   - "com/thycotic/thycotic-vault"
 developers:

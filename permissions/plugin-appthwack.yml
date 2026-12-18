@@ -1,8 +1,8 @@
 ---
 name: "appthwack"
-github: "jenkinsci/appthwack-plugin"
+github: &gh "jenkinsci/appthwack-plugin"
 issues:
-  - jira: '18046'  # appthwack-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/appthwack"
 developers:

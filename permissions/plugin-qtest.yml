@@ -1,8 +1,8 @@
 ---
 name: "qtest"
-github: "jenkinsci/qtest-plugin"
+github: &gh "jenkinsci/qtest-plugin"
 issues:
-  - jira: '21024'  # qtest-plugin
+  - github: *gh
 paths:
   - "com/qasymphony/ci/jenkins/qtest"
 developers:

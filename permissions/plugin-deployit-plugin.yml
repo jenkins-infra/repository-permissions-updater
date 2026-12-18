@@ -1,8 +1,8 @@
 ---
 name: "deployit-plugin"
-github: "jenkinsci/xldeploy-plugin"
+github: &gh "jenkinsci/xldeploy-plugin"
 issues:
-  - jira: '18053'  # deployit-plugin
+  - github: *gh
 paths:
   - "com/xebialabs/deployit/ci/deployit-plugin"
 developers:

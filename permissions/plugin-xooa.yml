@@ -1,8 +1,8 @@
 ---
 name: "xooa"
-github: "jenkinsci/xooa-plugin"
+github: &gh "jenkinsci/xooa-plugin"
 issues:
-  - jira: '25427'  # xooa-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/xooa"
 developers:

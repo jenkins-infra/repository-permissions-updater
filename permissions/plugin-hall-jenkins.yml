@@ -1,8 +1,8 @@
 ---
 name: "hall-jenkins"
-github: "jenkinsci/hall-plugin"
+github: &gh "jenkinsci/hall-plugin"
 issues:
-  - jira: '18050'  # hall-jenkins
+  - github: *gh
 paths:
   - "com/companyline/hall/jenkins/hall-jenkins"
 developers: []

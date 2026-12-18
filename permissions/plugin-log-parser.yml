@@ -1,8 +1,8 @@
 ---
 name: "log-parser"
-github: "jenkinsci/log-parser-plugin"
+github: &gh "jenkinsci/log-parser-plugin"
 issues:
-  - jira: '15726'  # log-parser-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/log-parser"
 developers:

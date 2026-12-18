@@ -1,8 +1,8 @@
 ---
 name: "sitemonitor"
-github: "jenkinsci/sitemonitor-plugin"
+github: &gh "jenkinsci/sitemonitor-plugin"
 issues:
-  - jira: '15777'  # sitemonitor-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/sitemonitor"
 developers:

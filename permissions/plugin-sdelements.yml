@@ -1,8 +1,8 @@
 ---
 name: "sdelements"
-github: "jenkinsci/sdelements-plugin"
+github: &gh "jenkinsci/sdelements-plugin"
 issues:
-  - jira: '23940'  # sdelements-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/sdelements"
 developers:

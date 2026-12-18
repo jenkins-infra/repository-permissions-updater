@@ -1,8 +1,8 @@
 ---
 name: "vboxwrapper"
-github: "jenkinsci/vboxwrapper-plugin"
+github: &gh "jenkinsci/vboxwrapper-plugin"
 issues:
-  - jira: '17498'  # vboxwrapper-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/vboxwrapper"
 developers: []

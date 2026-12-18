@@ -1,8 +1,8 @@
 ---
 name: "chatter-notifier"
-github: "jenkinsci/chatter-notifier-plugin"
+github: &gh "jenkinsci/chatter-notifier-plugin"
 issues:
-  - jira: '20821'  # chatter-notifier-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/chatter-notifier"
 developers:

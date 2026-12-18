@@ -1,8 +1,8 @@
 ---
 name: "ldapemail"
-github: "jenkinsci/ldapemail-plugin"
+github: &gh "jenkinsci/ldapemail-plugin"
 issues:
-  - jira: '15556'  # ldapemail-plugin
+  - github: *gh
 paths:
   - "com/mtvi/plateng/hudson/ldapemail"
 developers: []

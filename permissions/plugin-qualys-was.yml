@@ -1,8 +1,8 @@
 ---
 name: "qualys-was"
-github: "jenkinsci/qualys-was-plugin"
+github: &gh "jenkinsci/qualys-was-plugin"
 issues:
-  - jira: '26228'  # qualys-was-plugin
+  - github: *gh
 paths:
   - "com/qualys/plugins/qualys-was"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "clearcase-ucm-api"
-github: "jenkinsci/clearcase-ucm-api-plugin"
+github: &gh "jenkinsci/clearcase-ucm-api-plugin"
 issues:
-  - jira: '23749'  # clearcase-ucm-api-plugin
+  - github: *gh
 paths:
   - "net/praqma/clearcase-ucm-api"
 developers:

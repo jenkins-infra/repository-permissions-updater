@@ -1,8 +1,8 @@
 ---
 name: "project-build-times"
-github: "jenkinsci/project-build-times-plugin"
+github: &gh "jenkinsci/project-build-times-plugin"
 issues:
-  - jira: '18742'  # project-build-times-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/project-build-times"
 developers:

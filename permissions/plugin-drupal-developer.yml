@@ -1,8 +1,8 @@
 ---
 name: "drupal-developer"
-github: "jenkinsci/drupal-developer-plugin"
+github: &gh "jenkinsci/drupal-developer-plugin"
 issues:
-  - jira: '20827'  # drupal-developer-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/drupal-developer"
 developers:

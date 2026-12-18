@@ -2,9 +2,14 @@
 name: "doclinks"
 github: &gh "jenkinsci/doclinks-plugin"
 issues:
-  - jira: '15740'  # doclinks-plugin
   - github: *gh
 paths:
   - "org/jenkinsci/plugins/doclinks"
   - "org/jvnet/hudson/plugins/doclinks"
-developers: []
+developers: 
+  - ldap: "ayyYoSam"
+    github: "ayyYoSam"
+manageGitHubPermissions: true
+cd:
+  enabled: true
+

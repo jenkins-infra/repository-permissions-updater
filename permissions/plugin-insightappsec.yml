@@ -1,8 +1,8 @@
 ---
 name: "insightappsec"
-github: "jenkinsci/insightappsec-plugin"
+github: &gh "jenkinsci/insightappsec-plugin"
 issues:
-  - jira: '24722'  # insightappsec-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/insightappsec"
 developers:

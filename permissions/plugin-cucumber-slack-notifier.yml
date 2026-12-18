@@ -1,8 +1,8 @@
 ---
 name: "cucumber-slack-notifier"
-github: "jenkinsci/cucumber-slack-notifier-plugin"
+github: &gh "jenkinsci/cucumber-slack-notifier-plugin"
 issues:
-  - jira: '21035'  # cucumber-slack-notifier-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/cucumber-slack-notifier"
 developers:

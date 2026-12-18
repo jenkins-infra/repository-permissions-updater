@@ -7,4 +7,4 @@ developers:
   - "_dkozubik"
   - "judovana"
 issues:
-  - jira: 28826
+  - github: *GH

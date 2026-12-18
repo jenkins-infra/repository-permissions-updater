@@ -1,8 +1,8 @@
 ---
 name: "pmd"
-github: "jenkinsci/pmd-plugin"
+github: &gh "jenkinsci/pmd-plugin"
 issues:
-  - jira: '15511'  # pmd-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/pmd"
 developers: []

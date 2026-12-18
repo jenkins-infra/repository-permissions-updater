@@ -1,8 +1,8 @@
 ---
 name: "computer-queue-plugin"
-github: "jenkinsci/computer-queue-plugin"
+github: &gh "jenkinsci/computer-queue-plugin"
 issues:
-  - jira: '17463'  # computer-queue-plugin
+  - github: *gh
 paths:
   - "jenkins/ci/plugins/computerqueue/computer-queue-plugin"
 developers:

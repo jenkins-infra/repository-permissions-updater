@@ -6,4 +6,4 @@ paths:
 developers:
 - "lucas_im"
 issues:
-  - jira: 29126
+  - github: *GH

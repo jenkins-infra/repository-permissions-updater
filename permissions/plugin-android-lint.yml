@@ -1,8 +1,8 @@
 ---
 name: "android-lint"
-github: "jenkinsci/android-lint-plugin"
+github: &gh "jenkinsci/android-lint-plugin"
 issues:
-  - jira: '16528'  # android-lint-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/android-lint"
 developers:

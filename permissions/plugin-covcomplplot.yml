@@ -1,8 +1,8 @@
 ---
 name: "covcomplplot"
-github: "jenkinsci/covcomplplot-plugin"
+github: &gh "jenkinsci/covcomplplot-plugin"
 issues:
-  - jira: '16099'  # covcomplplot-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/covcomplplot"
 developers: []

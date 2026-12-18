@@ -1,8 +1,8 @@
 ---
 name: "svnmerge"
-github: "jenkinsci/svnmerge-plugin"
+github: &gh "jenkinsci/svnmerge-plugin"
 issues:
-  - jira: '15739'  # svnmerge-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/svnmerge"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "xfpanel"
-github: "jenkinsci/xfpanel-plugin"
+github: &gh "jenkinsci/xfpanel-plugin"
 issues:
-  - jira: '15638'  # xfpanel-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/xfpanel"
 developers:

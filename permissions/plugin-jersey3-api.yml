@@ -11,6 +11,6 @@ security:
   contacts:
     jira: "cloudbees_security_members"
 issues:
-  - jira: 29733
+  - github: *GH
 cd:
   enabled: true

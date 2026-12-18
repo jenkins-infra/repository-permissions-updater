@@ -1,8 +1,8 @@
 ---
 name: "ipmessenger-plugin"
-github: "jenkinsci/ipmessenger-plugin"
+github: &gh "jenkinsci/ipmessenger-plugin"
 issues:
-  - jira: '17587'  # ipmessenger-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/ipmessenger-plugin"
 developers: []

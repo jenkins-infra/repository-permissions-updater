@@ -1,8 +1,8 @@
 ---
 name: "git-server"
-github: "jenkinsci/git-server-plugin"
+github: &gh "jenkinsci/git-server-plugin"
 issues:
-  - jira: '17613'  # git-server-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/git-server"
 cd:

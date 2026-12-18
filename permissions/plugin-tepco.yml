@@ -1,8 +1,8 @@
 ---
 name: "tepco"
-github: "jenkinsci/tepco-plugin"
+github: &gh "jenkinsci/tepco-plugin"
 issues:
-  - jira: '16086'  # tepco-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/tepco"
 developers: []

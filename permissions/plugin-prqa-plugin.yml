@@ -1,8 +1,8 @@
 ---
 name: "prqa-plugin"
-github: "jenkinsci/prqa-plugin"
+github: &gh "jenkinsci/prqa-plugin"
 issues:
-  - jira: '16532'  # prqa-plugin
+  - github: *gh
 paths:
   - "com/programmingresearch/prqa-plugin"
   - "net/praqma/prqa-plugin"

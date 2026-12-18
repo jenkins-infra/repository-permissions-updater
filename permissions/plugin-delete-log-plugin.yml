@@ -1,8 +1,8 @@
 ---
 name: "delete-log-plugin"
-github: "jenkinsci/delete-log-plugin"
+github: &gh "jenkinsci/delete-log-plugin"
 issues:
-  - jira: '17494'  # delete-log-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/delete-log-plugin"
 developers: []
