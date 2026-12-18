@@ -10,6 +10,8 @@ developers:
     github: "mPokornyETM"
   - ldap: "ayyYoSam"
     github: "ayyYoSam"
+  - ldap: "ambarox"
+    github: "ambarox"
 manageGitHubPermissions: true
 cd:
   enabled: true
