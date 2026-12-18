@@ -6,12 +6,21 @@ issues:
 paths:
   - "org/jenkins-ci/plugins/parameterized-trigger"
 developers:
-  - "kwhetstone"
-  - "oleg_nenashev"
-  - "wolfs"
-  - "olamy"
-  - "markewaite"
-  - "poddingue"
-  - "jondaley"
+  - ldap: "kwhetstone"
+    github: "kwhetstone"
+  - ldap: "oleg_nenashev"
+    github: "oleg-nenashev"
+  - ldap: "wolfs"
+    github: "wolfs"
+  - ldap: "olamy"
+    github: "olamy"
+  - ldap: "markewaite"
+    github: "MarkEWaite"
+  - ldap: "poddingue"
+  - ldap: "jondaley"
+  - ldap: "quotenbanane"
+    github: "Quotenbanane"
+
+manageGitHubPermissions: true
 cd:
   enabled: true
