@@ -23,3 +23,5 @@ developers:
   - ldap: "igorcardos0"
     github: "igorcardos0"
 manageGitHubPermissions: true
+cd:
+  enabled: true
