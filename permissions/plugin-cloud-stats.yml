@@ -6,7 +6,12 @@ issues:
 paths:
   - "org/jenkins-ci/plugins/cloud-stats"
 developers:
-  - "markewaite"
-  - "pnag90"
+  - ldap: "markewaite"
+    github: "MarkEWaite"
+  - ldap: "pnag90"
+    github: "pnag90"
+  - ldap: "cvas22"
+    github: "cvas22"
 cd:
   enabled: true
+manageGitHubPermissions: true
