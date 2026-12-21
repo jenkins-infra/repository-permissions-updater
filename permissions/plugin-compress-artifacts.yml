@@ -7,4 +7,7 @@ paths:
   - "org/jenkins-ci/plugins/compress-artifacts"
 cd:
   enabled: true
-developers: []
+developers:
+  - ldap: "uninformedpowerpoints"
+    github: "uninformedpowerpoints-ship-it"
+manageGitHubPermissions: true
