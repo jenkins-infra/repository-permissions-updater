@@ -14,12 +14,10 @@ developers:
     github: "gouravjblackduck"
   - ldap: "ashahrior"
     github: "ashahrior"
-  - ldap: "lokeshbd"
-    github: "lokeshbd"
-  - ldap: "smohanty0804"
-    github: "smohanty0804"
   - ldap: "bdgshinde"
     github: "bd-gshinde"
+  - ldap: "smohanty0804"
+    github: "smohanty0804"
 manageGitHubPermissions: true
 issues:
   - github: *GH
