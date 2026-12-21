@@ -1,8 +1,8 @@
 ---
 name: "uleska"
-github: "jenkinsci/uleska-plugin"
+github: &gh "jenkinsci/uleska-plugin"
 issues:
-  - jira: '27533'  # uleska-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/uleska"
 developers:

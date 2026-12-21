@@ -1,8 +1,8 @@
 ---
 name: "synergy"
-github: "jenkinsci/synergy_scm-plugin"
+github: &gh "jenkinsci/synergy_scm-plugin"
 issues:
-  - jira: '15595'  # synergy-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/synergy"
   - "org/jvnet/hudson/plugins/synergy"

@@ -1,8 +1,8 @@
 ---
 name: "incapptic-connect-uploader"
-github: "jenkinsci/incapptic-connect-uploader-plugin"
+github: &gh "jenkinsci/incapptic-connect-uploader-plugin"
 issues:
-  - jira: '23020'  # incapptic-connect-uploader-plugin
+  - github: *gh
 paths:
   - "com/incapptic/plugins/incapptic-connect-uploader"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "all-changes"
-github: "jenkinsci/all-changes-plugin"
+github: &gh "jenkinsci/all-changes-plugin"
 issues:
-  - jira: '15911'  # all-changes-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/all-changes"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "sbt"
-github: "jenkinsci/sbt-plugin"
+github: &gh "jenkinsci/sbt-plugin"
 issues:
-  - jira: '15775'  # sbt-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/sbt"
   - "org/jvnet/hudson/plugins/sbt"

@@ -1,8 +1,8 @@
 ---
 name: "xframium"
-github: "jenkinsci/xframium-plugin"
+github: &gh "jenkinsci/xframium-plugin"
 issues:
-  - jira: '23179'  # xframium-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/xframium"
 developers:

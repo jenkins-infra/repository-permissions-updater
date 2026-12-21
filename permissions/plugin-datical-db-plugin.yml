@@ -1,8 +1,8 @@
 ---
 name: "datical-db-plugin"
-github: "jenkinsci/datical-db-plugin"
+github: &gh "jenkinsci/datical-db-plugin"
 issues:
-  - jira: '17659'  # datical-db-plugin
+  - github: *gh
 paths:
   - "com/datical/integration/jenkins/datical-db-plugin"
 developers:

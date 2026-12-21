@@ -1,8 +1,8 @@
 ---
 name: "environment-manager"
-github: "jenkinsci/environment-manager-tools-plugin"
+github: &gh "jenkinsci/environment-manager-tools-plugin"
 issues:
-  - jira: '21463'  # environment-manager-tools-plugin
+  - github: *gh
 paths:
   - "com/parasoft/environment-manager"
 developers:

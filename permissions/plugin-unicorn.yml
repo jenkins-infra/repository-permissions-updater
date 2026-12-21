@@ -1,8 +1,8 @@
 ---
 name: "unicorn"
-github: "jenkinsci/unicorn-plugin"
+github: &gh "jenkinsci/unicorn-plugin"
 issues:
-  - jira: '15983'  # unicorn-plugin
+  - github: *gh
 paths:
   - "si/nej/hudson/plugins/unicorn"
 developers: []

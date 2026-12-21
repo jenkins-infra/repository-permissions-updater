@@ -1,8 +1,8 @@
 ---
 name: "serenity"
-github: "jenkinsci/serenity-plugin"
+github: &gh "jenkinsci/serenity-plugin"
 issues:
-  - jira: '16078'  # serenity-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/serenity"
 developers:

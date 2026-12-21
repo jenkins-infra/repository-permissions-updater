@@ -1,8 +1,8 @@
 ---
 name: "codecover"
-github: "jenkinsci/codecover-plugin"
+github: &gh "jenkinsci/codecover-plugin"
 issues:
-  - jira: '17563'  # codecover-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/codecover"
 developers: []

@@ -1,8 +1,8 @@
 ---
 name: "drmemory-plugin"
-github: "jenkinsci/drmemory-plugin"
+github: &gh "jenkinsci/drmemory-plugin"
 issues:
-  - jira: '16540'  # drmemory-plugin
+  - github: *gh
 paths:
   - "net/praqma/drmemory-plugin"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "pathignore"
-github: "jenkinsci/pathignore-plugin"
+github: &gh "jenkinsci/pathignore-plugin"
 issues:
-  - jira: '16135'  # pathignore-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/ruby-plugins/pathignore"
 developers: []

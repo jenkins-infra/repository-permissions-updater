@@ -1,8 +1,8 @@
 ---
 name: "create-and-run-job-trigger"
-github: "jenkinsci/create-and-run-job-trigger-plugin"
+github: &gh "jenkinsci/create-and-run-job-trigger-plugin"
 issues:
-  - jira: '23039'  # create-and-run-job-trigger-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/create-and-run-job-trigger"
 developers:

@@ -3,9 +3,7 @@ name: "s3-jobcacher-storage"
 github: &GH "jenkinsci/s3-jobcacher-storage-plugin"
 paths:
 - "io/jenkins/plugins/s3-jobcacher-storage"
-developers:
-  - ldap: "jonesbusy"
-    github: "jonesbusy"
+developers: []
 manageGitHubPermissions: true
 issues:
   - github: *GH

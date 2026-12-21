@@ -1,8 +1,8 @@
 ---
 name: "vectorcast-coverage"
-github: "jenkinsci/vectorcast-coverage-plugin"
+github: &gh "jenkinsci/vectorcast-coverage-plugin"
 issues:
-  - jira: '21936'  # vectorcast-coverage-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/vectorcast-coverage"
 developers:

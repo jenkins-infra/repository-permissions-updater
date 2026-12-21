@@ -1,8 +1,8 @@
 ---
 name: "alauda-pipeline"
-github: jenkinsci/alauda-pipeline-plugin
+github: &gh "jenkinsci/alauda-pipeline-plugin"
 issues:
-  - jira: '23726'  # alauda-pipeline-plugin
+  - github: *gh
 paths:
   - "io/alauda/jenkins/plugins/alauda-pipeline"
 developers:

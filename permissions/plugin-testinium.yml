@@ -1,8 +1,8 @@
 ---
 name: "testinium"
-github: "jenkinsci/testinium-plugin"
+github: &gh "jenkinsci/testinium-plugin"
 issues:
-  - jira: '23431'  # testinium-plugin
+  - github: *gh
 paths:
   - "com/testinium/jenkins/testinium"
 developers:

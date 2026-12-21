@@ -1,8 +1,8 @@
 ---
 name: "environment-script"
-github: "jenkinsci/environment-script-plugin"
+github: &gh "jenkinsci/environment-script-plugin"
 issues:
-  - jira: '16821'  # environment-script-plugin
+  - github: *gh
 paths:
   - "com/lookout/jenkins/environment-script"
 developers:

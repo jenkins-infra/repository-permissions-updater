@@ -1,8 +1,8 @@
 ---
 name: "selection-tasks-plugin"
-github: "jenkinsci/selection-tasks-plugin"
+github: &gh "jenkinsci/selection-tasks-plugin"
 issues:
-  - jira: '16054'  # selection-tasks-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/selection-tasks-plugin"
 developers: []

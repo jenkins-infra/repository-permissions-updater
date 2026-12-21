@@ -1,8 +1,8 @@
 ---
 name: "scmskip"
-github: "jenkinsci/scmskip-plugin"
+github: &gh "jenkinsci/scmskip-plugin"
 issues:
-  - jira: '25120'  # scmskip-plugin
+  - github: *gh
 paths:
   - "net/plavcak/jenkins/scmskip"
 developers:

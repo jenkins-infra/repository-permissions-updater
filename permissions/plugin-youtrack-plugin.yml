@@ -1,8 +1,8 @@
 ---
 name: "youtrack-plugin"
-github: "jenkinsci/youtrack-plugin"
+github: &gh "jenkinsci/youtrack-plugin"
 issues:
-  - jira: '17618'  # youtrack-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/youtrack-plugin"
 developers:

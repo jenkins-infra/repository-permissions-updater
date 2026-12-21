@@ -1,8 +1,8 @@
 ---
 name: "flashlog-plugin"
-github: "jenkinsci/flashlog-plugin"
+github: &gh "jenkinsci/flashlog-plugin"
 issues:
-  - jira: '16112'  # flashlog-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/flashlog-plugin"
 developers: []

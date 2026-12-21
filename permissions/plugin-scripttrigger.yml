@@ -1,8 +1,8 @@
 ---
 name: "scripttrigger"
-github: "jenkinsci/scripttrigger-plugin"
+github: &gh "jenkinsci/scripttrigger-plugin"
 issues:
-  - jira: '15892'  # scripttrigger-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/scripttrigger"
 developers:

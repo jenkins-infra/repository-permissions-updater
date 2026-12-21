@@ -1,8 +1,8 @@
 ---
 name: "zubhium"
-github: "jenkinsci/zubhium-plugin"
+github: &gh "jenkinsci/zubhium-plugin"
 issues:
-  - jira: '16537'  # zubhium-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/zubhium"
 developers: []

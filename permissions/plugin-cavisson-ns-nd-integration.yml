@@ -1,8 +1,8 @@
 ---
 name: "cavisson-ns-nd-integration"
-github: "jenkinsci/cavisson-ns-nd-integration-plugin"
+github: &gh "jenkinsci/cavisson-ns-nd-integration-plugin"
 issues:
-  - jira: '26621'
+  - github: *gh
 paths:
   - "io/jenkins/plugins/cavisson-ns-nd-integration"
 developers:

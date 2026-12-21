@@ -2,7 +2,6 @@
 name: "cas-plugin"
 github: &gh "jenkinsci/cas-plugin"
 issues:
-  - jira: '17476'  # cas-plugin
   - github: *gh
 paths:
   - "org/jenkins-ci/plugins/cas-plugin"

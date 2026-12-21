@@ -1,8 +1,8 @@
 ---
 name: "xvfb"
-github: "jenkinsci/xvfb-plugin"
+github: &gh "jenkinsci/xvfb-plugin"
 issues:
-  - jira: '16424'  # xvfb-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/xvfb"
 developers:

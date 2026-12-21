@@ -1,8 +1,8 @@
 ---
 name: "kato"
-github: "jenkinsci/kato-plugin"
+github: &gh "jenkinsci/kato-plugin"
 issues:
-  - jira: '18027'  # kato-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/kato"
 developers:

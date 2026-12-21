@@ -7,4 +7,4 @@ developers:
 - "legalalien"
 - "oliver_williams"
 issues:
-  - jira: 29726
+  - github: *GH

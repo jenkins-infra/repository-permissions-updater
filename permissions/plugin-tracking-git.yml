@@ -1,8 +1,8 @@
 ---
 name: "tracking-git"
-github: "jenkinsci/tracking-git-plugin"
+github: &gh "jenkinsci/tracking-git-plugin"
 issues:
-  - jira: '18728'  # tracking-git-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/tracking-git"
 developers:

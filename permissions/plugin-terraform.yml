@@ -1,8 +1,8 @@
 ---
 name: "terraform"
-github: jenkinsci/terraform-plugin
+github: &gh "jenkinsci/terraform-plugin"
 issues:
-  - jira: '21028'  # terraform-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/terraform"
 developers:

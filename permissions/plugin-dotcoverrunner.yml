@@ -1,8 +1,8 @@
 ---
 name: "dotcoverrunner"
-github: "jenkinsci/dotcoverrunner-plugin"
+github: &gh "jenkinsci/dotcoverrunner-plugin"
 issues:
-  - jira: '26121'  # dotcoverrunner-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/dotcoverrunner"
 developers:

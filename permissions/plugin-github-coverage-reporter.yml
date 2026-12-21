@@ -1,8 +1,8 @@
 ---
 name: "github-coverage-reporter"
-github: "jenkinsci/github-coverage-reporter-plugin"
+github: &gh "jenkinsci/github-coverage-reporter-plugin"
 issues:
-  - jira: '24021'  # github-coverage-reporter-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/github-coverage-reporter"
 developers:

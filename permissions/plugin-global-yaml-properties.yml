@@ -8,6 +8,6 @@ developers:
 - "berezhinskiy"
 - "dimagr"
 issues:
-  - jira: 29132
+  - github: *GH
 cd:
   enabled: true

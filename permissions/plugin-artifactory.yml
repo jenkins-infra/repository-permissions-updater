@@ -1,8 +1,8 @@
 ---
 name: "artifactory"
-github: "jenkinsci/artifactory-plugin"
+github: &gh "jenkinsci/artifactory-plugin"
 issues:
-  - jira: '15689'  # artifactory-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/artifactory"
   - "org/jvnet/hudson/plugins/artifactory"

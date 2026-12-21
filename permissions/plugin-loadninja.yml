@@ -1,8 +1,8 @@
 ---
 name: "loadninja"
-github: "jenkinsci/loadninja-plugin"
+github: &gh "jenkinsci/loadninja-plugin"
 issues:
-  - jira: '25026'  # loadninja-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/loadninja"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "google-container-registry-auth"
-github: "jenkinsci/google-container-registry-auth-plugin"
+github: &gh "jenkinsci/google-container-registry-auth-plugin"
 issues:
-  - jira: '20632'  # google-container-registry-auth-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/google-container-registry-auth"
 developers:

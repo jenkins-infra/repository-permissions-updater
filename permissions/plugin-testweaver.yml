@@ -1,8 +1,8 @@
 ---
 name: "testweaver"
-github: "jenkinsci/testweaver-plugin"
+github: &gh "jenkinsci/testweaver-plugin"
 issues:
-  - jira: '23939'  # testweaver-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/testweaver"
 developers:

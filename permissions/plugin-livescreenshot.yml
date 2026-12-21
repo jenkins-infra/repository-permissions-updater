@@ -1,8 +1,8 @@
 ---
 name: "livescreenshot"
-github: "jenkinsci/livescreenshot-plugin"
+github: &gh "jenkinsci/livescreenshot-plugin"
 issues:
-  - jira: '17567'  # livescreenshot-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/livescreenshot"
 developers: []

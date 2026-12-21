@@ -1,8 +1,8 @@
 ---
 name: "ibm-continuous-release"
-github: "jenkinsci/ibm-continuous-release-plugin"
+github: &gh "jenkinsci/ibm-continuous-release-plugin"
 issues:
-  - jira: '23520'  # ibm-continuous-release-plugin
+  - github: *gh
 paths:
   - "com/ibm/devops/ibm-continuous-release"
 developers:

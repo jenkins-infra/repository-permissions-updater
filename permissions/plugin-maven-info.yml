@@ -1,8 +1,8 @@
 ---
 name: "maven-info"
-github: "jenkinsci/maven-info-plugin"
+github: &gh "jenkinsci/maven-info-plugin"
 issues:
-  - jira: '15831'  # maven-info-plugin
+  - github: *gh
 paths:
   - "org/tomfolga/maven-info"
 developers:

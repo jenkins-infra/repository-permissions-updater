@@ -1,8 +1,8 @@
 ---
 name: "groovyaxis"
-github: "jenkinsci/groovyaxis-plugin"
+github: &gh "jenkinsci/groovyaxis-plugin"
 issues:
-  - jira: '15942'  # groovyaxis-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/groovyaxis"
 developers: []

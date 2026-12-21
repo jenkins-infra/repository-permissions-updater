@@ -1,8 +1,8 @@
 ---
 name: "nsiqcollector"
-github: "jenkinsci/nsiqcollector-plugin"
+github: &gh "jenkinsci/nsiqcollector-plugin"
 issues:
-  - jira: '15946'  # nsiqcollector-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/nsiqcollector"
 developers: []

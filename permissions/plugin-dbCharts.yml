@@ -1,8 +1,8 @@
 ---
 name: "dbCharts"
-github: "jenkinsci/dbCharts-plugin"
+github: &gh "jenkinsci/dbCharts-plugin"
 issues:
-  - jira: '15706'  # dbcharts-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/dbCharts"
   - "org/jvnet/hudson/plugins/dbCharts"

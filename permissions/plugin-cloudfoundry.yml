@@ -1,8 +1,8 @@
 ---
 name: "cloudfoundry"
-github: jenkinsci/cloudfoundry-plugin
+github: &gh "jenkinsci/cloudfoundry-plugin"
 issues:
-  - jira: '19824'  # cloudfoundry-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/cloudfoundry"
 developers:

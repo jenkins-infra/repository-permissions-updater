@@ -1,8 +1,8 @@
 ---
 name: "threadfix"
-github: "jenkinsci/threadfix-plugin"
+github: &gh "jenkinsci/threadfix-plugin"
 issues:
-  - jira: '19221'  # threadfix-plugin
+  - github: *gh
 paths:
   - "me/automationdomination/threadfix"
   - "org/jenkins-ci/plugins/threadfix"

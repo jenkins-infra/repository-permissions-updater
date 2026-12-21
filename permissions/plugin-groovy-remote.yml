@@ -1,8 +1,8 @@
 ---
 name: "groovy-remote"
-github: "jenkinsci/groovy-remote-control-plugin"
+github: &gh "jenkinsci/groovy-remote-control-plugin"
 issues:
-  - jira: '17604'  # groovy-remote-plugin
+  - github: *gh
 paths:
   - "org/jenkinsci/plugins/groovy-remote"
 developers: []

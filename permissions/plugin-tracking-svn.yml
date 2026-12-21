@@ -1,8 +1,8 @@
 ---
 name: "tracking-svn"
-github: "jenkinsci/tracking-svn-plugin"
+github: &gh "jenkinsci/tracking-svn-plugin"
 issues:
-  - jira: '16111'  # tracking-svn-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/tracking-svn"
 developers: []

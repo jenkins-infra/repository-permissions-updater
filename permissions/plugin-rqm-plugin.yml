@@ -1,8 +1,8 @@
 ---
 name: "rqm-plugin"
-github: "jenkinsci/rqm-plugin"
+github: &gh "jenkinsci/rqm-plugin"
 issues:
-  - jira: '17330'  # rqm-plugin
+  - github: *gh
 paths:
   - "net/praqma/rqm-plugin"
 developers:

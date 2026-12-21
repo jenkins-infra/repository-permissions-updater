@@ -1,8 +1,8 @@
 ---
 name: "aqua-serverless"
-github: "jenkinsci/aqua-serverless-plugin"
+github: &gh "jenkinsci/aqua-serverless-plugin"
 issues:
-  - jira: '24829'  # aqua-serverless-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/aqua-serverless"
 developers:

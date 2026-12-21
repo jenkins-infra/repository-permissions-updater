@@ -1,8 +1,8 @@
 ---
 name: "logback-nats-appender"
-github: "jenkinsci/logback-nats-appender-plugin"
+github: &gh "jenkinsci/logback-nats-appender-plugin"
 issues:
-  - jira: '23550'  # logback-nats-appender-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/logback-nats-appender"
 developers:

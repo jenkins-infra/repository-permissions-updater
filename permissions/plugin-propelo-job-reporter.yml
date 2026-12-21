@@ -15,7 +15,7 @@ developers:
 - "gaurav_baranwal"
 - "ayuahmantri"
 issues:
-  - jira: 29121
+  - github: *GH
 cd:
   enabled: true
   exclusive: false

@@ -1,8 +1,8 @@
 ---
 name: "hudson-pview-plugin"
-github: "jenkinsci/pview-plugin"
+github: &gh "jenkinsci/pview-plugin"
 issues:
-  - jira: '16079'  # hudson-pview-plugin
+  - github: *gh
 paths:
   - "de/fspengler/hudson/pview/hudson-pview-plugin"
 developers: []

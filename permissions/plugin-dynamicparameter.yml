@@ -1,8 +1,8 @@
 ---
 name: "dynamicparameter"
-github: "jenkinsci/dynamicparameter-plugin"
+github: &gh "jenkinsci/dynamicparameter-plugin"
 issues:
-  - jira: '17426'  # dynamicparameter-plugin
+  - github: *gh
 paths:
   - "com/seitenbau/jenkins/plugins/dynamicparameter"
 developers: []

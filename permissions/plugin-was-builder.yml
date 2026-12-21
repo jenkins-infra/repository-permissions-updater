@@ -1,8 +1,8 @@
 ---
 name: "was-builder"
-github: "jenkinsci/was-builder-plugin"
+github: &gh "jenkinsci/was-builder-plugin"
 issues:
-  - jira: '15748'  # was-builder-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/was-builder"
 developers: []

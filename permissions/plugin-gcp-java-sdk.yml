@@ -13,7 +13,7 @@ developers:
 cd:
   enabled: true
 issues:
-  - jira: 29222
+  - github: *GH
 security:
   contacts:
     jira: "cloudbees_security_members"

@@ -1,8 +1,8 @@
 ---
 name: "testcomplete11-xunit"
-github: "jenkinsci/testcomplete11-xunit-plugin"
+github: &gh "jenkinsci/testcomplete11-xunit-plugin"
 issues:
-  - jira: '23126'  # testcomplete11-xunit-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/testcomplete11-xunit"
 developers:

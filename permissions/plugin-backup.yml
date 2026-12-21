@@ -1,8 +1,8 @@
 ---
 name: "backup"
-github: "jenkinsci/backup-plugin"
+github: &gh "jenkinsci/backup-plugin"
 issues:
-  - jira: '15696'  # backup-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/backup"
 developers:

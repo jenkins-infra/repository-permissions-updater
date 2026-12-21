@@ -1,8 +1,8 @@
 ---
 name: "dynamic-search-view"
-github: "jenkinsci/dynamic-search-view-plugin"
+github: &gh "jenkinsci/dynamic-search-view-plugin"
 issues:
-  - jira: '17668'  # dynamic-search-view-plugin
+  - github: *gh
 paths:
   - "com/synopsys/arc/jenkinsci/dynamic-search-view"
 cd:

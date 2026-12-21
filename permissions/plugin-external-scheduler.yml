@@ -1,8 +1,8 @@
 ---
 name: "external-scheduler"
-github: "jenkinsci/external-scheduler-plugin"
+github: &gh "jenkinsci/external-scheduler-plugin"
 issues:
-  - jira: '17635'  # external-scheduler-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/external-scheduler"
 developers: []

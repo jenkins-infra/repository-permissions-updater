@@ -1,8 +1,8 @@
 ---
 name: "collabnet"
-github: "jenkinsci/collabnet-plugin"
+github: &gh "jenkinsci/collabnet-plugin"
 issues:
-  - jira: '15723'  # collabnet-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/collabnet"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "cpptest"
-github: "jenkinsci/cpptest-plugin"
+github: &gh "jenkinsci/cpptest-plugin"
 issues:
-  - jira: '15730'  # cpptest-plugin
+  - github: *gh
 paths:
   - "com/thalesgroup/jenkins-ci/plugins/cpptest"
 developers:

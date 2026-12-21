@@ -1,8 +1,8 @@
 ---
 name: "parasoft-findings"
-github: "jenkinsci/parasoft-findings-plugin"
+github: &gh "jenkinsci/parasoft-findings-plugin"
 issues:
-  - jira: '21627'  # parasoft-findings-plugin
+  - github: *gh
 paths:
   - "com/parasoft/parasoft-findings"
 developers:

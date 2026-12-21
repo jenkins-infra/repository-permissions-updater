@@ -1,8 +1,8 @@
 ---
 name: "katalon"
-github: "jenkinsci/katalon-plugin"
+github: &gh "jenkinsci/katalon-plugin"
 issues:
-  - jira: '24650'  # katalon-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/katalon"
 developers:

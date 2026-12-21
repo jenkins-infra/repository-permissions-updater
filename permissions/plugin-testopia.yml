@@ -1,8 +1,8 @@
 ---
 name: "testopia"
-github: "jenkinsci/testopia-plugin"
+github: &gh "jenkinsci/testopia-plugin"
 issues:
-  - jira: '16826'  # testopia-plugin
+  - github: *gh
 paths:
   - "jenkins/plugins/testopia/testopia"
 developers: []

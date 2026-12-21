@@ -11,4 +11,4 @@ developers:
   - "syntonyze"
   - "lucamilanesio"
 issues:
-  - jira: 28634
+  - github: *GH

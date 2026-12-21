@@ -1,8 +1,8 @@
 ---
 name: "tm4j-automation"
-github: "jenkinsci/tm4j-automation-plugin"
+github: &gh "jenkinsci/tm4j-automation-plugin"
 issues:
-  - jira: '24421'  # tm4j-automation-plugin
+  - github: *gh
 paths:
   - "com/adaptavist/tm4j-automation"
 developers:

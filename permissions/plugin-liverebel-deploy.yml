@@ -1,8 +1,8 @@
 ---
 name: "liverebel-deploy"
-github: "jenkinsci/liverebel-deploy-plugin"
+github: &gh "jenkinsci/liverebel-deploy-plugin"
 issues:
-  - jira: '15975'  # liverebel-deploy-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/liverebel-deploy"
 developers: []

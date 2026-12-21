@@ -7,8 +7,11 @@ paths:
   - "io/jenkins/plugin-modernizer/plugin-modernizer-pom"
   - "io/jenkins/plugin-modernizer/plugin-modernizer-cli"
   - "io/jenkins/plugin-modernizer/plugin-modernizer-core"
+  - "io/jenkins/plugin-modernizer/plugin-modernizer-tui"
 developers:
-  - "poddingue"
-  - "jonesbusy"
+  - ldap: "jonesbusy"
+    github: "jonesbusy"
+  - ldap: "krisstern"
+    github: "krisstern"
 cd:
   enabled: true

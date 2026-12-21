@@ -1,9 +1,8 @@
 ---
 name: "ruby-runtime"
-github: &gh "jenkinsci/jenkins.rb"
+github: "jenkinsci/jenkins.rb"
 issues:
-  - github: *gh
-  - jira: '16320'  # ruby-runtime-plugin
+  - github: "jenkinsci/ruby-runtime-plugin"
 paths:
   - "org/jenkins-ci/plugins/ruby-runtime"
 developers:

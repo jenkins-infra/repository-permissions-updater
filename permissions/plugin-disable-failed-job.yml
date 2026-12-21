@@ -1,8 +1,8 @@
 ---
 name: "disable-failed-job"
-github: "jenkinsci/disable-failed-job-plugin"
+github: &gh "jenkinsci/disable-failed-job-plugin"
 issues:
-  - jira: '18135'  # disable-failed-job-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/disable-failed-job"
 developers:

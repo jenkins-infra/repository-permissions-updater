@@ -1,8 +1,8 @@
 ---
 name: "job-exporter"
-github: "jenkinsci/job-exporter-plugin"
+github: &gh "jenkinsci/job-exporter-plugin"
 issues:
-  - jira: '16034'  # job-exporter-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/job-exporter"
   - "org/jvnet/hudson/plugins/job-exporter"

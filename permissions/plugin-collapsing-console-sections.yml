@@ -1,11 +1,20 @@
 ---
 name: "collapsing-console-sections"
-github: "jenkinsci/collapsing-console-sections-plugin"
+github: &gh "jenkinsci/collapsing-console-sections-plugin"
 issues:
-  - jira: '15763'  # collapsing-console-sections-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/collapsing-console-sections"
 developers:
-  - "oleg_nenashev"
-  - "mPokornyETM"
-  - "hashar"
+  - ldap: "oleg_nenashev"
+    github: "oleg-nenashev"
+  - ldap: "mPokornyETM"
+    github: "mPokornyETM"
+  - ldap: "hashar"
+    github: "hashar"
+  - ldap: "ayyYoSam"
+    github: "ayyYoSam"
+manageGitHubPermissions: true
+cd:
+  enabled: true
+

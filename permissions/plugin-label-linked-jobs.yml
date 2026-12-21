@@ -1,10 +1,17 @@
 ---
 name: "label-linked-jobs"
-github: "jenkinsci/label-linked-jobs-plugin"
+github: &gh "jenkinsci/label-linked-jobs-plugin"
 issues:
-  - jira: '19522'  # label-linked-jobs-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/label-linked-jobs"
 developers:
-  - "dominiquebrice"
-  - "surenpi"
+  - ldap: "mPokornyETM"
+    github: "mPokornyETM"
+  - ldap: "ayyYoSam"
+    github: "ayyYoSam"
+  - ldap: "ambarox"
+    github: "ambarox"
+manageGitHubPermissions: true
+cd:
+  enabled: true

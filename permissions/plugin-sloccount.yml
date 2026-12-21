@@ -1,8 +1,8 @@
 ---
 name: "sloccount"
-github: "jenkinsci/sloccount-plugin"
+github: &gh "jenkinsci/sloccount-plugin"
 issues:
-  - jira: '15614'  # sloccount-plugin
+  - github: *gh
 paths:
   - "hudson/plugins/sloccount/sloccount"
 developers:

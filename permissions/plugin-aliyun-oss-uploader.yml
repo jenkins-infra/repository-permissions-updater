@@ -1,9 +1,14 @@
 ---
 name: "aliyun-oss-uploader"
-github: "jenkinsci/aliyun-oss-uploader-plugin"
+github: &gh "jenkinsci/aliyun-oss-uploader-plugin"
 issues:
-  - jira: '25436'  # aliyun-oss-uploader-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/aliyun-oss-uploader"
 developers:
-  - "raylax"
+  - ldap: "raylax"
+    github: "raylax"
+  - github: "tzachs"
+manageGitHubPermissions: true
+cd:
+  enabled: true

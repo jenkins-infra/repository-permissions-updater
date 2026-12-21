@@ -1,8 +1,8 @@
 ---
 name: "growl"
-github: "jenkinsci/growl-plugin"
+github: &gh "jenkinsci/growl-plugin"
 issues:
-  - jira: '16080'  # growl-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/growl"
 developers: []

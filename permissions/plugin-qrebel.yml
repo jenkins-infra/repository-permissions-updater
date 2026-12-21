@@ -1,8 +1,8 @@
 ---
 name: "qrebel"
-github: "jenkinsci/qrebel-plugin"
+github: &gh "jenkinsci/qrebel-plugin"
 issues:
-  - jira: '25033'  # qrebel-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/qrebel"
 developers:

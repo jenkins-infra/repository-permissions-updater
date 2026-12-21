@@ -1,8 +1,8 @@
 ---
 name: "appaloosa-plugin"
-github: "jenkinsci/appaloosa-plugin"
+github: &gh "jenkinsci/appaloosa-plugin"
 issues:
-  - jira: '16121'  # appaloosa-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/appaloosa-plugin"
 developers:

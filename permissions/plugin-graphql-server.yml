@@ -1,8 +1,8 @@
 ---
 name: "graphql-server"
-github: "jenkinsci/graphql-server-plugin"
+github: &gh "jenkinsci/graphql-server-plugin"
 issues:
-  - jira: '25526'  # graphql-server-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/graphql-server"
 developers: []

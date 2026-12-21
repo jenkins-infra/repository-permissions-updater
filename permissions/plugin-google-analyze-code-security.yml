@@ -7,6 +7,6 @@ developers:
 - "sanyam803"
 - "adishagarwal"
 issues:
-  - jira: 29324
+  - github: *GH
 cd:
   enabled: true

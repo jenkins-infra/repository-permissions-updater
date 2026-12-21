@@ -1,8 +1,8 @@
 ---
 name: "build-environment"
-github: "jenkinsci/build-environment-plugin"
+github: &gh "jenkinsci/build-environment-plugin"
 issues:
-  - jira: '17667'  # build-environment-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/build-environment"
 developers:

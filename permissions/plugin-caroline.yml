@@ -1,8 +1,8 @@
 ---
 name: "caroline"
-github: "jenkinsci/caroline-plugin"
+github: &gh "jenkinsci/caroline-plugin"
 issues:
-  - jira: '16126'  # caroline-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/caroline"
 developers: []

@@ -1,8 +1,8 @@
 ---
 name: "cron-shelve"
-github: "jenkinsci/cron-shelve-plugin"
+github: &gh "jenkinsci/cron-shelve-plugin"
 issues:
-  - jira: '21440'  # cron-shelve-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/cron-shelve"
 developers:

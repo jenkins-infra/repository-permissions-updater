@@ -6,4 +6,4 @@ paths:
 developers:
   - "soumya_oracle"
 issues:
-  - jira: 28630
+  - github: *GH

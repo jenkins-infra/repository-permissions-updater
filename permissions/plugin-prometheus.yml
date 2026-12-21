@@ -3,10 +3,14 @@ name: "prometheus"
 github: &gh "jenkinsci/prometheus-plugin"
 issues:
   - github: *gh
-  - jira: '21450'  # prometheus-plugin
 paths:
   - "org/jenkins-ci/plugins/prometheus"
 developers:
-  - "waschndolos"
+  - ldap: "waschndolos"
+    github: "Waschndolos"
+  - github: "lsjostro"
+  - ldap: "tzach_solomon"
+    github: "tzachs"
+manageGitHubPermissions: true
 cd:
   enabled: true

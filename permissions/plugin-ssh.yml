@@ -1,8 +1,8 @@
 ---
 name: "ssh"
-github: "jenkinsci/ssh-plugin"
+github: &gh "jenkinsci/ssh-plugin"
 issues:
-  - jira: '16049'  # ssh-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/ssh"
   - "org/jvnet/hudson/plugins/ssh"

@@ -6,4 +6,4 @@ paths:
 developers:
 - "afeddersen"
 issues:
-  - jira: 29729
+  - github: *GH

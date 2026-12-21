@@ -1,8 +1,8 @@
 ---
 name: "amqp-build-trigger"
-github: "jenkinsci/amqp-build-trigger-plugin"
+github: &gh "jenkinsci/amqp-build-trigger-plugin"
 issues:
-  - jira: '25722'  # amqp-build-trigger-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/amqp-build-trigger"
 developers:

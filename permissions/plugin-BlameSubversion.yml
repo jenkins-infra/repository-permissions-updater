@@ -1,8 +1,8 @@
 ---
 name: "BlameSubversion"
-github: "jenkinsci/BlameSubversion-plugin"
+github: &gh "jenkinsci/BlameSubversion-plugin"
 issues:
-  - jira: '16008'  # blamesubversion-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/BlameSubversion"
 developers: []

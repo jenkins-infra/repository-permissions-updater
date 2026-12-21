@@ -1,8 +1,8 @@
 ---
 name: "xcp-ci"
-github: "jenkinsci/xcp-ci-plugin"
+github: &gh "jenkinsci/xcp-ci-plugin"
 issues:
-  - jira: '20635'
+  - github: *gh
 paths:
   - "com/viltgroup/xcp/jenkins/xcp-ci"
 developers:

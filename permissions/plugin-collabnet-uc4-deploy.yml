@@ -1,8 +1,8 @@
 ---
 name: "collabnet-uc4-deploy"
-github: "jenkinsci/collabnet-automic-deploy-plugin"
+github: &gh "jenkinsci/collabnet-automic-deploy-plugin"
 issues:
-  - jira: '17660'
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/collabnet-uc4-deploy"
 developers: []

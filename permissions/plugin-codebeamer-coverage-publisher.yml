@@ -1,8 +1,8 @@
 ---
 name: "codebeamer-coverage-publisher"
-github: "jenkinsci/codebeamer-coverage-publisher-plugin"
+github: &gh "jenkinsci/codebeamer-coverage-publisher-plugin"
 issues:
-  - jira: '21704'
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/codebeamer-coverage-publisher"
 developers:

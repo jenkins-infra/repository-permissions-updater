@@ -1,8 +1,8 @@
 ---
 name: "gitcolony-plugin"
-github: "jenkinsci/gitcolony-plugin"
+github: &gh "jenkinsci/gitcolony-plugin"
 issues:
-  - jira: '19830'  # gitcolony-plugin
+  - github: *gh
 paths:
   - "com/gitcolony/jenkins/gitcolony-plugin"
 developers:

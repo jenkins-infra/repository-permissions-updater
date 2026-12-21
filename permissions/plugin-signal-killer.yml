@@ -1,8 +1,8 @@
 ---
 name: "signal-killer"
-github: "jenkinsci/signal-killer"
+github: &gh "jenkinsci/signal-killer"
 issues:
-  - jira: '16062'  # signal-killer-plugin
+  - github: *gh
 paths:
   - "hudson/plugins/signal_killer/signal-killer"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "stoplightio-report"
-github: "jenkinsci/stoplightio-report-plugin"
+github: &gh "jenkinsci/stoplightio-report-plugin"
 issues:
-  - jira: '23038'  # stoplightio-report-plugin
+  - github: *gh
 paths:
   - "com/arkea/satd/stoplightio-report"
 developers:

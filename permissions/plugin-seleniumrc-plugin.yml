@@ -1,8 +1,8 @@
 ---
 name: "seleniumrc-plugin"
-github: "jenkinsci/seleniumrc-plugin"
+github: &gh "jenkinsci/seleniumrc-plugin"
 issues:
-  - jira: '16084'  # seleniumrc-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/seleniumrc-plugin"
 developers: []

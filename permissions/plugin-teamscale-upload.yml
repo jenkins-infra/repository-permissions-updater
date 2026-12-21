@@ -1,8 +1,8 @@
 ---
 name: "teamscale-upload"
-github: "jenkinsci/teamscale-upload-plugin"
+github: &gh "jenkinsci/teamscale-upload-plugin"
 issues:
-  - jira: '26622'  # teamscale-upload-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/teamscale-upload"
 developers:

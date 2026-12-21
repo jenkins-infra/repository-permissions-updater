@@ -1,8 +1,8 @@
 ---
 name: "slack-uploader"
-github: "jenkinsci/slack-uploader-plugin"
+github: &gh "jenkinsci/slack-uploader-plugin"
 issues:
-  - jira: '21733'  # slack-uploader-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/slack-uploader"
 developers:

@@ -1,8 +1,8 @@
 ---
 name: "apprenda"
-github: "jenkinsci/apprenda-plugin"
+github: &gh "jenkinsci/apprenda-plugin"
 issues:
-  - jira: '23451'  # apprenda-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/apprenda"
 developers:

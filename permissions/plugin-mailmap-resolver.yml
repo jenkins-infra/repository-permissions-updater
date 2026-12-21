@@ -1,8 +1,8 @@
 ---
 name: "mailmap-resolver"
-github: "jenkinsci/mailmap-resolver-plugin"
+github: &gh "jenkinsci/mailmap-resolver-plugin"
 issues:
-  - jira: '18331'  # mailmap-resolver-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/mailmap-resolver"
 developers: []

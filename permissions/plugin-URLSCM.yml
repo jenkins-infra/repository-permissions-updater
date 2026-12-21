@@ -1,8 +1,8 @@
 ---
 name: "URLSCM"
-github: "jenkinsci/URLSCM-plugin"
+github: &gh "jenkinsci/URLSCM-plugin"
 issues:
-  - jira: '15524'  # urlscm-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/URLSCM"
 developers: []

@@ -1,8 +1,8 @@
 ---
 name: "calendar-view"
-github: "jenkinsci/calendar-view-plugin"
+github: &gh "jenkinsci/calendar-view-plugin"
 issues:
-  - jira: '23933'  # calendar-view-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/calendar-view"
 developers:

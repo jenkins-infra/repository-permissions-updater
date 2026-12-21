@@ -1,15 +1,14 @@
 ---
 name: "sysdig-secure"
-github: "jenkinsci/sysdig-secure-plugin"
+github: &gh "jenkinsci/sysdig-secure-plugin"
 issues:
-  - jira: '24121'  # sysdig-secure-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/sysdig-secure"
 developers:
   - "alfredlandrum"
   - "sysdig"
   - "jequals5"
-  - "sethmccombs"
   - "nestorsalceda"
   - "airadier"
   - "ndsistsys"

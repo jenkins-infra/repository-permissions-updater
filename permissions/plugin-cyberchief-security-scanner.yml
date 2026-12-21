@@ -6,6 +6,6 @@ paths:
 developers:
 - "ziontavera"
 issues:
-  - jira: 29321
+  - github: *GH
 cd:
   enabled: true

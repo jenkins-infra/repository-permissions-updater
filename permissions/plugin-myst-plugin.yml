@@ -1,8 +1,8 @@
 ---
 name: "myst-plugin"
-github: "jenkinsci/myst-plugin"
+github: &gh "jenkinsci/myst-plugin"
 issues:
-  - jira: '18762'  # myst-plugin
+  - github: *gh
 paths:
   - "com/rubiconred/jenkins/myst-plugin"
 developers:

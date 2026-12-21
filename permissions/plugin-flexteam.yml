@@ -1,8 +1,8 @@
 ---
 name: "flexteam"
-github: "jenkinsci/flexteam-plugin"
+github: &gh "jenkinsci/flexteam-plugin"
 issues:
-  - jira: '16127'  # flexteam-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/flexteam"
 developers: []

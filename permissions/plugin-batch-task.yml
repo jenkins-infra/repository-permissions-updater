@@ -1,8 +1,8 @@
 ---
 name: "batch-task"
-github: "jenkinsci/batch-task-plugin"
+github: &gh "jenkinsci/batch-task-plugin"
 issues:
-  - jira: '15505'  # batch-task-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/batch-task"
 cd:

@@ -1,8 +1,8 @@
 ---
 name: "SCTMExecutor"
-github: "jenkinsci/SCTMExecutor-plugin"
+github: &gh "jenkinsci/SCTMExecutor-plugin"
 issues:
-  - jira: '15598'  # sctmexecutor-plugin
+  - github: *gh
 paths:
   - "hudson/plugins/sctmexecutor/SCTMExecutor"
 developers:

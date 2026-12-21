@@ -1,8 +1,8 @@
 ---
 name: "naginator"
-github: "jenkinsci/naginator-plugin"
+github: &gh "jenkinsci/naginator-plugin"
 issues:
-  - jira: '15560'  # naginator-plugin
+  - github: *gh
 cd:
   enabled: true
 paths:

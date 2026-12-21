@@ -1,8 +1,8 @@
 ---
 name: "vault-scm-plugin"
-github: "jenkinsci/vault-scm-plugin"
+github: &gh "jenkinsci/vault-scm-plugin"
 issues:
-  - jira: '17333'  # vault-scm-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/vault-scm-plugin"
 developers: []

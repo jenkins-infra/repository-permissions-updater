@@ -1,8 +1,8 @@
 ---
 name: "m2release"
-github: "jenkinsci/m2release-plugin"
+github: &gh "jenkinsci/m2release-plugin"
 issues:
-  - jira: '15621'  # m2release-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/m2release/m2release"
   - "org/jvnet/hudson/plugins/m2release/m2release"

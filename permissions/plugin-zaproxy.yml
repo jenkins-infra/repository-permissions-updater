@@ -1,8 +1,8 @@
 ---
 name: "zaproxy"
-github: "jenkinsci/zaproxy-plugin"
+github: &gh "jenkinsci/zaproxy-plugin"
 issues:
-  - jira: '20328'  # zaproxy-plugin
+  - github: *gh
 paths:
   - "fr/novia/zaproxy"
 developers:

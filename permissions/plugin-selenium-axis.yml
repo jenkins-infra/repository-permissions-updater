@@ -2,7 +2,6 @@
 name: "selenium-axis"
 github: &gh "jenkinsci/selenium-axis-plugin"
 issues:
-  - jira: '18138'  # selenium-axis-plugin
   - github: *gh
 paths:
   - "org/jenkins-ci/plugins/selenium-axis"

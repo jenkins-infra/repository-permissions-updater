@@ -1,8 +1,8 @@
 ---
 name: "postbuildscript"
-github: "jenkinsci/postbuildscript-plugin"
+github: &gh "jenkinsci/postbuildscript-plugin"
 issues:
-  - jira: '15922'  # postbuildscript-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/postbuildscript"
 developers:

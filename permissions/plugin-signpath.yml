@@ -9,6 +9,6 @@ developers:
 - "drauch"
 - "tahacmd"
 issues:
-  - jira: 28629
+  - github: *GH
 cd:
   enabled: true

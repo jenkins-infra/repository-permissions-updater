@@ -1,8 +1,8 @@
 ---
 name: "workflow-remote-loader"
-github: "jenkinsci/workflow-remote-loader-plugin"
+github: &gh "jenkinsci/workflow-remote-loader-plugin"
 issues:
-  - jira: '21727'  # workflow-remote-loader-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/workflow-remote-loader"
 developers:

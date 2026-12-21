@@ -1,8 +1,8 @@
 ---
 name: "sladiator-notifier"
-github: "jenkinsci/sladiator-plugin"
+github: &gh "jenkinsci/sladiator-plugin"
 issues:
-  - jira: '17606'  # sladiator-notifier-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/sladiator-notifier"
 developers: []

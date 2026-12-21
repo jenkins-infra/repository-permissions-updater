@@ -1,8 +1,8 @@
 ---
 name: "claim"
-github: "jenkinsci/claim-plugin"
+github: &gh "jenkinsci/claim-plugin"
 issues:
-  - jira: '15531'  # claim-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/claim"
 developers:

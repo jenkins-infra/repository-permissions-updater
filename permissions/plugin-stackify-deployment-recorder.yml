@@ -1,8 +1,8 @@
 ---
 name: "stackify-deployment-recorder"
-github: "jenkinsci/stackify-deployment-recorder-plugin"
+github: &gh "jenkinsci/stackify-deployment-recorder-plugin"
 issues:
-  - jira: '23447'  # stackify-deployment-recorder-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/stackify-deployment-recorder"
 developers:

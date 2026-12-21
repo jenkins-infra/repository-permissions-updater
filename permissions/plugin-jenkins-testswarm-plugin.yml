@@ -1,8 +1,8 @@
 ---
 name: "jenkins-testswarm-plugin"
-github: "jenkinsci/testswarm-plugin"
+github: &gh "jenkinsci/testswarm-plugin"
 issues:
-  - jira: '17605'  # jenkins-testswarm-plugin
+  - github: *gh
 paths:
   - "com/javaclimber/jenkins/testswarmplugin/jenkins-testswarm-plugin"
 developers: []

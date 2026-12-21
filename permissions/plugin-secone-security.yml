@@ -7,6 +7,6 @@ developers:
 - "rahuldarekar"
 - "saurabhthatte_sec1"
 issues:
-  - jira: 29323
+  - github: *GH
 cd:
   enabled: true

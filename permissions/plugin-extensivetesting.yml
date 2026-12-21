@@ -1,8 +1,8 @@
 ---
 name: "extensivetesting"
-github: "jenkinsci/extensivetesting-plugin"
+github: &gh "jenkinsci/extensivetesting-plugin"
 issues:
-  - jira: '21663'  # extensivetesting-plugin
+  - github: *gh
 paths:
   - "jenkins/xtc/extensivetesting"
 developers:

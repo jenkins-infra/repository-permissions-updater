@@ -1,8 +1,8 @@
 ---
 name: "nirmata"
-github: "jenkinsci/nirmata-plugin"
+github: &gh "jenkinsci/nirmata-plugin"
 issues:
-  - jira: '23922'  # nirmata-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/nirmata"
 developers:

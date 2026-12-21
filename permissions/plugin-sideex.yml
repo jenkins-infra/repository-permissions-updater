@@ -1,8 +1,8 @@
 ---
 name: "sideex"
-github: "jenkinsci/sideex-plugin"
+github: &gh "jenkinsci/sideex-plugin"
 issues:
-  - jira: '27320'  # sideex-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/sideex"
 cd:

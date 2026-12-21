@@ -1,8 +1,8 @@
 ---
 name: "scm-manager"
-github: "jenkinsci/scm-manager-plugin"
+github: &gh "jenkinsci/scm-manager-plugin"
 issues:
-  - jira: '26920'  # scm-manager-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/scm-manager"
 developers:

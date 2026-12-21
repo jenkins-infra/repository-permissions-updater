@@ -1,8 +1,8 @@
 ---
 name: "codebuilder-cloud"
-github: "jenkinsci/codebuilder-cloud-plugin"
+github: &gh "jenkinsci/codebuilder-cloud-plugin"
 issues:
-  - jira: '25022'  # codebuilder-cloud-plugin
+  - github: *gh
 paths:
   - "dev/lsegal/jenkins/codebuilder-cloud"
 developers:

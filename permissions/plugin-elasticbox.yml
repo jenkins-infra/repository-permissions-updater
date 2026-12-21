@@ -1,8 +1,8 @@
 ---
 name: "elasticbox"
-github: "jenkinsci/elasticbox-plugin"
+github: &gh "jenkinsci/elasticbox-plugin"
 issues:
-  - jira: '19022'  # elasticbox-plugin
+  - github: *gh
 paths:
   - "com/elasticbox/jenkins-ci/plugins/elasticbox"
   - "org/jenkins-ci/plugins/elasticbox"

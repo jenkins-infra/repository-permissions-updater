@@ -7,6 +7,10 @@ paths:
   - "org/jenkins-ci/plugins/timestamper"
   - "org/jvnet/hudson/plugins/timestamper"
 developers:
-  - "basil"
-  - "stevengbrown"
-  - "markewaite"
+  - ldap: "basil"
+    github: "basil"
+  - ldap: "markewaite"
+    github: "markewaite"
+manageGitHubPermissions: true
+cd:
+  enabled: true

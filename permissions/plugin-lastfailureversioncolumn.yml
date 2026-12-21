@@ -1,8 +1,8 @@
 ---
 name: "lastfailureversioncolumn"
-github: "jenkinsci/lastfailureversioncolumn-plugin"
+github: &gh "jenkinsci/lastfailureversioncolumn-plugin"
 issues:
-  - jira: '15976'  # lastfailureversioncolumn-plugin
+  - github: *gh
 paths:
   - "org/jvnet/hudson/plugins/lastfailureversioncolumn"
 developers: []

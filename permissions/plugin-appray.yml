@@ -1,8 +1,8 @@
 ---
 name: "appray"
-github: "jenkinsci/appray-plugin"
+github: &gh "jenkinsci/appray-plugin"
 issues:
-  - jira: '27423'  # appray-plugin
+  - github: *gh
 paths:
   - "io/jenkins/plugins/appray"
 developers:

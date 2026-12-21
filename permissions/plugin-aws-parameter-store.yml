@@ -1,8 +1,8 @@
 ---
 name: "aws-parameter-store"
-github: "jenkinsci/aws-parameter-store-plugin"
+github: &gh "jenkinsci/aws-parameter-store-plugin"
 issues:
-  - jira: '23534'  # aws-parameter-store-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/aws-parameter-store"
 developers:

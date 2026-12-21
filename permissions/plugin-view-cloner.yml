@@ -1,8 +1,8 @@
 ---
 name: "view-cloner"
-github: "jenkinsci/view-cloner-plugin"
+github: &gh "jenkinsci/view-cloner-plugin"
 issues:
-  - jira: '21628'  # view-cloner-plugin
+  - github: *gh
 paths:
   - "org/jenkins-ci/plugins/view-cloner"
 developers:
