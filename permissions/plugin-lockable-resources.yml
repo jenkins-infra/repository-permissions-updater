@@ -22,4 +22,6 @@ developers:
     github: "haithir"
   - ldap: "g3n35i5"
     github: "g3n35i5"
+  - ldap: "lakshyabagani"
+    github: "LakshyaBagani"
 manageGitHubPermissions: true
