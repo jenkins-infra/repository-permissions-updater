@@ -447,7 +447,7 @@ public final class ArtifactoryPermissionsUpdater {
                                     + " as there are no maintainers");
                 }
             } else {
-                if (definition.getCd() == null || !definition.getCd().exclusive) {
+                if (definition.getCd() == null || !definition.getCd().enabled || !definition.getCd().exclusive) {
                     for (String dev : definition.getDeveloperIds()) {
                         boolean inArtifactory = KnownUsers.existsInArtifactory(dev);
                         boolean inJira = KnownUsers.existsInJira(dev);

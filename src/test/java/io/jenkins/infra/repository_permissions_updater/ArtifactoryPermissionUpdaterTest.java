@@ -67,6 +67,22 @@ class ArtifactoryPermissionUpdaterTest {
         assertEquals(List.of("org.jenkins-ci.plugins:delphix", "org.jenkins-ci.plugins:delphix-plugin"), keys);
     }
 
+    @Test
+    void shouldTreatDisabledCdLikeMissingCd() throws IOException {
+        Path permissions = Files.createTempDirectory("permissions");
+        permissions.toFile().deleteOnExit();
+        Path cdDisabledPayloads = Files.createTempDirectory("json");
+        String definition = Files.readString(Path.of("permissions/plugin-delphix.yml"));
+        Files.writeString(permissions.resolve("plugin-delphix.yml"), definition + "cd:\n  enabled: false\n");
+        ArtifactoryPermissionsUpdater.doGenerateApiPayloads(
+                permissions.toFile(), cdDisabledPayloads.toFile(), new MockArtifactoryAPI());
+
+        String payload = "permissions/generatedv2-plugin-delphix.json";
+        assertEquals(
+                Files.readString(payloads.toPath().resolve(payload)),
+                Files.readString(cdDisabledPayloads.resolve(payload)));
+    }
+
     private static <T> T parseJson(T template, String... path) throws IOException {
         String stream = Files.readString(Path.of(payloads.getAbsolutePath(), path));
         return (T) new Gson().fromJson(stream, template.getClass());
