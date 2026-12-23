@@ -11,8 +11,6 @@ cd:
 developers:
   - ldap: "madhvansh"
     github: "Madhvansh"
-  - ldap: "markewaite"
-    github: "MarkEWaite"
   - ldap: "michael1010"
     github: "michael1010"
 manageGitHubPermissions: true
