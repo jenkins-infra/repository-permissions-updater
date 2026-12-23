@@ -10,7 +10,11 @@ paths:
   - "org/jenkins-ci/plugins/job-dsl-core"
   - "org/jenkinsci/plugins/job-dsl-core"
 developers:
-  - "basil"
-  - "markewaite"
+  - ldap: "basil"
+  - ldap: "markewaite"
+    github: "MarkEWaite"
+  - ldap: "simon_kundrik"
+    github: "simonkundrik"
+manageGitHubPermissions: true
 cd:
   enabled: true
