@@ -6,10 +6,17 @@ issues:
 paths:
   - "org/jenkins-ci/plugins/run-condition"
 developers:
-  - "imod"
-  - "timja"
-  - "markewaite"
-  - "poddingue"
-  - "zack_aayush"
+  - ldap: "imod"
+  - ldap: "markewaite"
+    github: "MarkEWaite"
+  - ldap: "poddingue"
+    github: "gounthar"
+  - ldap: "zack_aayush"
+    github: "AayushSaini101"
+  - github: "bap2000"
+  - github: "jmMeessen"
+  - ldap: "simon_kundrik"
+    github: "simonkundrik"
+manageGitHubPermissions: true
 cd:
   enabled: true
