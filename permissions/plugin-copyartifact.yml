@@ -7,12 +7,18 @@ paths:
   - "org/jenkins-ci/plugins/copyartifact"
   - "org/jvnet/hudson/plugins/copyartifact"
 developers:
-  - "wolfs"
-  - "markewaite"
-  - "allancth"
-  - "mPokornyETM"
+  - ldap: "wolfs"
+    github: "wolfs"
+  - ldap: "markewaite"
+    github: "MarkEWaite"
+  - ldap: "allancth"
+  - ldap: "mPokornyETM"
+    github: "mPokornyETM"
+  - ldap: "cvas22"
+    github: "cvas22"
 security:
   contacts:
     jira: "cloudbees_security_members"
 cd:
   enabled: true
+manageGitHubPermissions: true
