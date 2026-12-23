@@ -7,7 +7,6 @@ paths:
   - "org/jenkins-ci/plugins/run-condition"
 developers:
   - ldap: "imod"
-  - ldap: "timja"
   - ldap: "markewaite"
     github: "MarkEWaite"
   - ldap: "poddingue"
