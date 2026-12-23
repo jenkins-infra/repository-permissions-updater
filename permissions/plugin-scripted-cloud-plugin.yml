@@ -5,4 +5,9 @@ issues:
   - github: *gh
 paths:
   - "org/jenkins-ci/plugins/scripted-cloud-plugin"
-developers: []
+cd:
+  enabled: true
+developers:
+  - ldap: "basil"
+    github: "basil"
+manageGitHubPermissions: true
