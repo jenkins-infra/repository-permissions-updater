@@ -100,7 +100,10 @@ public class HostingRequest {
 
     boolean hasNonPluginName() {
         return newRepoName != null
-                && newRepoName.matches("[a-z0-9]+(?:-[a-z0-9]+)*+")
+                && newRepoName.matches("[a-z0-9-]+")
+                && !newRepoName.startsWith("-")
+                && !newRepoName.endsWith("-")
+                && !newRepoName.contains("--")
                 && !newRepoName.endsWith("-plugin");
     }
 

@@ -67,6 +67,20 @@ class NonPluginHostingTest {
     }
 
     @Test
+    void acceptsLowercaseNamesWithSingleInteriorHyphens() {
+        for (String name : List.of("x", "lib-example", "cli-2")) {
+            assertThat(namedTool(name).requiresPluginChecks()).as(name).isFalse();
+        }
+        for (String name : List.of("", "-tool", "tool-", "a--b", "Foo", "a/b", "a b", "tool-plugin")) {
+            assertThat(namedTool(name).requiresPluginChecks()).as(name).isTrue();
+        }
+    }
+
+    private HostingRequest namedTool(String name) {
+        return HostingRequestParser.parse(TOOL.replace("\ntool\n", "\n" + name + "\n"), new HashSet<>());
+    }
+
+    @Test
     void sameCheckoutStillRequiresPluginFilesByDefault(@TempDir Path dir) throws Exception {
         TestGitRepository repo = new TestGitRepository(dir)
                 .commit(".github/CODEOWNERS", "* @jenkinsci/tool-developers\n")
