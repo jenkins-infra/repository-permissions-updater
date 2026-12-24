@@ -8,8 +8,6 @@ paths:
 developers:
   - ldap: "oleg_nenashev"
     github: "oleg-nenashev"
-  - ldap: "notmyfault"
-    github: "NotMyFault"
   - ldap: "cvas22"
     github: "cvas22"
 cd:
