@@ -6,7 +6,8 @@ issues:
 paths:
   - "io/jenkins/plugins/zoom"
 developers:
-  - "zoom_us"
-  - "markewaite"
+  - ldap: "zoom_us"
+  - github: "zoomdevplatform"
+manageGitHubPermissions: true
 cd:
   enabled: true
