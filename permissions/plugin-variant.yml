@@ -6,11 +6,11 @@ issues:
 paths:
   - "org/jenkins-ci/plugins/variant"
 developers:
-  - "kohsuke"
-  - "andresrc"
-  - "batmat"
-  - "jetersen"
-  - "markewaite"
+  - ldap: "andresrc"
+    github: "andresrc"
+  - ldap: "jetersen"
+    github: "jetersen"
+manageGitHubPermissions: true
 cd:
   enabled: true
 security:
