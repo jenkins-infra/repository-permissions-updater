@@ -1,6 +1,6 @@
 name: '🏠 Hosting request'
 labels: 'hosting-request'
-description: I want to host a plugin or library in the Jenkins organization
+description: I want to host a plugin, library or standalone tool in the Jenkins organization
 
 body:
   - type: markdown
@@ -15,6 +15,17 @@ body:
         URL of the repository to host in the jenkinsci organization
       placeholder: |
         https://github.com/your-org/your-repo-name
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Project type
+      description: |
+        For libraries and tools, select "No" for automated releases and link build and security checks in the description for manual review.
+      options:
+        - Jenkins plugin
+        - Library or standalone tool
+      default: 0
     validations:
       required: true
   - type: input

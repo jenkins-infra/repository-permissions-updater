@@ -15,7 +15,7 @@ This repository contains both the definitions for Artifactory upload permissions
 Requesting Hosting
 ------------------
 
-To host a new plugin in the `jenkinsci` GitHub organization, open a [hosting request](https://github.com/jenkins-infra/repository-permissions-updater/issues/new?template=1-hosting-request.yml).
+To host a new plugin, library or standalone tool in the `jenkinsci` GitHub organization, open a [hosting request](https://github.com/jenkins-infra/repository-permissions-updater/issues/new?template=1-hosting-request.yml).
 See [the hosting documentation](https://www.jenkins.io/doc/developer/publishing/requesting-hosting/) for more information.
 
 The Jenkins Hosting Checker comments on every hosting request with the problems it finds, and the hosting team reviews the request once those are fixed.
@@ -39,10 +39,13 @@ cd repository-permissions-updater
 ```
 
 * `--repository-url`: the repository to host, as you will enter it in the hosting request.
-* `--new-repository-name`: the name it will have in `jenkinsci`, `<artifactId>-plugin`. Defaults to the current repository name.
+* `--new-repository-name`: the name it will have in `jenkinsci`, `<artifactId>-plugin` for plugins. Defaults to the current repository name.
 * `--github-user`: GitHub users to have commit permission, comma separated or repeated.
 * `--jenkins-user`: [Jenkins community accounts](https://accounts.jenkins.io) to have release permission, comma separated or repeated.
 * `--no-cd`: add this if you will not request automated releases via GitHub Actions.
+* `--non-plugin --no-cd`: run shared checks for a library or standalone tool. Select **Library or standalone tool** under **Project type** in the issue and link your build and security checks.
+  The hosting team must review the project type, CI, security and transfer manually. This option cannot authorize a fork or grant release permissions.
+  Existing requests without a project type still use plugin checks.
 
 The first run builds the checker.
 After pulling updates to this repository, run with `REBUILD=1` to use the latest checks.
