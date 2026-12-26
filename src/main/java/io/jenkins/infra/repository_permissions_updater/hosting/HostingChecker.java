@@ -39,19 +39,24 @@ public class HostingChecker {
         // problems with the request itself, e.g. malformed user lines
         HashSet<VerificationMessage> hostingIssues = new HashSet<>();
         final HostingRequest hostingRequest = HostingRequestParser.retrieveAndParse(issueID, hostingIssues);
-        hostingIssues.addAll(runVerifications(hostingRequest).issues());
+        VerificationResult result = runVerifications(hostingRequest);
+        hostingIssues.addAll(result.issues());
+        boolean passed = checksPassed(hostingIssues, result.failedVerifications());
 
         LOGGER.info("Done checking hosting for {}, found {} issues", issueID, hostingIssues.size());
 
         StringBuilder msg = new StringBuilder("Hello from your friendly Jenkins Hosting Checker\n\n");
         LOGGER.info("Checking if there were errors");
-        if (!hostingIssues.isEmpty()) {
-            msg.append("It appears you have some issues with your hosting request. Please see the list below and "
-                    + "correct all issues marked Required. Your hosting request will not be "
-                    + "approved until these issues are corrected. Issues marked with Warning "
-                    + "or Info are just recommendations and will not stall the hosting process.\n");
-            LOGGER.info("Appending issues to msg");
-            msg.append(formatIssues(hostingIssues));
+        if (!passed) {
+            if (!result.failedVerifications().isEmpty()) {
+                msg.append("The following checks could not finish: ")
+                        .append(String.join(", ", result.failedVerifications()))
+                        .append(". Please re-run the checks.\n");
+            }
+            if (!hostingIssues.isEmpty()) {
+                msg.append("Fix any Required issues. Warning and Info messages are advisory.\n");
+                msg.append(formatIssues(hostingIssues));
+            }
             msg.append(
                     "\nYou can re-trigger a check by editing your hosting request or by commenting `/hosting re-check`");
         } else {
@@ -61,6 +66,9 @@ public class HostingChecker {
                             + "(code review, README content, etc) and process the request as quickly as possible. "
                             + "Thank you for your patience.\n")
                     .append("\nHosting team members can host this request with `/hosting host`");
+            if (!hostingIssues.isEmpty()) {
+                msg.append("\n\nRecommendations:\n").append(formatIssues(hostingIssues));
+            }
         }
 
         if (!debug) {
@@ -69,7 +77,7 @@ public class HostingChecker {
             GHIssue issue = github.getRepository(HOSTING_REPO_SLUG).getIssue(issueID);
             issue.comment(msg.toString());
 
-            if (hostingIssues.isEmpty()) {
+            if (passed) {
                 issue.addLabels("hosting-request", "bot-check-complete");
                 issue.removeLabels("needs-fix");
             } else {
@@ -79,6 +87,11 @@ public class HostingChecker {
         } else {
             LOGGER.info("Here are the results of the checking: {}", msg.toString());
         }
+    }
+
+    static boolean checksPassed(Set<VerificationMessage> issues, List<String> failedVerifications) {
+        return failedVerifications.isEmpty()
+                && issues.stream().noneMatch(i -> i.getSeverity() == VerificationMessage.Severity.REQUIRED);
     }
 
     /**
