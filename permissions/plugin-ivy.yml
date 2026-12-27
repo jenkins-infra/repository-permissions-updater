@@ -9,8 +9,6 @@ paths:
 cd:
   enabled: true
 developers:
-  - ldap: "markewaite"
-    github: "markewaite"
   - ldap: "dani674"
     github: "d4ni674"
 manageGitHubPermissions: true
