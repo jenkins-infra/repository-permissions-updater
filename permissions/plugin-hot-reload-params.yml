@@ -1,0 +1,13 @@
+---
+name: "hot-reload-params"
+github: &GH "jenkinsci/hot-reload-params-plugin"
+paths:
+- "io/jenkins/plugins/hot-reload-params"
+developers:
+  - ldap: "szeeshan"
+    github: "z-eeshan"
+manageGitHubPermissions: true
+issues:
+  - github: *GH
+cd:
+  enabled: true
