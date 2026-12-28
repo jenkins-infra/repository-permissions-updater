@@ -1,0 +1,13 @@
+---
+name: "cognium"
+github: &GH "jenkinsci/cognium-plugin"
+paths:
+- "io/jenkins/plugins/cognium"
+developers:
+  - ldap: "Cognium_Admin"
+    github: "Rashid-AJ"
+manageGitHubPermissions: true
+issues:
+  - github: *GH
+cd:
+  enabled: true
