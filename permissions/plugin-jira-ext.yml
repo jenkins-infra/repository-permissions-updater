@@ -6,6 +6,12 @@ issues:
 paths:
   - "org/jenkins-ci/plugins/jira-ext"
 developers:
-  - "dalvizu"
+  - ldap: "dalvizu"
+    github: "dalvizu"
+  - ldap: "ayyYoSam"
+    github: "ayyYoSam"
+  - ldap: "igorcardos0"
+    github: "igorcardos0"
+manageGitHubPermissions: true
 cd:
   enabled: true
