@@ -1,0 +1,13 @@
+---
+name: "build-sound"
+github: &GH "jenkinsci/build-sound-plugin"
+paths:
+- "io/jenkins/plugins/build-sound"
+developers:
+  - ldap: "kabilan_srk"
+    github: "kabilan-srk"
+manageGitHubPermissions: true
+issues:
+  - github: *GH
+cd:
+  enabled: true
