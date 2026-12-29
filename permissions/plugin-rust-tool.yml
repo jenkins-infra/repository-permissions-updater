@@ -1,0 +1,13 @@
+---
+name: "rust-tool"
+github: &GH "jenkinsci/rust-tool-plugin"
+paths:
+- "io/jenkins/plugins/rust-tool"
+developers:
+  - ldap: "redersoft"
+    github: "reder9"
+manageGitHubPermissions: true
+issues:
+  - github: *GH
+cd:
+  enabled: true
