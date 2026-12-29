@@ -5,7 +5,5 @@ issues:
   - github: *gh
 paths:
   - "jp/shiftinc/jenkins/plugins/discard-old-build"
-developers:
-  - ldap: "markewaite"
-    github: "markewaite"
+developers: []
 manageGitHubPermissions: true

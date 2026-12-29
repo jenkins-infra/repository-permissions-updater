@@ -5,7 +5,5 @@ issues:
   - github: *gh
 paths:
   - "org/jenkins-ci/plugins/JDK_Parameter_Plugin"
-developers:
-  - ldap: "markewaite"
-    github: "markewaite"
+developers: []
 manageGitHubPermissions: true

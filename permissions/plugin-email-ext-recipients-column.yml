@@ -5,9 +5,7 @@ issues:
   - github: *gh
 paths:
   - "org/jenkins-ci/plugins/email-ext-recipients-column"
-developers:
-  - ldap: "markewaite"
-    github: "markewaite"
+developers: []
 manageGitHubPermissions: true
 cd:
   enabled: true
