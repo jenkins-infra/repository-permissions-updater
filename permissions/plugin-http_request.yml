@@ -9,10 +9,8 @@ cd:
   enabled: true
 developers:
   - ldap: "janario"
-  - ldap: "markewaite"
-    github: "MarkEWaite"
-  - ldap: "leduchieu_101"
-  - ldap: "oleg_nenashev"
+  - github: "h3nr1-d14z"
+    ldap: "leduchieu_101"
     github: "oleg-nenashev"
   - ldap: "sandi2382"
   - ldap: "ralnoc"

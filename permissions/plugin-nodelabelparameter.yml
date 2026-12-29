@@ -8,5 +8,6 @@ paths:
 cd:
   enabled: true
 developers:
-  - "imod"
-  - "markewaite"
+  - ldap: "imod"
+    github: "imod"
+manageGitHubPermissions: true

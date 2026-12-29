@@ -8,5 +8,6 @@ paths:
 cd:
   enabled: true
 developers:
-  - "markewaite"
-  - "mawinter69"
+  - ldap: "mawinter69"
+    github: "mawinter69"
+manageGitHubPermissions: true

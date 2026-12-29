@@ -9,5 +9,6 @@ paths:
 cd:
   enabled: true
 developers:
-  - "markewaite"
-  - "mPokornyETM"
+  - ldap: "mPokornyETM"
+    github: "mPokornyETM"
+manageGitHubPermissions: true
