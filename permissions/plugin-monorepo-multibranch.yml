@@ -1,0 +1,13 @@
+---
+name: "monorepo-multibranch"
+github: &GH "jenkinsci/monorepo-multibranch-plugin"
+paths:
+- "io/jenkins/plugins/monorepo-multibranch"
+developers:
+  - ldap: "aaronwalker"
+    github: "aaronwalker"
+manageGitHubPermissions: true
+issues:
+  - github: *GH
+cd:
+  enabled: true
