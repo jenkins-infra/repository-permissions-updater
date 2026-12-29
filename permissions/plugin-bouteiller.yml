@@ -1,0 +1,13 @@
+---
+name: "bouteiller"
+github: &GH "jenkinsci/bouteiller-plugin"
+paths:
+- "io/jenkins/plugins/bouteiller"
+developers:
+  - ldap: "granbebe"
+    github: "granbebe"
+manageGitHubPermissions: true
+issues:
+  - github: *GH
+cd:
+  enabled: true
