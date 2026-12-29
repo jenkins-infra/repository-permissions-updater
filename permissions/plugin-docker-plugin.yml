@@ -11,6 +11,4 @@ cd:
 developers:
   - ldap: "krisstern"
     github: "krisstern"
-  - ldap: "markewaite"
-    github: "markewaite"
 manageGitHubPermissions: true

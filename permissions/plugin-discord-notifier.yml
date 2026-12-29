@@ -6,7 +6,8 @@ issues:
 paths:
   - "nz/co/jammehcow/discord-notifier"
 developers:
-  - "markewaite"
-  - "leduchieu_101"
+  - ldap: "leduchieu_101"
+    github: "h3nr1-d14z"
+manageGitHubPermissions: true
 cd:
   enabled: true

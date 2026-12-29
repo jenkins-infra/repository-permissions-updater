@@ -8,5 +8,6 @@ paths:
 cd:
   enabled: true
 developers:
-  - "bb3rn4rd"
-  - "markewaite"
+  - ldap: "bb3rn4rd"
+    github: "bb3rn4rd"
+manageGitHubPermissions: true

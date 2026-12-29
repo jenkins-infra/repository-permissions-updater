@@ -8,5 +8,6 @@ issues:
 paths:
   - "org/jvnet/hudson/plugins/groovy-postbuild"
 developers:
-  - "markewaite"
-  - "sekator778"
+  - ldap: "sekator778"
+    github: "sekator778"
+manageGitHubPermissions: true

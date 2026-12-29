@@ -8,8 +8,6 @@ paths:
 cd:
   enabled: true
 developers:
-  - ldap: "markewaite"
-    github: "markewaite"
   - ldap: "redersoft"
     github: "reder9"
 manageGitHubPermissions: true

@@ -8,5 +8,6 @@ paths:
 cd:
   enabled: true
 developers:
-  - "batmat"
-  - "markewaite"
+  - ldap: "batmat"
+    github: "batmat"
+manageGitHubPermissions: true

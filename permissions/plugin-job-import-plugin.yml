@@ -8,5 +8,6 @@ paths:
 cd:
   enabled: true
 developers:
-  - "escoem"
-  - "markewaite"
+  - ldap: "escoem"
+    github: "escoem"
+manageGitHubPermissions: true

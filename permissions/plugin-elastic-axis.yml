@@ -8,5 +8,6 @@ paths:
 cd:
   enabled: true
 developers:
-  - "taksan"
-  - "markewaite"
+  - ldap: "taksan"
+    github: "taksan"
+manageGitHubPermissions: true
