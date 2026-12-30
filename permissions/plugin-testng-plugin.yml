@@ -9,8 +9,6 @@ paths:
 developers:
   - ldap: "nullin"
     github: "nullin"
-  - ldap: "markewaite"
-    github: "MarkEWaite"
   - ldap: "darinpope"
     github: "darinpope"
   - ldap: "bvpranay"
