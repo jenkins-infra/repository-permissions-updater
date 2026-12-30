@@ -5,5 +5,8 @@ issues:
   - github: *gh
 paths:
   - "org/jenkins-ci/plugins/JDK_Parameter_Plugin"
-developers: []
+developers:
+  - ldap: "sunburst"
+    github: "zzh-sunburst"
 manageGitHubPermissions: true
+
