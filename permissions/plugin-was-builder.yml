@@ -5,4 +5,7 @@ issues:
   - github: *gh
 paths:
   - "org/jenkins-ci/plugins/was-builder"
-developers: []
+developers:
+  - ldap: "bcoveny"
+    github: "bcoveny"
+manageGitHubPermissions: true
