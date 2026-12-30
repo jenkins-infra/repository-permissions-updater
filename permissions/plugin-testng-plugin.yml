@@ -7,8 +7,12 @@ paths:
   - "org/jenkins-ci/plugins/testng-plugin"
   - "org/jvnet/hudson/plugins/testng-plugin"
 developers:
-  - "nullin"
-  - "markewaite"
-  - "darinpope"
+  - ldap: "nullin"
+    github: "nullin"
+  - ldap: "darinpope"
+    github: "darinpope"
+  - ldap: "bvpranay"
+    github: "pranay0703"
+manageGitHubPermissions: true
 cd:
   enabled: true
