@@ -10,3 +10,4 @@ developers:
     github: "krisstern"
 cd:
   enabled: true
+manageGitHubPermissions: true
