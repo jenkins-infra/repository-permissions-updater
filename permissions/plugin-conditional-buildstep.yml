@@ -22,4 +22,10 @@ developers:
     github: "MarkEWaite"
   - ldap: "72god"
     github: "72god"
+  - ldap: "poddingue"
+    github: "gounthar"
+  - ldap: "jm_meessen"
+    github: "jmMeessen"
+  - ldap: "cvas22"
+    github: "cvas22"
 manageGitHubPermissions: true
