@@ -1,0 +1,13 @@
+---
+name: "pipeline-build-retry"
+github: &GH "jenkinsci/pipeline-build-retry-plugin"
+paths:
+- "io/jenkins/plugins/pipeline-build-retry"
+developers:
+  - ldap: "igorac"
+    github: "IgorLevinX"
+manageGitHubPermissions: true
+issues:
+  - github: *GH
+cd:
+  enabled: true
