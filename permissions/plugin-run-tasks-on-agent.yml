@@ -1,0 +1,13 @@
+---
+name: "run-tasks-on-agent"
+github: &GH "jenkinsci/run-tasks-on-agent-plugin"
+paths:
+- "io/jenkins/plugins/run-tasks-on-agent"
+developers:
+  - ldap: "tomasodehnal"
+    github: "tomasodehnal007"
+manageGitHubPermissions: true
+issues:
+  - github: *GH
+cd:
+  enabled: true
