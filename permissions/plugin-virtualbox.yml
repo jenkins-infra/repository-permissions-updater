@@ -6,4 +6,8 @@ issues:
 paths:
   - "org/jenkins-ci/plugins/virtualbox"
 developers:
-  - "bjones14"
+  - ldap: "bjones14"
+    github: "bjones14"
+  - ldap: "ayyYoSam"
+    github: "ayyYoSam"
+manageGitHubPermissions: true
