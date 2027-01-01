@@ -10,3 +10,5 @@ developers:
 security:
   contacts:
     jira: "aytuncbeken"
+cd:
+  enabled: true
