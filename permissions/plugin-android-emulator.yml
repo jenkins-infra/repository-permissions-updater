@@ -9,7 +9,13 @@ paths:
 cd:
   enabled: true
 developers:
-  - "orrc"
-  - "nfalco"
-  - "poddingue"
-  - "mPokornyETM"
+  - ldap: "orrc"
+    github: "orrc"
+  - ldap: "nfalco"
+    github: "nfalco79"
+  - ldap: "mPokornyETM"
+    github: "mPokornyETM"
+  - ldap: "edengilbertus"
+    github: "edengilbertus"
+  - github: "oldelvet"
+manageGitHubPermissions: true
