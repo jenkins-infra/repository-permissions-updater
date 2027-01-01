@@ -18,5 +18,4 @@ developers:
   - ldap: "edengilbertus"
     github: "edengilbertus"
   - github: "oldelvet"
-  - github: "jenkinsadmin"
 manageGitHubPermissions: true
