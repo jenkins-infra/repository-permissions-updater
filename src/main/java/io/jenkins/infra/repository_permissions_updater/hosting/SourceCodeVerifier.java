@@ -98,7 +98,9 @@ public class SourceCodeVerifier implements Verifier {
         checkLegacyIcons(files, hostingIssues);
         checkCredentialsJelly(files, hostingIssues);
         checkHardCodedColors(files, hostingIssues);
-        checkReadme(files, hostingIssues);
+        if (request.requiresPluginChecks()) {
+            checkReadme(files, hostingIssues);
+        }
     }
 
     static void checkProxySupport(RepositoryFiles files, HashSet<VerificationMessage> hostingIssues) {

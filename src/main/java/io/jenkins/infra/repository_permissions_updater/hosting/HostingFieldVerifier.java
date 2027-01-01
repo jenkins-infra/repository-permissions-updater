@@ -89,6 +89,21 @@ public class HostingFieldVerifier implements Verifier {
             }
         }
 
+        if (issue.isNonPlugin()) {
+            if (!issue.hasNonPluginName()) {
+                hostingIssues.add(
+                        new VerificationMessage(
+                                VerificationMessage.Severity.REQUIRED,
+                                "Use a lowercase repository name with hyphens and without the -plugin suffix for libraries and tools."));
+            }
+            if (issue.isEnableCD()) {
+                hostingIssues.add(new VerificationMessage(
+                        VerificationMessage.Severity.REQUIRED,
+                        "Select No for automated plugin releases for libraries and tools (--no-cd)."));
+            }
+            return;
+        }
+
         if (StringUtils.isBlank(forkTo)) {
             HashSet<VerificationMessage> subitems = new HashSet<>();
             subitems.add(new VerificationMessage(

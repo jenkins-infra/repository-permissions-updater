@@ -66,6 +66,11 @@ public class PrecheckHostingCommand implements Callable<Integer> {
                     "Whether automated releases via GitHub Actions (JEP-229 CD) will be requested (default: ${DEFAULT-VALUE})")
     private boolean enableCD;
 
+    @Option(
+            names = "--non-plugin",
+            description = "Check a library or standalone tool for manual review (use with --no-cd)")
+    private boolean nonPlugin;
+
     @Override
     public Integer call() throws IOException {
         if (!hasGitHubCredentials()) {
@@ -78,7 +83,17 @@ public class PrecheckHostingCommand implements Callable<Integer> {
         String name = newRepositoryName != null ? newRepositoryName.trim() : repositoryName(repositoryUrl);
 
         HostingRequest request = new HostingRequest(
-                repositoryUrl.trim(), name, List.of(), List.of(), users(githubUsers, jenkinsUsers), enableCD);
+                repositoryUrl.trim(),
+                name,
+                List.of(),
+                List.of(),
+                users(githubUsers, jenkinsUsers),
+                enableCD,
+                nonPlugin);
+        if (nonPlugin) {
+            System.out.println(
+                    "Libraries and tools require manual review of the project type, build and security checks.");
+        }
 
         TerminalReport report = new TerminalReport(TerminalReport.colorSupported());
         System.out.println("Running hosting checks against " + request.getRepositoryUrl());

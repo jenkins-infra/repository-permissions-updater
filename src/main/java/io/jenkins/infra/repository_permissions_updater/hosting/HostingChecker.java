@@ -45,6 +45,11 @@ public class HostingChecker {
 
         LOGGER.info("Done checking hosting for {}, found {} issues", issueID, hostingIssues.size());
 
+        if (hostingRequest.isNonPlugin()) {
+            reportManualReview(issueID, hostingIssues, result.failedVerifications(), passed, debug);
+            return;
+        }
+
         StringBuilder msg = new StringBuilder("Hello from your friendly Jenkins Hosting Checker\n\n");
         LOGGER.info("Checking if there were errors");
         if (!passed) {
@@ -143,13 +148,18 @@ public class HostingChecker {
                         new Verification("RequiredFiles", new RequiredFilesVerifier(hostingIssues, checkout)));
                 try {
                     RepositoryFiles sources = RepositoryFiles.from(checkout);
-                    mavenVerifier = new MavenVerifier(hostingIssues, sources);
-                    verifications.add(new Verification("Maven", mavenVerifier));
+                    if (hostingRequest.requiresPluginChecks()) {
+                        mavenVerifier = new MavenVerifier(hostingIssues, sources);
+                        verifications.add(new Verification("Maven", mavenVerifier));
+                    }
                     verifications.add(new Verification("Jelly", new JellyVerifier(hostingIssues, sources)));
                     verifications.add(new Verification("SourceCode", new SourceCodeVerifier(hostingIssues, sources)));
                 } catch (IOException e) {
                     LOGGER.error("Error reading the sources of {}", hostingRequest.getRepositoryUrl(), e);
-                    failedVerifications.addAll(List.of("Maven", "Jelly", "SourceCode"));
+                    if (hostingRequest.requiresPluginChecks()) {
+                        failedVerifications.add("Maven");
+                    }
+                    failedVerifications.addAll(List.of("Jelly", "SourceCode"));
                 }
             }
 
@@ -209,6 +219,36 @@ public class HostingChecker {
             if (issue.getSubItems() != null) {
                 appendIssues(msg, issue.getSubItems(), level + 1);
             }
+        }
+    }
+
+    private void reportManualReview(
+            int issueID,
+            Set<VerificationMessage> issues,
+            List<String> failedVerifications,
+            boolean passed,
+            boolean debug)
+            throws IOException {
+        if (!failedVerifications.isEmpty()) {
+            issues.add(new VerificationMessage(
+                    VerificationMessage.Severity.REQUIRED,
+                    "These checks could not finish: %s. Please re-run the checks.",
+                    String.join(", ", failedVerifications)));
+        }
+        String message = (passed ? "Shared hosting checks passed." : "Please resolve the Required items below.")
+                + " Libraries and tools require manual review of the project type, build, security checks and transfer."
+                + " Please link build and security results in the request.\n\n" + formatIssues(issues);
+        LOGGER.info("{}", message);
+        if (!debug) {
+            GHIssue issue = GitHub.connect().getRepository(HOSTING_REPO_SLUG).getIssue(issueID);
+            issue.removeLabels("bot-check-complete");
+            if (!passed) {
+                issue.addLabels("hosting-request", "needs-fix");
+            } else {
+                issue.addLabels("hosting-request");
+                issue.removeLabels("needs-fix");
+            }
+            issue.comment(message);
         }
     }
 

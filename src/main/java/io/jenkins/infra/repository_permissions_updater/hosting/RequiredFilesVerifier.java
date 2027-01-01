@@ -43,10 +43,12 @@ public class RequiredFilesVerifier implements Verifier {
 
     @Override
     public void verify(HostingRequest request) throws IOException {
-        checkJenkinsfile();
-        checkSecurityScan();
+        if (request.requiresPluginChecks()) {
+            checkJenkinsfile();
+            checkSecurityScan();
+        }
         checkCodeOwners(request.getNewRepoName());
-        checkGitignore();
+        checkGitignore(request.requiresPluginChecks());
         checkDependencyBot();
         if (request.isEnableCD()) {
             checkFilesForCD();
@@ -81,13 +83,16 @@ public class RequiredFilesVerifier implements Verifier {
         validateJenkinsFile(file.get());
     }
 
-    private void checkGitignore() throws IOException {
+    private void checkGitignore(boolean plugin) throws IOException {
         Optional<String> file = checkout.read(".gitignore");
         if (file.isEmpty()) {
             hostingIssues.add(
                     new VerificationMessage(
                             VerificationMessage.Severity.REQUIRED,
                             "Missing file `.gitignore`. Please add a `.gitignore` to help keep your git repo lean. A suitable version can be downloaded [here](https://github.com/jenkinsci/archetypes/blob/master/common-files/gitignore)"));
+            return;
+        }
+        if (!plugin) {
             return;
         }
         List<String> lines = file.get().lines().toList();
@@ -127,7 +132,7 @@ public class RequiredFilesVerifier implements Verifier {
             hostingIssues.add(
                     new VerificationMessage(
                             VerificationMessage.Severity.REQUIRED,
-                            "No files found related to automatically updating the plugin dependencies. "
+                            "No files found related to automatically updating the project dependencies. "
                                     + "Please ensure that you have dependabot, renovate or updatecli configured in the repo. "
                                     + "A suitable version for renovate can be downloaded [here](https://github.com/jenkinsci/archetypes/blob/master/common-files/.github/renovate.json)"));
         }

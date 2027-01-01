@@ -102,6 +102,7 @@ public final class HostingRequestParser {
                     })
                     .toList();
         }
+        Field projectType = fields.get("Project type");
         return new HostingRequest(
                 fields.get(REPO_URL).asString(),
                 fields.get(NEW_REPOSITORY_NAME).asString(),
@@ -109,7 +110,8 @@ public final class HostingRequestParser {
                 jenkinsProjectUsers,
                 githubJenkinsProjectUsers,
                 fields.get(AUTOMATIC_RELEASES) != null
-                        && fields.get(AUTOMATIC_RELEASES).asString().equalsIgnoreCase("yes"));
+                        && fields.get(AUTOMATIC_RELEASES).asString().equalsIgnoreCase("yes"),
+                projectType != null && "Library or standalone tool".equals(projectType.asString()));
     }
 
     static Map<String, Field> convert(String content) {

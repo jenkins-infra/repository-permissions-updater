@@ -73,6 +73,13 @@ public class Hoster {
                 return;
             }
 
+            // The permissions step only supports plugins. Stop before forking or granting repository access.
+            if (hostingRequest.isNonPlugin() || !forkTo.endsWith("-plugin")) {
+                reportHostingFailure(
+                        issueID, "Only Jenkins plugins can be hosted automatically. Please use manual review.");
+                return;
+            }
+
             // Parse forkFrom in order to determine original repo owner and repo name
             Matcher m = Pattern.compile("(?:https://github\\.com/)?(\\S+)/(\\S+)", CASE_INSENSITIVE)
                     .matcher(forkFrom);
